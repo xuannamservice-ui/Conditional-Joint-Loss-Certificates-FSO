@@ -1,0 +1,27 @@
+{
+ "tau_c": 2.5,
+ "states": 1000,
+ "n_f": 100000,
+ "seed": 9901,
+ "results": {
+  "0.01": {
+   "oracle_rejection": 0.0,
+   "cert_rejection": 0.30300000000000005,
+   "mean_rate_oracle_on_both": 7.0,
+   "mean_rate_cert": 4.790530846484936,
+   "certified_but_oracle_significantly_above_eps": 0,
+   "certified_pairs": 13409,
+   "oracle_ok_pairs": 65990
+  },
+  "0.001": {
+   "oracle_rejection": 0.0,
+   "cert_rejection": 1.0,
+   "mean_rate_oracle_on_both": NaN,
+   "mean_rate_cert": NaN,
+   "certified_but_oracle_significantly_above_eps": 0,
+   "certified_pairs": 0,
+   "oracle_ok_pairs": 65708
+  }
+ },
+ "runtime_s": 7851.449458360672
+}

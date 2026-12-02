@@ -1,0 +1,13 @@
+e2_ff law=gg alpha=7.326 beta=23.58 tau_c=10.0 rho=0.978686 tau=1 sigma_e=0.01 pairs=200000 blocks=200x1000 files=10 pac=~/jsac_paper1/results/e2/pac_gg_tc10.npz seed=12911
+pac.certificate check on 256 pairs x 4 configurations: max |diff| {'pac': 0.0, 'pac_k1': 0.0}
+4000/200000 pairs 16s
+44000/200000 pairs 71s
+84000/200000 pairs 114s
+124000/200000 pairs 158s
+164000/200000 pairs 211s
+T8R11|(-1,+1)    losses(all)      5  eps=0.01: cert 0.9599 loss 0 meanB 0.00105 p 1.000  eps=0.001: cert 0.7444 loss 0 meanB 0.000525 p 1.000  geom r<c [0.27192, 0.00233, 3e-05] Ghat [0.44826, 0.16812, 0.01189]
+T8R11|Q rep      losses(all)      0  eps=0.01: cert 0.9028 loss 0 meanB 0.00192 p 1.000  eps=0.001: cert 0.3994 loss 0 meanB 0.000629 p 1.000  geom r<c [0.29608, 0.0032, 4e-05] Ghat [0.43343, 0.17561, 0.01387]
+T6R11|(-1,+1)    losses(all)      3  eps=0.01: cert 0.9864 loss 0 meanB 0.000534 p 1.000  eps=0.001: cert 0.8991 loss 0 meanB 0.000261 p 1.000  geom r<c [0.23766, 0.00012, 0.0] Ghat [0.45431, 0.12859, 0.00425]
+T6R11|Q rep      losses(all)      0  eps=0.01: cert 0.9550 loss 0 meanB 0.000913 p 1.000  eps=0.001: cert 0.7799 loss 0 meanB 0.000358 p 1.000  geom r<c [0.26071, 0.00019, 0.0] Ghat [0.44133, 0.13422, 0.00465]
+pooled pac {"0.01": {"certified": 760811, "losses_cert": 0, "sum_cert": 827.1031646066054, "mean_cert": 0.0010871335517054898, "block_mean_D": -4.1355158230330265, "block_sd_D": 0.1436838199295157, "t": -407.0397465219695, "p_one_sided": 1.0, "rejected_5pct": false}, "0.001": {"certified": 564574, "losses_cert": 0, "sum_cert": 231.17796857454118, "mean_cert": 0.00040947328175676027, "block_mean_D": -1.155889842872706, "block_sd_D": 0.019179171634152687, "t": -852.3178808666544, "p_one_sided": 1.0, "rejected_5pct": false}}
+rejections (pac): {'0.01': [], '0.001': []}; done 265s

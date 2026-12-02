@@ -1,0 +1,7 @@
+E2-11d merged bins [0,1e-3,1e-2,10^-1.5,0.1,10^-0.5,1]: tests 96 Holm rejections 0 min p 0.999999999999999
+  bin [0,0.001) slots 11275263 losses 7 sum_cert 2628.2
+  bin [0.001,0.01) slots 2329880 losses 63 sum_cert 7798.3
+  bin [0.01,0.0316) slots 629989 losses 257 sum_cert 11262.3
+  bin [0.0316,0.1) slots 498095 losses 840 sum_cert 28458.3
+  bin [0.1,0.316) slots 363732 losses 3334 sum_cert 66486.9
+  bin [0.316,1) slots 583041 losses 73289 sum_cert 477674.8

@@ -1,0 +1,98 @@
+{
+ "e2_ff_wo_tc10": {
+  "0.01": {
+   "certified": 765565,
+   "losses_cert": 0,
+   "sum_cert": 781.6203680235815,
+   "mean_cert": 0.0010209719201159685,
+   "nan_certificates": 24,
+   "blocks": 200,
+   "t": -414.4027302208812,
+   "p_one_sided": 1.0,
+   "reject": false
+  },
+  "0.001": {
+   "certified": 590985,
+   "losses_cert": 0,
+   "sum_cert": 239.38966193150623,
+   "mean_cert": 0.0004050689305676222,
+   "nan_certificates": 24,
+   "blocks": 200,
+   "t": -865.8708341033993,
+   "p_one_sided": 1.0,
+   "reject": false
+  }
+ },
+ "e2_ff_wo_tc2.5": {
+  "0.01": {
+   "certified": 739819,
+   "losses_cert": 0,
+   "sum_cert": 2099.1137185794014,
+   "mean_cert": 0.002837334156840256,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -1115.9561384109404,
+   "p_one_sided": 1.0,
+   "reject": false
+  },
+  "0.001": {
+   "certified": 114914,
+   "losses_cert": 0,
+   "sum_cert": 89.8589628466361,
+   "mean_cert": 0.0007819670609902719,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -380.73559078555286,
+   "p_one_sided": 1.0,
+   "reject": false
+  }
+ },
+ "e2_ff_gg_tc10": {
+  "0.01": {
+   "certified": 760811,
+   "losses_cert": 0,
+   "sum_cert": 827.1031646066054,
+   "mean_cert": 0.0010871335517054898,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -407.0397465219695,
+   "p_one_sided": 1.0,
+   "reject": false
+  },
+  "0.001": {
+   "certified": 564574,
+   "losses_cert": 0,
+   "sum_cert": 231.17796857454118,
+   "mean_cert": 0.00040947328175676027,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -852.3178808666544,
+   "p_one_sided": 1.0,
+   "reject": false
+  }
+ },
+ "e2_ff_gg_tc2.5": {
+  "0.01": {
+   "certified": 742159,
+   "losses_cert": 0,
+   "sum_cert": 2358.4768590075255,
+   "mean_cert": 0.0031778592714061618,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -1138.462495308815,
+   "p_one_sided": 1.0,
+   "reject": false
+  },
+  "0.001": {
+   "certified": 35838,
+   "losses_cert": 0,
+   "sum_cert": 32.47566096638172,
+   "mean_cert": 0.0009061795012663016,
+   "nan_certificates": 0,
+   "blocks": 200,
+   "t": -210.1275451158058,
+   "p_one_sided": 1.0,
+   "reject": false
+  }
+ }
+}

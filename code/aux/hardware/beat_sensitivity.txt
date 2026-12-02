@@ -1,0 +1,291 @@
+int|H|^2 df (two-sided) = 20.52 GHz;  1 dB budget kappa_max: M=8 2.554e-07, M=6 1.771e-07;  0.1 nm = 12.48 GHz
+check S-IX: |H(70)|^2 = 1.735e-07 (paper 1.73e-7); Lorentzian wing at 90 GHz = 8.19e-07 (paper 8.2e-7); pen M=8 filter only 0.70 dB (paper 0.70), M=6 0.98 dB (paper 0.98)
+
+=== Penalty (dB), wing evaluated at centre Delta_0-Delta_nu (S-IX convention) ===
+-- M = 8 (gamma_lb = 60.06 dB) --
+model         D0\dnu        0       5      10      15      20
+G                 50    21.92   28.23   35.96   45.81   57.05
+G                 75     3.45    5.56    8.47   12.17   16.63
+G                100     0.25    0.42    0.70    1.20    2.05
+G                125     0.03    0.04    0.07    0.10    0.16
+G                150     0.01    0.01    0.01    0.01    0.02
+G                200     0.00    0.00    0.00    0.00    0.00
+RO f_R=10         50    21.92   28.23   35.96   45.81   57.05
+RO f_R=10         75     3.45    5.56    8.47   12.17   16.63
+RO f_R=10        100     0.26    0.42    0.70    1.20    2.05
+RO f_R=10        125     0.03    0.04    0.07    0.10    0.16
+RO f_R=10        150     0.01    0.01    0.01    0.01    0.02
+RO f_R=10        200     0.00    0.00    0.00    0.00    0.00
+P6 f_c=10         50    21.92   28.23   35.96   45.81   57.05
+P6 f_c=10         75     3.45    5.56    8.47   12.17   16.63
+P6 f_c=10        100     0.26    0.42    0.70    1.20    2.05
+P6 f_c=10        125     0.03    0.04    0.07    0.10    0.16
+P6 f_c=10        150     0.01    0.01    0.01    0.01    0.02
+P6 f_c=10        200     0.00    0.00    0.00    0.00    0.00
+P4 f_c=10         50    21.92   28.23   35.96   45.81   57.05
+P4 f_c=10         75     3.49    5.59    8.49   12.18   16.64
+P4 f_c=10        100     0.28    0.45    0.74    1.24    2.10
+P4 f_c=10        125     0.04    0.06    0.08    0.12    0.18
+P4 f_c=10        150     0.01    0.01    0.02    0.02    0.03
+P4 f_c=10        200     0.00    0.00    0.00    0.00    0.00
+P4 f_c=20         50    21.93   28.23   35.96   45.81   57.05
+P4 f_c=20         75     3.61    5.69    8.56   12.22   16.66
+P4 f_c=20        100     0.36    0.55    0.85    1.36    2.22
+P4 f_c=20        125     0.08    0.10    0.13    0.18    0.25
+P4 f_c=20        150     0.03    0.03    0.04    0.05    0.06
+P4 f_c=20        200     0.01    0.01    0.01    0.01    0.01
+L2 (Lorentz)      50    21.99   28.25   35.97   45.81   57.05
+L2 (Lorentz)      75     5.33    6.97    9.37   12.64   16.84
+L2 (Lorentz)     100     2.38    2.66    3.02    3.52    4.25
+L2 (Lorentz)     125     1.57    1.69    1.82    1.98    2.16
+L2 (Lorentz)     150     1.13    1.20    1.28    1.36    1.46
+L2 (Lorentz)     200     0.67    0.70    0.73    0.77    0.81
+-- M = 6 (gamma_lb = 61.65 dB) --
+model         D0\dnu        0       5      10      15      20
+G                 50    23.50   29.82   37.55   47.40   58.64
+G                 75     4.39    6.76    9.87   13.68   18.19
+G                100     0.36    0.59    0.98    1.64    2.72
+G                125     0.04    0.06    0.09    0.15    0.23
+G                150     0.01    0.01    0.01    0.02    0.03
+G                200     0.00    0.00    0.00    0.00    0.00
+RO f_R=10         50    23.50   29.82   37.55   47.40   58.64
+RO f_R=10         75     4.39    6.76    9.87   13.68   18.19
+RO f_R=10        100     0.36    0.59    0.98    1.64    2.72
+RO f_R=10        125     0.04    0.06    0.09    0.15    0.23
+RO f_R=10        150     0.01    0.01    0.01    0.02    0.03
+RO f_R=10        200     0.00    0.00    0.00    0.00    0.00
+P6 f_c=10         50    23.50   29.82   37.55   47.40   58.64
+P6 f_c=10         75     4.39    6.76    9.87   13.68   18.19
+P6 f_c=10        100     0.36    0.59    0.98    1.64    2.72
+P6 f_c=10        125     0.04    0.06    0.09    0.15    0.23
+P6 f_c=10        150     0.01    0.01    0.01    0.02    0.03
+P6 f_c=10        200     0.00    0.00    0.00    0.00    0.00
+P4 f_c=10         50    23.50   29.82   37.55   47.40   58.64
+P4 f_c=10         75     4.44    6.80    9.89   13.69   18.20
+P4 f_c=10        100     0.40    0.64    1.03    1.70    2.78
+P4 f_c=10        125     0.06    0.08    0.12    0.17    0.26
+P4 f_c=10        150     0.02    0.02    0.03    0.03    0.04
+P4 f_c=10        200     0.00    0.00    0.00    0.00    0.01
+P4 f_c=20         50    23.51   29.82   37.55   47.40   58.64
+P4 f_c=20         75     4.57    6.90    9.96   13.73   18.22
+P4 f_c=20        100     0.51    0.77    1.18    1.85    2.93
+P4 f_c=20        125     0.11    0.14    0.19    0.25    0.35
+P4 f_c=20        150     0.04    0.05    0.06    0.07    0.09
+P4 f_c=20        200     0.01    0.01    0.01    0.02    0.02
+L2 (Lorentz)      50    23.58   29.84   37.56   47.40   58.64
+L2 (Lorentz)      75     6.52    8.29   10.80   14.16   18.40
+L2 (Lorentz)     100     3.13    3.46    3.89    4.48    5.31
+L2 (Lorentz)     125     2.11    2.26    2.43    2.63    2.86
+L2 (Lorentz)     150     1.55    1.64    1.74    1.85    1.98
+L2 (Lorentz)     200     0.93    0.98    1.02    1.07    1.13
+
+=== Penalty (dB), wing evaluated at edge Delta_0-Delta_nu-2B_o ===
+-- M = 8 (gamma_lb = 60.06 dB) --
+model         D0\dnu        0       5      10      15      20
+G                 50    21.92   28.23   35.96   45.81   57.05
+G                 75     3.45    5.56    8.47   12.17   16.63
+G                100     0.25    0.42    0.70    1.20    2.05
+G                125     0.03    0.04    0.07    0.10    0.16
+G                150     0.01    0.01    0.01    0.01    0.02
+G                200     0.00    0.00    0.00    0.00    0.00
+RO f_R=10         50    21.95   28.28   36.03   45.83   57.05
+RO f_R=10         75     3.46    5.57    8.48   12.19   16.65
+RO f_R=10        100     0.26    0.42    0.71    1.20    2.06
+RO f_R=10        125     0.03    0.04    0.07    0.10    0.16
+RO f_R=10        150     0.01    0.01    0.01    0.01    0.02
+RO f_R=10        200     0.00    0.00    0.00    0.00    0.00
+P6 f_c=10         50    21.93   28.24   35.97   45.81   57.05
+P6 f_c=10         75     3.45    5.57    8.48   12.18   16.64
+P6 f_c=10        100     0.26    0.42    0.71    1.20    2.06
+P6 f_c=10        125     0.03    0.04    0.07    0.10    0.16
+P6 f_c=10        150     0.01    0.01    0.01    0.01    0.02
+P6 f_c=10        200     0.00    0.00    0.00    0.00    0.00
+P4 f_c=10         50    21.95   28.25   35.97   45.81   57.05
+P4 f_c=10         75     3.60    5.70    8.59   12.25   16.69
+P4 f_c=10        100     0.32    0.51    0.81    1.33    2.20
+P4 f_c=10        125     0.05    0.07    0.10    0.15    0.21
+P4 f_c=10        150     0.02    0.02    0.02    0.03    0.04
+P4 f_c=10        200     0.00    0.00    0.00    0.00    0.01
+P4 f_c=20         50    22.01   28.27   35.98   45.81   57.05
+P4 f_c=20         75     3.98    6.04    8.85   12.43   16.80
+P4 f_c=20        100     0.51    0.74    1.09    1.66    2.57
+P4 f_c=20        125     0.12    0.16    0.20    0.27    0.37
+P4 f_c=20        150     0.05    0.05    0.07    0.08    0.10
+P4 f_c=20        200     0.01    0.01    0.01    0.02    0.02
+L2 (Lorentz)      50    22.15   28.32   35.99   45.82   57.05
+L2 (Lorentz)      75     6.53    8.05   10.22   13.22   17.17
+L2 (Lorentz)     100     3.26    3.63    4.09    4.67    5.45
+L2 (Lorentz)     125     2.08    2.26    2.45    2.68    2.95
+L2 (Lorentz)     150     1.45    1.55    1.66    1.79    1.93
+L2 (Lorentz)     200     0.81    0.85    0.90    0.95    1.00
+-- M = 6 (gamma_lb = 61.65 dB) --
+model         D0\dnu        0       5      10      15      20
+G                 50    23.50   29.82   37.55   47.40   58.64
+G                 75     4.39    6.76    9.87   13.68   18.19
+G                100     0.36    0.59    0.98    1.64    2.72
+G                125     0.04    0.06    0.09    0.15    0.23
+G                150     0.01    0.01    0.01    0.02    0.03
+G                200     0.00    0.00    0.00    0.00    0.00
+RO f_R=10         50    23.53   29.86   37.62   47.42   58.64
+RO f_R=10         75     4.40    6.77    9.88   13.69   18.21
+RO f_R=10        100     0.37    0.60    0.99    1.65    2.73
+RO f_R=10        125     0.04    0.06    0.10    0.15    0.23
+RO f_R=10        150     0.01    0.01    0.01    0.02    0.03
+RO f_R=10        200     0.00    0.00    0.00    0.00    0.00
+P6 f_c=10         50    23.51   29.83   37.56   47.40   58.64
+P6 f_c=10         75     4.40    6.77    9.88   13.69   18.20
+P6 f_c=10        100     0.36    0.59    0.99    1.65    2.73
+P6 f_c=10        125     0.04    0.06    0.10    0.15    0.23
+P6 f_c=10        150     0.01    0.01    0.01    0.02    0.03
+P6 f_c=10        200     0.00    0.00    0.00    0.00    0.00
+P4 f_c=10         50    23.53   29.84   37.56   47.40   58.64
+P4 f_c=10         75     4.57    6.92    9.99   13.76   18.25
+P4 f_c=10        100     0.46    0.71    1.13    1.81    2.90
+P4 f_c=10        125     0.08    0.11    0.15    0.21    0.31
+P4 f_c=10        150     0.02    0.03    0.04    0.04    0.06
+P4 f_c=10        200     0.00    0.01    0.01    0.01    0.01
+P4 f_c=20         50    23.59   29.86   37.57   47.40   58.64
+P4 f_c=20         75     5.00    7.29   10.27   13.95   18.36
+P4 f_c=20        100     0.72    1.03    1.50    2.24    3.36
+P4 f_c=20        125     0.18    0.22    0.29    0.38    0.52
+P4 f_c=20        150     0.07    0.08    0.09    0.11    0.14
+P4 f_c=20        200     0.02    0.02    0.02    0.02    0.03
+L2 (Lorentz)      50    23.74   29.91   37.58   47.41   58.64
+L2 (Lorentz)      75     7.81    9.43   11.68   14.74   18.73
+L2 (Lorentz)     100     4.17    4.60    5.12    5.79    6.65
+L2 (Lorentz)     125     2.76    2.97    3.21    3.49    3.80
+L2 (Lorentz)     150     1.96    2.09    2.23    2.39    2.56
+L2 (Lorentz)     200     1.13    1.18    1.25    1.31    1.38
+
+=== Largest differential drift Delta_nu (GHz) with penalty <= 1 dB (centre / edge) ===
+model         M              50            75           100           125           150           200
+G             8           --/--         --/--     13.3/13.3     38.3/38.3     63.3/63.3   113.3/113.3
+RO f_R=10     8           --/--         --/--     13.3/13.3     38.3/38.3     63.3/63.3   113.3/113.3
+P6 f_c=10     8           --/--         --/--     13.3/13.3     38.3/38.3     63.3/63.3   113.3/113.3
+P4 f_c=10     8           --/--         --/--     12.9/12.1     37.9/37.1     62.9/62.1   112.9/112.1
+P4 f_c=20     8           --/--         --/--      11.7/8.9     36.7/33.9     61.7/58.9   111.7/108.9
+L2 (Lorentz)  8           --/--         --/--         --/--         --/--         --/--     39.5/19.6
+G             6           --/--         --/--     10.2/10.2     35.2/35.2     60.2/60.2   110.2/110.2
+RO f_R=10     6           --/--         --/--     10.2/10.1     35.2/35.1     60.2/60.1   110.2/110.1
+P6 f_c=10     6           --/--         --/--     10.2/10.1     35.2/35.1     60.2/60.1   110.2/110.1
+P4 f_c=10     6           --/--         --/--       9.7/8.7     34.7/33.7     59.7/58.7   109.7/108.7
+P4 f_c=20     6           --/--         --/--       8.1/4.6     33.1/29.6     58.1/54.6   108.1/104.6
+L2 (Lorentz)  6           --/--         --/--         --/--         --/--         --/--        7.5/--
+
+=== Smallest spacing Delta_0 (GHz) with penalty <= 1 dB at Delta_nu = 10 GHz (centre / edge) ===
+G              M=8:    96.7 /    96.7
+RO f_R=10      M=8:    96.7 /    96.7
+P6 f_c=10      M=8:    96.7 /    96.7
+P4 f_c=10      M=8:    97.1 /    97.9
+P4 f_c=20      M=8:    98.3 /   101.1
+L2 (Lorentz)   M=8:   170.5 /   190.4
+G              M=6:    99.8 /    99.8
+RO f_R=10      M=6:    99.8 /    99.9
+P6 f_c=10      M=6:    99.8 /    99.9
+P4 f_c=10      M=6:   100.4 /   101.3
+P4 f_c=20      M=6:   101.9 /   105.4
+L2 (Lorentz)   M=6:   202.5 /   222.4
+
+=== Largest Lorentzian FWHM (MHz) with penalty <= 1 dB (kappa_wing scales with FWHM) ===
+M=8 D0=100 dnu=5: budget for wings 1.55e-07; FWHM_max centre 0.212 MHz, edge 0.131 MHz
+M=8 D0=100 dnu=10: budget for wings 8.19e-08; FWHM_max centre 0.100 MHz, edge 0.060 MHz
+M=8 D0=100 dnu=20: budget for wings -3.40e-07; FWHM_max centre none MHz, edge none MHz
+M=8 D0=125 dnu=5: budget for wings 2.45e-07; FWHM_max centre 0.536 MHz, edge 0.371 MHz
+M=8 D0=125 dnu=10: budget for wings 2.40e-07; FWHM_max centre 0.482 MHz, edge 0.327 MHz
+M=8 D0=125 dnu=20: budget for wings 2.19e-07; FWHM_max centre 0.365 MHz, edge 0.238 MHz
+M=8 D0=150 dnu=5: budget for wings 2.54e-07; FWHM_max centre 0.812 MHz, edge 0.602 MHz
+M=8 D0=150 dnu=10: budget for wings 2.53e-07; FWHM_max centre 0.754 MHz, edge 0.553 MHz
+M=8 D0=150 dnu=20: budget for wings 2.51e-07; FWHM_max centre 0.644 MHz, edge 0.460 MHz
+M=8 D0=200 dnu=5: budget for wings 2.55e-07; FWHM_max centre 1.481 MHz, edge 1.192 MHz
+M=8 D0=200 dnu=10: budget for wings 2.55e-07; FWHM_max centre 1.406 MHz, edge 1.124 MHz
+M=8 D0=200 dnu=20: budget for wings 2.55e-07; FWHM_max centre 1.261 MHz, edge 0.995 MHz
+M=6 D0=100 dnu=5: budget for wings 7.72e-08; FWHM_max centre 0.105 MHz, edge 0.065 MHz
+M=6 D0=100 dnu=10: budget for wings 3.62e-09; FWHM_max centre 0.004 MHz, edge 0.003 MHz
+M=6 D0=100 dnu=20: budget for wings -4.18e-07; FWHM_max centre none MHz, edge none MHz
+M=6 D0=125 dnu=5: budget for wings 1.67e-07; FWHM_max centre 0.365 MHz, edge 0.253 MHz
+M=6 D0=125 dnu=10: budget for wings 1.62e-07; FWHM_max centre 0.325 MHz, edge 0.221 MHz
+M=6 D0=125 dnu=20: budget for wings 1.40e-07; FWHM_max centre 0.234 MHz, edge 0.153 MHz
+M=6 D0=150 dnu=5: budget for wings 1.75e-07; FWHM_max centre 0.561 MHz, edge 0.416 MHz
+M=6 D0=150 dnu=10: budget for wings 1.75e-07; FWHM_max centre 0.521 MHz, edge 0.382 MHz
+M=6 D0=150 dnu=20: budget for wings 1.72e-07; FWHM_max centre 0.443 MHz, edge 0.316 MHz
+M=6 D0=200 dnu=5: budget for wings 1.77e-07; FWHM_max centre 1.027 MHz, edge 0.826 MHz
+M=6 D0=200 dnu=10: budget for wings 1.77e-07; FWHM_max centre 0.974 MHz, edge 0.779 MHz
+M=6 D0=200 dnu=20: budget for wings 1.77e-07; FWHM_max centre 0.874 MHz, edge 0.690 MHz
+
+=== Max relative spectral density of a laser near the other carriers (dB per 0.1 nm rel. carrier) ===
+kappa_floor = 2 rho int|H|^2 ; rho in 1/GHz
+M=8 D0=75 dnu=0: no budget
+M=8 D0=75 dnu=10: no budget
+M=8 D0=75 dnu=20: no budget
+M=8 D0=100 dnu=0: wing budget 1.96e-07 -> rho <= 4.77e-09/GHz = -72.3 dB/0.1nm
+M=8 D0=100 dnu=10: wing budget 8.19e-08 -> rho <= 2.00e-09/GHz = -76.0 dB/0.1nm
+M=8 D0=100 dnu=20: no budget
+M=8 D0=125 dnu=0: wing budget 2.49e-07 -> rho <= 6.06e-09/GHz = -71.2 dB/0.1nm
+M=8 D0=125 dnu=10: wing budget 2.40e-07 -> rho <= 5.85e-09/GHz = -71.4 dB/0.1nm
+M=8 D0=125 dnu=20: wing budget 2.19e-07 -> rho <= 5.33e-09/GHz = -71.8 dB/0.1nm
+M=8 D0=150 dnu=0: wing budget 2.54e-07 -> rho <= 6.19e-09/GHz = -71.1 dB/0.1nm
+M=8 D0=150 dnu=10: wing budget 2.53e-07 -> rho <= 6.16e-09/GHz = -71.1 dB/0.1nm
+M=8 D0=150 dnu=20: wing budget 2.51e-07 -> rho <= 6.11e-09/GHz = -71.2 dB/0.1nm
+M=8 D0=200 dnu=0: wing budget 2.55e-07 -> rho <= 6.22e-09/GHz = -71.1 dB/0.1nm
+M=8 D0=200 dnu=10: wing budget 2.55e-07 -> rho <= 6.22e-09/GHz = -71.1 dB/0.1nm
+M=8 D0=200 dnu=20: wing budget 2.55e-07 -> rho <= 6.22e-09/GHz = -71.1 dB/0.1nm
+M=6 D0=75 dnu=0: no budget
+M=6 D0=75 dnu=10: no budget
+M=6 D0=75 dnu=20: no budget
+M=6 D0=100 dnu=0: wing budget 1.17e-07 -> rho <= 2.86e-09/GHz = -74.5 dB/0.1nm
+M=6 D0=100 dnu=10: wing budget 3.62e-09 -> rho <= 8.81e-11/GHz = -89.6 dB/0.1nm
+M=6 D0=100 dnu=20: no budget
+M=6 D0=125 dnu=0: wing budget 1.70e-07 -> rho <= 4.15e-09/GHz = -72.9 dB/0.1nm
+M=6 D0=125 dnu=10: wing budget 1.62e-07 -> rho <= 3.95e-09/GHz = -73.1 dB/0.1nm
+M=6 D0=125 dnu=20: wing budget 1.40e-07 -> rho <= 3.42e-09/GHz = -73.7 dB/0.1nm
+M=6 D0=150 dnu=0: wing budget 1.76e-07 -> rho <= 4.28e-09/GHz = -72.7 dB/0.1nm
+M=6 D0=150 dnu=10: wing budget 1.75e-07 -> rho <= 4.26e-09/GHz = -72.7 dB/0.1nm
+M=6 D0=150 dnu=20: wing budget 1.72e-07 -> rho <= 4.20e-09/GHz = -72.8 dB/0.1nm
+M=6 D0=200 dnu=0: wing budget 1.77e-07 -> rho <= 4.31e-09/GHz = -72.7 dB/0.1nm
+M=6 D0=200 dnu=10: wing budget 1.77e-07 -> rho <= 4.31e-09/GHz = -72.7 dB/0.1nm
+M=6 D0=200 dnu=20: wing budget 1.77e-07 -> rho <= 4.31e-09/GHz = -72.7 dB/0.1nm
+Lorentzian 1 MHz at 90 GHz: 1.96e-08/GHz = -66.1 dB/0.1nm
+
+=== Required SMSR (dB) of a side mode at distance d from another carrier (beat at d, smeared by +-2B_o and drift) ===
+M=8 D0=100 dnu=5: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 71.1 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=5: d= 40.0 GHz -> beat edge   15 GHz, |H|^2=3.76e-02, SMSR >= 56.8 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=5: d= 50.0 GHz -> beat edge   25 GHz, |H|^2=6.55e-04, SMSR >= 39.3 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=5: d= 62.5 GHz -> beat edge   38 GHz, |H|^2=2.56e-05, SMSR >= 25.2 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=10: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 73.9 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=10: d= 40.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 70.9 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=10: d= 50.0 GHz -> beat edge   20 GHz, |H|^2=3.89e-03, SMSR >= 49.8 dB (two-sided: n with m and m with n)
+M=8 D0=100 dnu=10: d= 62.5 GHz -> beat edge   32 GHz, |H|^2=8.03e-05, SMSR >= 32.9 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=10: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 69.2 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=10: d= 40.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 66.2 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=10: d= 50.0 GHz -> beat edge   20 GHz, |H|^2=3.89e-03, SMSR >= 45.1 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=10: d= 62.5 GHz -> beat edge   32 GHz, |H|^2=8.03e-05, SMSR >= 28.3 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=20: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 69.6 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=20: d= 40.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 69.6 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=20: d= 50.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 66.6 dB (two-sided: n with m and m with n)
+M=8 D0=125 dnu=20: d= 62.5 GHz -> beat edge   22 GHz, |H|^2=1.52e-03, SMSR >= 41.4 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=5: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 74.1 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=5: d= 40.0 GHz -> beat edge   15 GHz, |H|^2=3.76e-02, SMSR >= 59.9 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=5: d= 50.0 GHz -> beat edge   25 GHz, |H|^2=6.55e-04, SMSR >= 42.3 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=5: d= 62.5 GHz -> beat edge   38 GHz, |H|^2=2.56e-05, SMSR >= 28.2 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=10: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 87.4 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=10: d= 40.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 84.4 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=10: d= 50.0 GHz -> beat edge   20 GHz, |H|^2=3.89e-03, SMSR >= 63.3 dB (two-sided: n with m and m with n)
+M=6 D0=100 dnu=10: d= 62.5 GHz -> beat edge   32 GHz, |H|^2=8.03e-05, SMSR >= 46.5 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=10: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 70.9 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=10: d= 40.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 67.9 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=10: d= 50.0 GHz -> beat edge   20 GHz, |H|^2=3.89e-03, SMSR >= 46.8 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=10: d= 62.5 GHz -> beat edge   32 GHz, |H|^2=8.03e-05, SMSR >= 30.0 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=20: d=  0.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 71.5 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=20: d= 40.0 GHz -> beat edge    0 GHz, |H|^2=1.00e+00, SMSR >= 71.5 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=20: d= 50.0 GHz -> beat edge   10 GHz, |H|^2=5.00e-01, SMSR >= 68.5 dB (two-sided: n with m and m with n)
+M=6 D0=125 dnu=20: d= 62.5 GHz -> beat edge   22 GHz, |H|^2=1.52e-03, SMSR >= 43.4 dB (two-sided: n with m and m with n)
+
+=== Span of M carriers (nm) at 1550 nm; plus common drift 0.1 nm/K over 70 K = 7 nm ===
+M=6 D0=100: span 4.0 nm; span + 7 nm common drift = 11.0 nm
+M=6 D0=125: span 5.0 nm; span + 7 nm common drift = 12.0 nm
+M=6 D0=150: span 6.0 nm; span + 7 nm common drift = 13.0 nm
+M=6 D0=200: span 8.0 nm; span + 7 nm common drift = 15.0 nm
+M=8 D0=100: span 5.6 nm; span + 7 nm common drift = 12.6 nm
+M=8 D0=125: span 7.0 nm; span + 7 nm common drift = 14.0 nm
+M=8 D0=150: span 8.4 nm; span + 7 nm common drift = 15.4 nm
+M=8 D0=200: span 11.2 nm; span + 7 nm common drift = 18.2 nm

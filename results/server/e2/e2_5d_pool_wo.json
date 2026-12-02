@@ -1,0 +1,2372 @@
+{
+ "experiment": "E2-5d pooled state-level check (preregistration_E2.md item 13)",
+ "law": "wo",
+ "files": [
+  "../results/e2/e2_oracle_wo_tc10",
+  "../results/e2/e2_oracle_x_wo_tc10_s12545",
+  "../results/e2/e2_oracle_x_wo_tc10_s12546",
+  "../results/e2/e2_oracle_x_wo_tc10_s12547",
+  "../results/e2/e2_oracle_x_wo_tc10_s12548"
+ ],
+ "settings_reference": {
+  "states": 2000,
+  "seed": 12501,
+  "nf": 100000,
+  "calib_states": 2000,
+  "calib_seed": 12502,
+  "nf_calib": 20000,
+  "chunk": 20000,
+  "tau_c": 10.0,
+  "tau": 1,
+  "s2": 2.5,
+  "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+  "snr_offset": 0.0,
+  "zmodel": "single"
+ },
+ "checks": {
+  "settings_equal_except_seed_states": true,
+  "lambda_equal": true,
+  "viol_recomputed_equal": true,
+  "ours_selection_rederived_equal": true,
+  "states_distinct": true,
+  "messages": []
+ },
+ "criterion": {
+  "key": "eps=0.001|Q=1|ours",
+  "violations": 0,
+  "states": 5000,
+  "cp95": 0.0005989670023149134,
+  "limit": 0.001,
+  "pass": true
+ },
+ "pooled": {
+  "eps=0.01|Q=0|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9984
+  },
+  "eps=0.01|Q=0|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9968
+  },
+  "eps=0.01|Q=0|plugin": {
+   "violations": 3,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.001549994279706198,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=0|conformal": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=0|maxrate": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=0|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00948,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=1|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9984
+  },
+  "eps=0.01|Q=1|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9968
+  },
+  "eps=0.01|Q=1|plugin": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=1|conformal": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=1|maxrate": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=1|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00864,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=10|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9984
+  },
+  "eps=0.01|Q=10|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9968
+  },
+  "eps=0.01|Q=10|plugin": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=10|conformal": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=10|maxrate": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=10|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00864,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=100|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.968
+  },
+  "eps=0.01|Q=100|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00269,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9596
+  },
+  "eps=0.01|Q=100|plugin": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=100|conformal": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=100|maxrate": {
+   "violations": 4,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0018297605084529958,
+   "rate_mean": 7.0
+  },
+  "eps=0.01|Q=100|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00864,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=0|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00068,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9564
+  },
+  "eps=0.001|Q=0|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00068,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9392
+  },
+  "eps=0.001|Q=0|plugin": {
+   "violations": 24,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.006743894223681335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=0|conformal": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=0|maxrate": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=0|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00083,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=1|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9564
+  },
+  "eps=0.001|Q=1|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9392
+  },
+  "eps=0.001|Q=1|plugin": {
+   "violations": 24,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.006743894223681335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=1|conformal": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=1|maxrate": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=1|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00083,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=10|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9564
+  },
+  "eps=0.001|Q=10|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9392
+  },
+  "eps=0.001|Q=10|plugin": {
+   "violations": 24,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.006743894223681335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=10|conformal": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=10|maxrate": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=10|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00083,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=100|ours": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.656
+  },
+  "eps=0.001|Q=100|ours_k1": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 4996,
+   "p_oracle_max_accepted": 0.00033,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.561
+  },
+  "eps=0.001|Q=100|plugin": {
+   "violations": 24,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.06039,
+   "violation_prob_cp95": 0.006743894223681335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=100|conformal": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=100|maxrate": {
+   "violations": 25,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.0392,
+   "violation_prob_cp95": 0.0069762879126146335,
+   "rate_mean": 7.0
+  },
+  "eps=0.001|Q=100|oracle_cp": {
+   "violations": 0,
+   "states": 5000,
+   "accepted": 5000,
+   "p_oracle_max_accepted": 0.00083,
+   "violation_prob_cp95": 0.0005989670023149134,
+   "rate_mean": 6.9984
+  }
+ },
+ "new_states_only": {
+  "eps=0.01|Q=0|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=0|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=0|plugin": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=0|conformal": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=0|maxrate": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=0|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=1|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=1|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=1|plugin": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=1|conformal": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=1|maxrate": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=1|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=10|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=10|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=10|plugin": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=10|conformal": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=10|maxrate": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=10|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=100|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=100|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.01|Q=100|plugin": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=100|conformal": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=100|maxrate": {
+   "violations": 2,
+   "states": 3000,
+   "violation_prob_cp95": 0.002097095855532433
+  },
+  "eps=0.01|Q=100|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=0|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=0|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=0|plugin": {
+   "violations": 15,
+   "states": 3000,
+   "violation_prob_cp95": 0.007688650641825517
+  },
+  "eps=0.001|Q=0|conformal": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=0|maxrate": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=0|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=1|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=1|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=1|plugin": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=1|conformal": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=1|maxrate": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=1|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=10|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=10|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=10|plugin": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=10|conformal": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=10|maxrate": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=10|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=100|ours": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=100|ours_k1": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  },
+  "eps=0.001|Q=100|plugin": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=100|conformal": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=100|maxrate": {
+   "violations": 16,
+   "states": 3000,
+   "violation_prob_cp95": 0.00808918399188779
+  },
+  "eps=0.001|Q=100|oracle_cp": {
+   "violations": 0,
+   "states": 3000,
+   "violation_prob_cp95": 0.0009980790119965867
+  }
+ },
+ "per_file": {
+  "e2_oracle_wo_tc10": {
+   "states": 2000,
+   "seed": 12501,
+   "eps=0.01|Q=0|ours": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13994.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13990.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=0|plugin": {
+    "violations": 1,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.002369713367656843
+   },
+   "eps=0.01|Q=0|conformal": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=0|maxrate": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00409,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=1|ours": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13994.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13990.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=1|plugin": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=1|conformal": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=1|maxrate": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00573,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=10|ours": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13994.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13990.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=10|plugin": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=10|conformal": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=10|maxrate": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00573,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=100|ours": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13928.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13908.0,
+    "p_oracle_max_accepted": 0.00205,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.01|Q=100|plugin": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=100|conformal": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=100|maxrate": {
+    "violations": 2,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.0031445178378896837
+   },
+   "eps=0.01|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00573,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=0|ours": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13900.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13858.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=0|plugin": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.0105,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=0|conformal": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=0|maxrate": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00079,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=1|ours": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13900.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13858.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=1|plugin": {
+    "violations": 8,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.007205716652398641
+   },
+   "eps=0.001|Q=1|conformal": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=1|maxrate": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00081,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=10|ours": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13900.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13858.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=10|plugin": {
+    "violations": 8,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.007205716652398641
+   },
+   "eps=0.001|Q=10|conformal": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=10|maxrate": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.00081,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=100|ours": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13302.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 1998,
+    "rate_sum": 13099.0,
+    "p_oracle_max_accepted": 0.00031,
+    "violation_prob_cp95": 0.0014967448951882837
+   },
+   "eps=0.001|Q=100|plugin": {
+    "violations": 8,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.06039,
+    "violation_prob_cp95": 0.007205716652398641
+   },
+   "eps=0.001|Q=100|conformal": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=100|maxrate": {
+    "violations": 9,
+    "accepted": 2000,
+    "rate_sum": 14000.0,
+    "p_oracle_max_accepted": 0.01416,
+    "violation_prob_cp95": 0.007839446211579703
+   },
+   "eps=0.001|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 2000,
+    "rate_sum": 13996.0,
+    "p_oracle_max_accepted": 0.00081,
+    "violation_prob_cp95": 0.0014967448951882837
+   }
+  },
+  "e2_oracle_x_wo_tc10_s12545": {
+   "states": 750,
+   "seed": 12545,
+   "eps=0.01|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00341,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00341,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00263,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00341,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5232.0,
+    "p_oracle_max_accepted": 0.001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5230.0,
+    "p_oracle_max_accepted": 0.001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00341,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5228.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5216.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=0|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=0|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5228.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5216.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5228.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5216.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5004.0,
+    "p_oracle_max_accepted": 8e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 4940.0,
+    "p_oracle_max_accepted": 6e-05,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.01022,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   }
+  },
+  "e2_oracle_x_wo_tc10_s12546": {
+   "states": 750,
+   "seed": 12546,
+   "eps=0.01|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5246.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5246.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5246.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5226.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5220.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|plugin": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|conformal": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|maxrate": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5218.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5206.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|plugin": {
+    "violations": 2,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.008370383435938152
+   },
+   "eps=0.001|Q=0|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=0|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5218.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5206.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5218.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5206.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 4986.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 4932.0,
+    "p_oracle_max_accepted": 0.0001,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|plugin": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00864,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|conformal": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|maxrate": {
+    "violations": 3,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00966,
+    "violation_prob_cp95": 0.010305486836214699
+   },
+   "eps=0.001|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00073,
+    "violation_prob_cp95": 0.003986343053701278
+   }
+  },
+  "e2_oracle_x_wo_tc10_s12547": {
+   "states": 750,
+   "seed": 12547,
+   "eps=0.01|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00753,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00364,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00364,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5220.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5210.0,
+    "p_oracle_max_accepted": 0.00269,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00364,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5212.0,
+    "p_oracle_max_accepted": 0.00068,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5196.0,
+    "p_oracle_max_accepted": 0.00068,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00083,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5212.0,
+    "p_oracle_max_accepted": 0.00032,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5196.0,
+    "p_oracle_max_accepted": 0.00024,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00083,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5212.0,
+    "p_oracle_max_accepted": 0.00032,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5196.0,
+    "p_oracle_max_accepted": 0.00024,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00083,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 4998.0,
+    "p_oracle_max_accepted": 0.00032,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 4920.0,
+    "p_oracle_max_accepted": 0.00024,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.0392,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5248.0,
+    "p_oracle_max_accepted": 0.00083,
+    "violation_prob_cp95": 0.003986343053701278
+   }
+  },
+  "e2_oracle_x_wo_tc10_s12548": {
+   "states": 750,
+   "seed": 12548,
+   "eps=0.01|Q=0|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=0|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00948,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=1|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=10|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5234.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5230.0,
+    "p_oracle_max_accepted": 0.00127,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.01|Q=100|plugin": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|conformal": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|maxrate": {
+    "violations": 1,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.006309387601910128
+   },
+   "eps=0.01|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5224.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5220.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=0|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00948,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=0|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5224.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5220.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=1|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=1|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5224.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 5220.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=10|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=10|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 4990.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|ours_k1": {
+    "violations": 0,
+    "accepted": 749,
+    "rate_sum": 4914.0,
+    "p_oracle_max_accepted": 0.00033,
+    "violation_prob_cp95": 0.003986343053701278
+   },
+   "eps=0.001|Q=100|plugin": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00415,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|conformal": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|maxrate": {
+    "violations": 5,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.03289,
+    "violation_prob_cp95": 0.013965911621168375
+   },
+   "eps=0.001|Q=100|oracle_cp": {
+    "violations": 0,
+    "accepted": 750,
+    "rate_sum": 5250.0,
+    "p_oracle_max_accepted": 0.00063,
+    "violation_prob_cp95": 0.003986343053701278
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+points 81 with MMSE ref 78 events min 31
+ours ratio min 1.19 median 3.43 max 1.67e+03
+min_bound ratio min 0.107 median 3.13 max 1.74e+03
+union_bound ratio min 1.69 median 6.81 max 1.74e+03
+indep_approx ratio min 7e-17 median 0.00589 max 2
+ours < union: 78 ours < min: 43 of 78
+ours < MMSE (invalid): []
+indep underestimates: 68 ; not underestimating: ['T8R8|0.0|(-2,+1)', 'T8R8|-5.0|(-1,+1)', 'T8R8|-5.0|(-2,+2)', 'T8R8|-5.0|(-2,+1)', 'T8R8|-5.0|Q MDS(4,3)', 'T8R8|-10.0|(-1,+1)', 'T8R8|-10.0|(-2,+2)', 'T8R8|-10.0|(-2,+1)', 'T8R8|-10.0|Q MDS(4,2)', 'T8R8|-10.0|Q MDS(4,3)']
+{'(-1,+1)': '0.00017..1.5', '(-2,+2)': '0.00026..1.6', '(-2,+1)': '0.0003..1.9', 'Q MDS(4,2)': '2.9e-08..1', 'Q MDS(4,3)': '0.00035..2', 'S MDS(6,3)': '5.2e-12..0.59', 'Q rep': '2.7e-10..0.29', 'S rep': '7e-17..0.024', 'S MDS(6,2)': '5e-13..0.17'}

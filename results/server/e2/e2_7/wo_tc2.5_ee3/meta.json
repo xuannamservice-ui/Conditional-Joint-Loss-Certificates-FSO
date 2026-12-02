@@ -1,0 +1,39 @@
+{
+ "law": "wo",
+ "law_source": "~/jsac_paper1/results/wo_law_s2.5.json",
+ "alpha": 36.06774951144996,
+ "beta": 560.6471584341758,
+ "pac": "~/jsac_paper1/results/e2/pac_wo_tc2.5.npz",
+ "tau_c": 2.5,
+ "tau": 1,
+ "sig_e": 0.01,
+ "eps": 0.001,
+ "slots": 5000,
+ "V": 10.0,
+ "seed": 12701,
+ "n_cand": 66,
+ "fallback": 62,
+ "rho_tau": 0.8048064950109477,
+ "rho_tau_enclosure": [
+  0.8048064950109475,
+  0.8048064950109479
+ ],
+ "s_tau_enclosure": [
+  0.5935372823910838,
+  0.5935372823910843
+ ],
+ "reference": "pac.certificate, finest node set (K=400), lazy in objective order",
+ "certificates_evaluated": 21633,
+ "skipped_pairs": 68646,
+ "reference_rejected_rate": 0.0252,
+ "table_extra_ulps": [
+  14715043216239114,
+  719689102856769,
+  2168160893632044,
+  388648
+ ],
+ "table_nudge_ulps": 2,
+ "table_check_digits": 50,
+ "device": "cpu",
+ "runtime_s": 426.5761601924896
+}

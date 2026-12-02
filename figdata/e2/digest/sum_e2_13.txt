@@ -1,0 +1,84 @@
+fields: ['ours', 'min_bound', 'union_bound', 'indep_approx', 'mmse_mc', 'events', 'ours_ratio', 'min_bound_ratio', 'union_bound_ratio', 'indep_approx_ratio']
+T6R11|0.0|(-1,+1)            ours 2.00e-06 min 2.86e-06 union 2.86e-06 indep 1.73e-10 mmse 1.02e-06 ev 102 | ratios ours 1.96 min 2.8 union 2.8 indep 0.00017
+T6R11|0.0|(-2,+2)            ours 2.17e-06 min 3.08e-06 union 3.08e-06 indep 4.69e-10 mmse 1.82e-06 ev 182 | ratios ours 1.19 min 1.69 union 1.69 indep 0.000258
+T6R11|0.0|(-2,+1)            ours 1.48e-06 min 2.16e-06 union 2.16e-06 indep 3.02e-10 mmse 1.01e-06 ev 101 | ratios ours 1.46 min 2.14 union 2.14 indep 0.000299
+T6R11|0.0|Q rep              ours 2.84e-07 min 5.50e-07 union 5.50e-07 indep 8.12e-20 mmse - ev None | ratios ours - min - union - indep -
+T6R11|0.0|Q MDS(4,2)         ours 1.51e-06 min 5.50e-07 union 4.04e-06 indep 2.00e-14 mmse 6.80e-07 ev 68 | ratios ours 2.22 min 0.809 union 5.95 indep 2.94e-08
+T6R11|0.0|Q MDS(4,3)         ours 7.75e-06 min 5.50e-07 union 1.65e-05 indep 1.80e-09 mmse 5.12e-06 ev 512 | ratios ours 1.51 min 0.107 union 3.23 indep 0.000351
+T6R11|0.0|S rep              ours 6.51e-08 min 1.72e-07 union 1.72e-07 indep 1.20e-28 mmse - ev None | ratios ours - min - union - indep -
+T6R11|0.0|S MDS(6,2)         ours 2.85e-07 min 1.72e-07 union 1.44e-06 indep 3.59e-23 mmse - ev None | ratios ours - min - union - indep -
+T6R11|0.0|S MDS(6,3)         ours 1.23e-06 min 1.72e-07 union 6.22e-06 indep 4.29e-18 mmse 8.30e-07 ev 83 | ratios ours 1.48 min 0.207 union 7.5 indep 5.16e-12
+T6R11|-5.0|(-1,+1)           ours 2.86e-05 min 3.82e-05 union 3.82e-05 indep 1.62e-08 mmse 1.58e-05 ev 1578 | ratios ours 1.81 min 2.42 union 2.42 indep 0.00103
+T6R11|-5.0|(-2,+2)           ours 3.40e-05 min 4.50e-05 union 4.50e-05 indep 3.86e-08 mmse 2.14e-05 ev 2136 | ratios ours 1.59 min 2.11 union 2.11 indep 0.00181
+T6R11|-5.0|(-2,+1)           ours 2.20e-05 min 2.89e-05 union 2.89e-05 indep 2.60e-08 mmse 1.20e-05 ev 1202 | ratios ours 1.83 min 2.4 union 2.4 indep 0.00216
+T6R11|-5.0|Q rep             ours 5.69e-06 min 9.82e-06 union 9.82e-06 indep 6.25e-16 mmse 2.31e-06 ev 231 | ratios ours 2.46 min 4.25 union 4.25 indep 2.71e-10
+T6R11|-5.0|Q MDS(4,2)        ours 2.46e-05 min 9.82e-06 union 6.41e-05 indep 1.62e-11 mmse 1.21e-05 ev 1209 | ratios ours 2.03 min 0.813 union 5.31 indep 1.34e-06
+T6R11|-5.0|Q MDS(4,3)        ours 9.93e-05 min 9.82e-06 union 2.12e-04 indep 1.55e-07 mmse 6.40e-05 ev 6398 | ratios ours 1.55 min 0.154 union 3.32 indep 0.00242
+T6R11|-5.0|S rep             ours 1.94e-06 min 4.25e-06 union 4.25e-06 indep 6.02e-23 mmse 8.60e-07 ev 86 | ratios ours 2.26 min 4.94 union 4.94 indep 7e-17
+T6R11|-5.0|S MDS(6,2)        ours 7.34e-06 min 4.25e-06 union 3.39e-05 indep 1.95e-18 mmse 3.93e-06 ev 393 | ratios ours 1.87 min 1.08 union 8.64 indep 4.96e-13
+T6R11|-5.0|S MDS(6,3)        ours 2.41e-05 min 4.25e-06 union 1.30e-04 indep 2.56e-14 mmse 1.30e-05 ev 1301 | ratios ours 1.85 min 0.326 union 10 indep 1.97e-09
+T6R11|-10.0|(-1,+1)          ours 2.88e-04 min 3.69e-04 union 3.69e-04 indep 1.06e-06 mmse 1.66e-04 ev 16574 | ratios ours 1.74 min 2.23 union 2.23 indep 0.00641
+T6R11|-10.0|(-2,+2)          ours 3.62e-04 min 4.60e-04 union 4.60e-04 indep 2.18e-06 mmse 2.32e-04 ev 23218 | ratios ours 1.56 min 1.98 union 1.98 indep 0.00938
+T6R11|-10.0|(-2,+1)          ours 2.39e-04 min 3.02e-04 union 3.02e-04 indep 1.54e-06 mmse 1.39e-04 ev 13877 | ratios ours 1.72 min 2.17 union 2.17 indep 0.0111
+T6R11|-10.0|Q rep            ours 7.83e-05 min 1.24e-04 union 1.24e-04 indep 2.31e-12 mmse 3.73e-05 ev 3730 | ratios ours 2.1 min 3.34 union 3.34 indep 6.2e-08
+T6R11|-10.0|Q MDS(4,2)       ours 2.80e-04 min 1.24e-04 union 7.10e-04 indep 7.62e-09 mmse 1.58e-04 ev 15810 | ratios ours 1.77 min 0.787 union 4.49 indep 4.82e-05
+T6R11|-10.0|Q MDS(4,3)       ours 9.36e-04 min 1.24e-04 union 2.03e-03 indep 9.31e-06 mmse 6.32e-04 ev 63164 | ratios ours 1.48 min 0.197 union 3.22 indep 0.0147
+T6R11|-10.0|S rep            ours 3.77e-05 min 6.98e-05 union 6.98e-05 indep 1.14e-17 mmse 1.79e-05 ev 1786 | ratios ours 2.11 min 3.91 union 3.91 indep 6.37e-13
+T6R11|-10.0|S MDS(6,2)       ours 1.19e-04 min 6.98e-05 union 5.17e-04 indep 4.77e-14 mmse 6.29e-05 ev 6290 | ratios ours 1.89 min 1.11 union 8.22 indep 7.58e-10
+T6R11|-10.0|S MDS(6,3)       ours 3.09e-04 min 6.98e-05 union 1.60e-03 indep 8.18e-11 mmse 1.79e-04 ev 17853 | ratios ours 1.73 min 0.391 union 8.94 indep 4.58e-07
+T8R11|0.0|(-1,+1)            ours 4.04e-05 min 5.02e-05 union 5.02e-05 indep 2.63e-08 mmse 1.17e-05 ev 1175 | ratios ours 3.43 min 4.27 union 4.27 indep 0.00224
+T8R11|0.0|(-2,+2)            ours 3.65e-05 min 4.56e-05 union 4.56e-05 indep 7.08e-08 mmse 1.42e-05 ev 1420 | ratios ours 2.57 min 3.21 union 3.21 indep 0.00499
+T8R11|0.0|(-2,+1)            ours 2.43e-05 min 3.00e-05 union 3.00e-05 indep 4.46e-08 mmse 7.08e-06 ev 708 | ratios ours 3.43 min 4.24 union 4.24 indep 0.0063
+T8R11|0.0|Q rep              ours 4.73e-06 min 7.59e-06 union 7.59e-06 indep 1.87e-15 mmse 9.40e-07 ev 94 | ratios ours 5.03 min 8.07 union 8.07 indep 1.99e-09
+T8R11|0.0|Q MDS(4,2)         ours 3.01e-05 min 7.59e-06 union 6.25e-05 indep 3.71e-11 mmse 6.51e-06 ev 651 | ratios ours 4.62 min 1.17 union 9.59 indep 5.7e-06
+T8R11|0.0|Q MDS(4,3)         ours 1.34e-04 min 7.59e-06 union 2.41e-04 indep 2.70e-07 mmse 4.93e-05 ev 4933 | ratios ours 2.71 min 0.154 union 4.89 indep 0.00548
+T8R11|0.0|S rep              ours 1.20e-06 min 2.38e-06 union 2.38e-06 indep 3.79e-22 mmse 3.10e-07 ev 31 | ratios ours 3.87 min 7.69 union 7.69 indep 1.22e-15
+T8R11|0.0|S MDS(6,2)         ours 6.42e-06 min 2.38e-06 union 2.24e-05 indep 9.21e-18 mmse 1.39e-06 ev 139 | ratios ours 4.62 min 1.71 union 16.1 indep 6.63e-12
+T8R11|0.0|S MDS(6,3)         ours 2.70e-05 min 2.38e-06 union 1.03e-04 indep 9.02e-14 mmse 5.93e-06 ev 593 | ratios ours 4.56 min 0.402 union 17.4 indep 1.52e-08
+T8R11|-5.0|(-1,+1)           ours 2.66e-04 min 3.24e-04 union 3.24e-04 indep 9.99e-07 mmse 9.80e-05 ev 9800 | ratios ours 2.72 min 3.31 union 3.31 indep 0.0102
+T8R11|-5.0|(-2,+2)           ours 3.37e-04 min 4.09e-04 union 4.09e-04 indep 2.59e-06 mmse 1.35e-04 ev 13460 | ratios ours 2.51 min 3.04 union 3.04 indep 0.0192
+T8R11|-5.0|(-2,+1)           ours 2.11e-04 min 2.54e-04 union 2.54e-04 indep 1.62e-06 mmse 7.11e-05 ev 7105 | ratios ours 2.97 min 3.58 union 3.58 indep 0.0228
+T8R11|-5.0|Q rep             ours 5.78e-05 min 8.59e-05 union 8.59e-05 indep 2.58e-12 mmse 1.22e-05 ev 1218 | ratios ours 4.75 min 7.05 union 7.05 indep 2.12e-07
+T8R11|-5.0|Q MDS(4,2)        ours 2.56e-04 min 8.59e-05 union 5.46e-04 indep 8.38e-09 mmse 7.19e-05 ev 7194 | ratios ours 3.55 min 1.19 union 7.59 indep 0.000116
+T8R11|-5.0|Q MDS(4,3)        ours 9.38e-04 min 8.59e-05 union 1.75e-03 indep 1.00e-05 mmse 4.21e-04 ev 42150 | ratios ours 2.23 min 0.204 union 4.14 indep 0.0237
+T8R11|-5.0|S rep             ours 2.17e-05 min 3.75e-05 union 3.75e-05 indep 1.76e-17 mmse 4.97e-06 ev 497 | ratios ours 4.37 min 7.55 union 7.55 indep 3.54e-12
+T8R11|-5.0|S MDS(6,2)        ours 9.04e-05 min 3.75e-05 union 3.10e-04 indep 7.05e-14 mmse 2.20e-05 ev 2197 | ratios ours 4.11 min 1.71 union 14.1 indep 3.21e-09
+T8R11|-5.0|S MDS(6,3)        ours 2.74e-04 min 3.75e-05 union 1.09e-03 indep 1.14e-10 mmse 7.75e-05 ev 7751 | ratios ours 3.53 min 0.484 union 14 indep 1.47e-06
+T8R11|-10.0|(-1,+1)          ours 1.72e-03 min 2.05e-03 union 2.05e-03 indep 2.97e-05 mmse 7.21e-04 ev 72122 | ratios ours 2.38 min 2.84 union 2.84 indep 0.0412
+T8R11|-10.0|(-2,+2)          ours 2.38e-03 min 2.84e-03 union 2.84e-03 indep 7.30e-05 mmse 1.10e-03 ev 109589 | ratios ours 2.18 min 2.59 union 2.59 indep 0.0666
+T8R11|-10.0|(-2,+1)          ours 1.54e-03 min 1.83e-03 union 1.83e-03 indep 4.66e-05 mmse 6.17e-04 ev 61684 | ratios ours 2.5 min 2.97 union 2.97 indep 0.0755
+T8R11|-10.0|Q rep            ours 5.33e-04 min 7.58e-04 union 7.58e-04 indep 2.17e-09 mmse 1.55e-04 ev 15511 | ratios ours 3.43 min 4.88 union 4.88 indep 1.4e-05
+T8R11|-10.0|Q MDS(4,2)       ours 1.89e-03 min 7.58e-04 union 4.13e-03 indep 1.30e-06 mmse 6.95e-04 ev 69530 | ratios ours 2.71 min 1.09 union 5.93 indep 0.00186
+T8R11|-10.0|Q MDS(4,3)       ours 5.87e-03 min 7.58e-04 union 1.14e-02 indep 2.86e-04 mmse 3.03e-03 ev 302507 | ratios ours 1.94 min 0.25 union 3.78 indep 0.0946
+T8R11|-10.0|S rep            ours 2.72e-04 min 4.35e-04 union 4.35e-04 indep 3.75e-13 mmse 7.74e-05 ev 7735 | ratios ours 3.52 min 5.62 union 5.62 indep 4.85e-09
+T8R11|-10.0|S MDS(6,2)       ours 8.98e-04 min 4.35e-04 union 3.07e-03 indep 2.81e-10 mmse 2.78e-04 ev 27832 | ratios ours 3.23 min 1.56 union 11 indep 1.01e-06
+T8R11|-10.0|S MDS(6,3)       ours 2.23e-03 min 4.35e-04 union 9.29e-03 indep 8.53e-08 mmse 8.25e-04 ev 82517 | ratios ours 2.7 min 0.527 union 11.3 indep 0.000103
+T8R8|0.0|(-1,+1)             ours 2.49e-02 min 2.56e-02 union 2.56e-02 indep 2.07e-03 mmse 2.94e-03 ev 293508 | ratios ours 8.49 min 8.73 union 8.73 indep 0.706
+T8R8|0.0|(-2,+2)             ours 2.42e-02 min 2.49e-02 union 2.49e-02 indep 2.02e-03 mmse 2.23e-03 ev 222999 | ratios ours 10.9 min 11.2 union 11.2 indep 0.905
+T8R8|0.0|(-2,+1)             ours 2.33e-02 min 2.39e-02 union 2.39e-02 indep 2.04e-03 mmse 2.04e-03 ev 203672 | ratios ours 11.4 min 11.7 union 11.7 indep 1
+T8R8|0.0|Q rep               ours 1.34e-02 min 1.39e-02 union 1.39e-02 indep 4.19e-06 mmse 9.12e-05 ev 9121 | ratios ours 146 min 152 union 152 indep 0.0459
+T8R8|0.0|Q MDS(4,2)          ours 2.81e-02 min 1.39e-02 union 3.48e-02 indep 3.58e-04 mmse 1.40e-03 ev 139537 | ratios ours 20.1 min 9.96 union 24.9 indep 0.256
+T8R8|0.0|Q MDS(4,3)          ours 4.94e-02 min 1.39e-02 union 6.21e-02 indep 1.15e-02 mmse 1.16e-02 ev 1163885 | ratios ours 4.24 min 1.19 union 5.33 indep 0.992
+T8R8|0.0|S rep               ours 9.64e-03 min 1.01e-02 union 1.01e-02 indep 1.26e-08 mmse 5.78e-06 ev 578 | ratios ours 1.67e+03 min 1.74e+03 union 1.74e+03 indep 0.00218
+T8R8|0.0|S MDS(6,2)          ours 1.98e-02 min 1.01e-02 union 2.64e-02 indep 1.51e-06 mmse 6.91e-05 ev 6911 | ratios ours 286 min 146 union 381 indep 0.0218
+T8R8|0.0|S MDS(6,3)          ours 3.16e-02 min 1.01e-02 union 4.67e-02 indep 7.55e-05 mmse 8.40e-04 ev 83981 | ratios ours 37.7 min 12 union 55.6 indep 0.0899
+T8R8|-5.0|(-1,+1)            ours 4.54e-02 min 4.67e-02 union 4.67e-02 indep 6.66e-03 mmse 5.97e-03 ev 597307 | ratios ours 7.61 min 7.83 union 7.83 indep 1.12
+T8R8|-5.0|(-2,+2)            ours 4.44e-02 min 4.57e-02 union 4.57e-02 indep 6.48e-03 mmse 4.99e-03 ev 499367 | ratios ours 8.89 min 9.14 union 9.14 indep 1.3
+T8R8|-5.0|(-2,+1)            ours 4.26e-02 min 4.38e-02 union 4.38e-02 indep 6.57e-03 mmse 4.39e-03 ev 439429 | ratios ours 9.7 min 9.97 union 9.97 indep 1.49
+T8R8|-5.0|Q rep              ours 2.43e-02 min 2.54e-02 union 2.54e-02 indep 4.32e-05 mmse 3.19e-04 ev 31878 | ratios ours 76.2 min 79.6 union 79.6 indep 0.135
+T8R8|-5.0|Q MDS(4,2)         ours 5.12e-02 min 2.54e-02 union 6.50e-02 indep 2.00e-03 mmse 3.41e-03 ev 341080 | ratios ours 15 min 7.44 union 19.1 indep 0.587
+T8R8|-5.0|Q MDS(4,3)         ours 8.97e-02 min 2.54e-02 union 1.15e-01 indep 3.53e-02 mmse 2.34e-02 ev 2337970 | ratios ours 3.84 min 1.09 union 4.91 indep 1.51
+T8R8|-5.0|S rep              ours 1.77e-02 min 1.85e-02 union 1.85e-02 indep 4.13e-07 mmse 6.07e-05 ev 6071 | ratios ours 291 min 305 union 305 indep 0.00681
+T8R8|-5.0|S MDS(6,2)         ours 3.62e-02 min 1.85e-02 union 5.03e-02 indep 2.68e-05 mmse 4.07e-04 ev 40685 | ratios ours 88.9 min 45.6 union 124 indep 0.0658
+T8R8|-5.0|S MDS(6,3)         ours 5.79e-02 min 1.85e-02 union 8.99e-02 indep 7.26e-04 mmse 2.71e-03 ev 271262 | ratios ours 21.3 min 6.83 union 33.1 indep 0.268
+T8R8|-10.0|(-1,+1)           ours 8.40e-02 min 8.65e-02 union 8.65e-02 indep 2.10e-02 mmse 1.37e-02 ev 1369221 | ratios ours 6.13 min 6.32 union 6.32 indep 1.54
+T8R8|-10.0|(-2,+2)           ours 8.36e-02 min 8.61e-02 union 8.61e-02 indep 2.06e-02 mmse 1.31e-02 ev 1311585 | ratios ours 6.37 min 6.56 union 6.56 indep 1.57
+T8R8|-10.0|(-2,+1)           ours 8.01e-02 min 8.24e-02 union 8.24e-02 indep 2.09e-02 mmse 1.11e-02 ev 1109964 | ratios ours 7.21 min 7.42 union 7.42 indep 1.88
+T8R8|-10.0|Q rep             ours 4.64e-02 min 4.89e-02 union 4.89e-02 indep 4.33e-04 mmse 1.49e-03 ev 149209 | ratios ours 31.1 min 32.8 union 32.8 indep 0.29
+T8R8|-10.0|Q MDS(4,2)        ours 9.60e-02 min 4.89e-02 union 1.26e-01 indep 1.07e-02 mmse 1.02e-02 ev 1021109 | ratios ours 9.4 min 4.79 union 12.3 indep 1.05
+T8R8|-10.0|Q MDS(4,3)        ours 1.63e-01 min 4.89e-02 union 2.13e-01 indep 1.02e-01 mmse 5.12e-02 ev 5115554 | ratios ours 3.18 min 0.955 union 4.16 indep 2
+T8R8|-10.0|S rep             ours 3.43e-02 min 3.65e-02 union 3.65e-02 indep 1.28e-05 mmse 5.29e-04 ev 52913 | ratios ours 64.8 min 68.9 union 68.9 indep 0.0242
+T8R8|-10.0|S MDS(6,2)        ours 6.92e-02 min 3.65e-02 union 1.03e-01 indep 4.40e-04 mmse 2.57e-03 ev 257214 | ratios ours 26.9 min 14.2 union 40 indep 0.171
+T8R8|-10.0|S MDS(6,3)        ours 1.09e-01 min 3.65e-02 union 1.80e-01 indep 6.36e-03 mmse 1.07e-02 ev 1073120 | ratios ours 10.2 min 3.4 union 16.8 indep 0.593
+indep underestimates (indep < MMSE): 68 of 78
+ours below MMSE anywhere: []

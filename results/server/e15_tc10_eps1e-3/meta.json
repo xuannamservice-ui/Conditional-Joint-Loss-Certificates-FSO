@@ -1,0 +1,13 @@
+{
+ "table": "~/jsac_paper1/results/e1_calib_tc10.npz",
+ "tau_c": 10.0,
+ "tau": 1,
+ "sig_e": 0.01,
+ "eps": 0.001,
+ "slots": 20000,
+ "V": 10.0,
+ "seed": 9501,
+ "n_cand": 66,
+ "fallback": 62,
+ "rejected_rate": 0.004900000058114529
+}

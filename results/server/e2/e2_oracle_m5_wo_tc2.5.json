@@ -1,0 +1,4989 @@
+{
+ "experiment": "E2-5 scenario verification",
+ "settings": {
+  "states": 2000,
+  "seed": 12501,
+  "nf": 100000,
+  "calib_states": 2000,
+  "calib_seed": 12502,
+  "nf_calib": 20000,
+  "chunk": 20000,
+  "tau_c": 2.5,
+  "tau": 1,
+  "s2": 2.5,
+  "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+  "snr_offset": -5.0,
+  "zmodel": "single"
+ },
+ "pac_table": "~/jsac_paper1/results/e2/pac_wo_tc2.5.npz",
+ "pac_table_meta": {
+  "s2": 2.5,
+  "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+  "tau_c": 2.5,
+  "chains": 4000000,
+  "seed": 12021,
+  "zeta": 0.05,
+  "n_cells": 14858,
+  "cp_level": 0.9999966348095303
+ },
+ "alpha": 36.06774951144996,
+ "beta": 560.6471584341758,
+ "rho": 0.8048064950109477,
+ "sigma_e": 0.01,
+ "eps": [
+  0.01,
+  0.001
+ ],
+ "Q": [
+  0.0,
+  1.0,
+  10.0,
+  100.0
+ ],
+ "V": 10.0,
+ "alpha_test": 0.01,
+ "cp_confidence": 0.95,
+ "node_set_K": 400,
+ "fallback": 62,
+ "lambda_grid": [
+  1e-08,
+  1.0,
+  161
+ ],
+ "conformal_lambda": {
+  "0.01|Q=0": 1.0,
+  "0.01|Q=1": 1.0,
+  "0.01|Q=10": 1.0,
+  "0.01|Q=100": 1.0,
+  "0.001|Q=0": 1.0,
+  "0.001|Q=1": 1.0,
+  "0.001|Q=10": 1.0,
+  "0.001|Q=100": 1.0
+ },
+ "candidates": [
+  {
+   "idx": 0,
+   "ms": "M8",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 7
+  },
+  {
+   "idx": 1,
+   "ms": "M8",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 7
+  },
+  {
+   "idx": 2,
+   "ms": "M8",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 7
+  },
+  {
+   "idx": 3,
+   "ms": "M8",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 7
+  },
+  {
+   "idx": 4,
+   "ms": "M8",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 7
+  },
+  {
+   "idx": 5,
+   "ms": "M8",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 7
+  },
+  {
+   "idx": 6,
+   "ms": "M8",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 7
+  },
+  {
+   "idx": 7,
+   "ms": "M8",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 7
+  },
+  {
+   "idx": 8,
+   "ms": "M8",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 7
+  },
+  {
+   "idx": 9,
+   "ms": "M8",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 7
+  },
+  {
+   "idx": 10,
+   "ms": "M8",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 7
+  },
+  {
+   "idx": 11,
+   "ms": "M8",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 7
+  },
+  {
+   "idx": 12,
+   "ms": "M8",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 7
+  },
+  {
+   "idx": 13,
+   "ms": "M8",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 7
+  },
+  {
+   "idx": 14,
+   "ms": "M8",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 7
+  },
+  {
+   "idx": 15,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 16,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 17,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 18,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.5,
+   "rate": 6
+  },
+  {
+   "idx": 19,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.71,
+   "rate": 6
+  },
+  {
+   "idx": 20,
+   "ms": "M8",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 1.0,
+   "rate": 6
+  },
+  {
+   "idx": 21,
+   "ms": "M8",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 22,
+   "ms": "M8",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 23,
+   "ms": "M8",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 24,
+   "ms": "M6",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 25,
+   "ms": "M6",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 26,
+   "ms": "M6",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 27,
+   "ms": "M6",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 28,
+   "ms": "M6",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 29,
+   "ms": "M6",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 30,
+   "ms": "M6",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 31,
+   "ms": "M6",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 32,
+   "ms": "M6",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 33,
+   "ms": "M6",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 34,
+   "ms": "M6",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 35,
+   "ms": "M6",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 36,
+   "ms": "M6",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 5
+  },
+  {
+   "idx": 37,
+   "ms": "M6",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 5
+  },
+  {
+   "idx": 38,
+   "ms": "M6",
+   "modes": [
+    -3,
+    3
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 5
+  },
+  {
+   "idx": 39,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 40,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 41,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 42,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.5,
+   "rate": 4
+  },
+  {
+   "idx": 43,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.71,
+   "rate": 4
+  },
+  {
+   "idx": 44,
+   "ms": "M6",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 1.0,
+   "rate": 4
+  },
+  {
+   "idx": 45,
+   "ms": "M6",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 46,
+   "ms": "M6",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 47,
+   "ms": "M6",
+   "modes": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "r": 3,
+   "k": 4,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 48,
+   "ms": "M4",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 49,
+   "ms": "M4",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 50,
+   "ms": "M4",
+   "modes": [
+    -1,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 51,
+   "ms": "M4",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 52,
+   "ms": "M4",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 53,
+   "ms": "M4",
+   "modes": [
+    -2,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 54,
+   "ms": "M4",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 55,
+   "ms": "M4",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 56,
+   "ms": "M4",
+   "modes": [
+    -2,
+    1
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 57,
+   "ms": "M4",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.5,
+   "rate": 3
+  },
+  {
+   "idx": 58,
+   "ms": "M4",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 0.71,
+   "rate": 3
+  },
+  {
+   "idx": 59,
+   "ms": "M4",
+   "modes": [
+    -1,
+    2
+   ],
+   "r": 1,
+   "k": 2,
+   "pw": 1.0,
+   "rate": 3
+  },
+  {
+   "idx": 60,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.5,
+   "rate": 1
+  },
+  {
+   "idx": 61,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 0.71,
+   "rate": 1
+  },
+  {
+   "idx": 62,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 1,
+   "k": 4,
+   "pw": 1.0,
+   "rate": 1
+  },
+  {
+   "idx": 63,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.5,
+   "rate": 2
+  },
+  {
+   "idx": 64,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 0.71,
+   "rate": 2
+  },
+  {
+   "idx": 65,
+   "ms": "M4",
+   "modes": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "r": 2,
+   "k": 3,
+   "pw": 1.0,
+   "rate": 2
+  }
+ ],
+ "summary": {
+  "eps=0.01|Q=0": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.886,
+    "goodput_mean": 6.8535721149999995,
+    "p_oracle_mean_accepted": 9.543000000000001e-05,
+    "p_oracle_max_accepted": 0.00292
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1999,
+    "rate_mean": 6.808,
+    "goodput_mean": 6.79054528,
+    "p_oracle_mean_accepted": 4.339669834917459e-05,
+    "p_oracle_max_accepted": 0.00128
+   },
+   "plugin": {
+    "violations": 10,
+    "violation_prob_cp95": 0.00846634820551852,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93473079,
+    "p_oracle_mean_accepted": 0.0003783650000000001,
+    "p_oracle_max_accepted": 0.02924
+   },
+   "conformal": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.9357245899999995,
+    "p_oracle_mean_accepted": 0.00032001,
+    "p_oracle_max_accepted": 0.00881
+   }
+  },
+  "eps=0.01|Q=1": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.886,
+    "goodput_mean": 6.8521669,
+    "p_oracle_mean_accepted": 0.00010147,
+    "p_oracle_max_accepted": 0.00432
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1999,
+    "rate_mean": 6.808,
+    "goodput_mean": 6.78929546,
+    "p_oracle_mean_accepted": 4.6568284142071036e-05,
+    "p_oracle_max_accepted": 0.00128
+   },
+   "plugin": {
+    "violations": 12,
+    "violation_prob_cp95": 0.009703194529571085,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93396141,
+    "p_oracle_mean_accepted": 0.00041337000000000004,
+    "p_oracle_max_accepted": 0.03824
+   },
+   "conformal": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.935024635,
+    "p_oracle_mean_accepted": 0.00032652500000000004,
+    "p_oracle_max_accepted": 0.00881
+   }
+  },
+  "eps=0.01|Q=10": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.886,
+    "goodput_mean": 6.8521669,
+    "p_oracle_mean_accepted": 0.00010147,
+    "p_oracle_max_accepted": 0.00432
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1999,
+    "rate_mean": 6.808,
+    "goodput_mean": 6.78929546,
+    "p_oracle_mean_accepted": 4.6568284142071036e-05,
+    "p_oracle_max_accepted": 0.00128
+   },
+   "plugin": {
+    "violations": 12,
+    "violation_prob_cp95": 0.009703194529571085,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93396141,
+    "p_oracle_mean_accepted": 0.00041337000000000004,
+    "p_oracle_max_accepted": 0.03824
+   },
+   "conformal": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.935024635,
+    "p_oracle_mean_accepted": 0.00032652500000000004,
+    "p_oracle_max_accepted": 0.00881
+   }
+  },
+  "eps=0.01|Q=100": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.065,
+    "goodput_mean": 6.041091875,
+    "p_oracle_mean_accepted": 8.3795e-05,
+    "p_oracle_max_accepted": 0.00432
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1999,
+    "rate_mean": 5.389,
+    "goodput_mean": 5.379896404999999,
+    "p_oracle_mean_accepted": 3.4047023511755884e-05,
+    "p_oracle_max_accepted": 0.00128
+   },
+   "plugin": {
+    "violations": 12,
+    "violation_prob_cp95": 0.009703194529571085,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93396141,
+    "p_oracle_mean_accepted": 0.00041337000000000004,
+    "p_oracle_max_accepted": 0.03824
+   },
+   "conformal": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 14,
+    "violation_prob_cp95": 0.010921660754660173,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.991,
+    "goodput_mean": 6.92578805,
+    "p_oracle_mean_accepted": 0.000330755,
+    "p_oracle_max_accepted": 0.00884
+   }
+  },
+  "eps=0.001|Q=0": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1940,
+    "rate_mean": 4.689,
+    "goodput_mean": 4.68828708,
+    "p_oracle_mean_accepted": 4.438144329896908e-06,
+    "p_oracle_max_accepted": 0.00051
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1925,
+    "rate_mean": 4.454,
+    "goodput_mean": 4.453805585,
+    "p_oracle_mean_accepted": 9.506493506493507e-07,
+    "p_oracle_max_accepted": 0.00017
+   },
+   "plugin": {
+    "violations": 95,
+    "violation_prob_cp95": 0.05608126188176723,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93546004,
+    "p_oracle_mean_accepted": 0.00036807500000000004,
+    "p_oracle_max_accepted": 0.02924
+   },
+   "conformal": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.992,
+    "goodput_mean": 6.937749635,
+    "p_oracle_mean_accepted": 0.00015604500000000003,
+    "p_oracle_max_accepted": 0.00083
+   }
+  },
+  "eps=0.001|Q=1": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1940,
+    "rate_mean": 4.689,
+    "goodput_mean": 4.688226485,
+    "p_oracle_mean_accepted": 4.6752577319587626e-06,
+    "p_oracle_max_accepted": 0.00051
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1925,
+    "rate_mean": 4.454,
+    "goodput_mean": 4.453782745000001,
+    "p_oracle_mean_accepted": 1.0233766233766235e-06,
+    "p_oracle_max_accepted": 0.00017
+   },
+   "plugin": {
+    "violations": 96,
+    "violation_prob_cp95": 0.05661953085499011,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93467988,
+    "p_oracle_mean_accepted": 0.00040336500000000004,
+    "p_oracle_max_accepted": 0.04138
+   },
+   "conformal": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.992,
+    "goodput_mean": 6.93511219,
+    "p_oracle_mean_accepted": 0.000165025,
+    "p_oracle_max_accepted": 0.00083
+   }
+  },
+  "eps=0.001|Q=10": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1940,
+    "rate_mean": 4.689,
+    "goodput_mean": 4.688226485,
+    "p_oracle_mean_accepted": 4.6752577319587626e-06,
+    "p_oracle_max_accepted": 0.00051
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1925,
+    "rate_mean": 4.454,
+    "goodput_mean": 4.453782745000001,
+    "p_oracle_mean_accepted": 1.0233766233766235e-06,
+    "p_oracle_max_accepted": 0.00017
+   },
+   "plugin": {
+    "violations": 96,
+    "violation_prob_cp95": 0.05661953085499011,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.93467988,
+    "p_oracle_mean_accepted": 0.00040336500000000004,
+    "p_oracle_max_accepted": 0.04138
+   },
+   "conformal": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.992,
+    "goodput_mean": 6.93511219,
+    "p_oracle_mean_accepted": 0.000165025,
+    "p_oracle_max_accepted": 0.00083
+   }
+  },
+  "eps=0.001|Q=100": {
+   "ours": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1940,
+    "rate_mean": 3.676,
+    "goodput_mean": 3.67562893,
+    "p_oracle_mean_accepted": 3.81958762886598e-06,
+    "p_oracle_max_accepted": 0.00051
+   },
+   "ours_k1": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 1925,
+    "rate_mean": 3.06,
+    "goodput_mean": 3.05994712,
+    "p_oracle_mean_accepted": 6.805194805194805e-07,
+    "p_oracle_max_accepted": 0.0001
+   },
+   "plugin": {
+    "violations": 96,
+    "violation_prob_cp95": 0.05661953085499011,
+    "accepted": 2000,
+    "rate_mean": 6.993,
+    "goodput_mean": 6.92790345,
+    "p_oracle_mean_accepted": 0.00039879000000000005,
+    "p_oracle_max_accepted": 0.04138
+   },
+   "conformal": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "maxrate": {
+    "violations": 99,
+    "violation_prob_cp95": 0.05823295567271825,
+    "accepted": 2000,
+    "rate_mean": 7.0,
+    "goodput_mean": 6.933382025000001,
+    "p_oracle_mean_accepted": 0.000430475,
+    "p_oracle_max_accepted": 0.03219
+   },
+   "oracle_cp": {
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "accepted": 2000,
+    "rate_mean": 6.9045,
+    "goodput_mean": 6.84522704,
+    "p_oracle_mean_accepted": 0.00016224,
+    "p_oracle_max_accepted": 0.00083
+   }
+  }
+ },
+ "results": {
+  "0.01": {
+   "detectable": {
+    "n_f": 100000,
+    "critical_losses": 1075,
+    "p_detected_power90": 0.011169847042693642,
+    "ratio_detected_power90": 1.1169847042693641
+   },
+   "pairs_certified": {
+    "pairs": 108243,
+    "states_with_pair": 2000,
+    "mean_pairs_per_state": 54.1215,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.004751335759279367,
+      "0.99": 0.054963506440557544,
+      "0.999": 0.21766678106559342,
+      "1.0": 0.9425856524143097
+     },
+     "zero_losses": 90405,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      11506,
+      5821,
+      455,
+      56,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.004486516522374683,
+     "mean_p": 9.914082203930044e-06,
+     "mean_value": 0.0022097505167957316
+    }
+   },
+   "pairs_certified_k1": {
+    "pairs": 95205,
+    "states_with_pair": 1999,
+    "mean_pairs_per_state": 47.6025,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.0014555277236719584,
+      "0.99": 0.023007535316706625,
+      "0.999": 0.09640869495970242,
+      "1.0": 0.4577804067225767
+     },
+     "zero_losses": 84284,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      8533,
+      2295,
+      89,
+      4,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.0017830492772398247,
+     "mean_p": 4.5684575389948015e-06,
+     "mean_value": 0.002562160001582689
+    }
+   },
+   "pairs_plugin": {
+    "pairs": 131834,
+    "states_with_pair": 2000,
+    "mean_pairs_per_state": 65.917,
+    "H0_p_le_value": {
+     "significant_pairs": 33369,
+     "significant_pairs_bonferroni_all": 33076,
+     "states_any_significant": 1996,
+     "states_any_significant_cp95": 0.9993165615619543,
+     "states_any_significant_bonferroni_in_state": 1996,
+     "states_any_significant_bonferroni_in_state_cp95": 0.9993165615619543
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 101,
+     "significant_pairs_bonferroni_all": 87,
+     "states_any_significant": 47,
+     "states_any_significant_cp95": 0.02987048757925753,
+     "states_any_significant_bonferroni_in_state": 42,
+     "states_any_significant_bonferroni_in_state_cp95": 0.027078040863635838
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 3000000000.0,
+      "0.99": 45000000000.0,
+      "0.999": 230179875511.94672,
+      "1.0": 1434833568043.401
+     },
+     "zero_losses": 98326,
+     "gt_1": 33417,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      3,
+      19,
+      26,
+      43,
+      64,
+      80,
+      33273
+     ],
+     "sum_p_over_sum_value": 27.128408595685524,
+     "mean_p": 6.877558141298906e-05,
+     "mean_value": 2.535186727610961e-06
+    }
+   },
+   "policies": {
+    "ours|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 9.543000000000001e-05,
+     "p_oracle_max_accepted": 0.00292,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 9.543000000000001e-05,
+     "rate_mean": 6.886,
+     "rate_mean_accepted": 6.886,
+     "goodput_mean": 6.8535721149999995,
+     "power_mean": 0.616735,
+     "cert_mean_selected_accepted": 0.006122575431977985,
+     "plug_mean_selected_accepted": 2.1433548247079663e-07,
+     "selected_counts": [
+      [
+       0,
+       983
+      ],
+      [
+       1,
+       623
+      ],
+      [
+       2,
+       157
+      ],
+      [
+       3,
+       33
+      ],
+      [
+       4,
+       16
+      ],
+      [
+       5,
+       17
+      ],
+      [
+       6,
+       17
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       6
+      ],
+      [
+       13,
+       12
+      ],
+      [
+       14,
+       5
+      ],
+      [
+       24,
+       104
+      ],
+      [
+       25,
+       4
+      ],
+      [
+       26,
+       3
+      ],
+      [
+       29,
+       1
+      ],
+      [
+       50,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=0": {
+     "accepted": 1999,
+     "rejection_rate": 0.0004999999999999449,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014974930811077142,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.339669834917459e-05,
+     "p_oracle_max_accepted": 0.00128,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.338000000000001e-05,
+     "rate_mean": 6.808,
+     "rate_mean_accepted": 6.810905452726363,
+     "goodput_mean": 6.79054528,
+     "power_mean": 0.731115,
+     "cert_mean_selected_accepted": 0.004003733809183167,
+     "plug_mean_selected_accepted": 3.795633009105551e-11,
+     "selected_counts": [
+      [
+       0,
+       427
+      ],
+      [
+       1,
+       776
+      ],
+      [
+       2,
+       448
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       4,
+       41
+      ],
+      [
+       5,
+       38
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       10
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       14,
+       13
+      ],
+      [
+       24,
+       115
+      ],
+      [
+       25,
+       25
+      ],
+      [
+       26,
+       35
+      ],
+      [
+       27,
+       1
+      ],
+      [
+       28,
+       1
+      ],
+      [
+       29,
+       6
+      ],
+      [
+       34,
+       1
+      ],
+      [
+       35,
+       1
+      ],
+      [
+       37,
+       1
+      ],
+      [
+       38,
+       1
+      ],
+      [
+       49,
+       1
+      ],
+      [
+       62,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 10,
+     "violation_prob_cp95": 0.00846634820551852,
+     "violation_prob_given_accepted_cp95": 0.00846634820551852,
+     "significant_incl_fallback": 10,
+     "significant_incl_fallback_cp95": 0.00846634820551852,
+     "p_oracle_mean_accepted": 0.0003783650000000001,
+     "p_oracle_max_accepted": 0.02924,
+     "p_oracle_gt_eps_accepted": 10,
+     "p_oracle_mean_all": 0.0003783650000000001,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93473079,
+     "power_mean": 0.501775,
+     "cert_mean_selected_accepted": 0.016831839508694997,
+     "plug_mean_selected_accepted": 1.9610272663141807e-05,
+     "selected_counts": [
+      [
+       0,
+       1990
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "value_violations": 1902,
+     "value_violation_prob_cp95": 0.9586940761868554
+    },
+    "conformal|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00032001,
+     "p_oracle_max_accepted": 0.00881,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00032001,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.9357245899999995,
+     "power_mean": 0.50176,
+     "cert_mean_selected_accepted": 0.01756805484063704,
+     "plug_mean_selected_accepted": 0.0007513385519464657,
+     "selected_counts": [
+      [
+       0,
+       1986
+      ],
+      [
+       1,
+       12
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00010147,
+     "p_oracle_max_accepted": 0.00432,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00010147,
+     "rate_mean": 6.886,
+     "rate_mean_accepted": 6.886,
+     "goodput_mean": 6.8521669,
+     "power_mean": 0.6032199999999999,
+     "cert_mean_selected_accepted": 0.006269460057840104,
+     "plug_mean_selected_accepted": 2.1433342193871877e-07,
+     "selected_counts": [
+      [
+       0,
+       983
+      ],
+      [
+       1,
+       585
+      ],
+      [
+       2,
+       105
+      ],
+      [
+       3,
+       50
+      ],
+      [
+       4,
+       39
+      ],
+      [
+       5,
+       15
+      ],
+      [
+       6,
+       38
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       20
+      ],
+      [
+       10,
+       9
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       6
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       14,
+       5
+      ],
+      [
+       24,
+       104
+      ],
+      [
+       25,
+       3
+      ],
+      [
+       28,
+       2
+      ],
+      [
+       29,
+       1
+      ],
+      [
+       30,
+       1
+      ],
+      [
+       34,
+       1
+      ],
+      [
+       50,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=1": {
+     "accepted": 1999,
+     "rejection_rate": 0.0004999999999999449,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014974930811077142,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.6568284142071036e-05,
+     "p_oracle_max_accepted": 0.00128,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.655000000000001e-05,
+     "rate_mean": 6.808,
+     "rate_mean_accepted": 6.810905452726363,
+     "goodput_mean": 6.78929546,
+     "power_mean": 0.7079550000000001,
+     "cert_mean_selected_accepted": 0.004257410322573402,
+     "plug_mean_selected_accepted": 3.7853362546962575e-11,
+     "selected_counts": [
+      [
+       0,
+       427
+      ],
+      [
+       1,
+       742
+      ],
+      [
+       2,
+       361
+      ],
+      [
+       3,
+       24
+      ],
+      [
+       4,
+       65
+      ],
+      [
+       5,
+       30
+      ],
+      [
+       6,
+       32
+      ],
+      [
+       7,
+       31
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       10,
+       29
+      ],
+      [
+       11,
+       10
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       13
+      ],
+      [
+       24,
+       115
+      ],
+      [
+       25,
+       17
+      ],
+      [
+       26,
+       15
+      ],
+      [
+       27,
+       3
+      ],
+      [
+       28,
+       7
+      ],
+      [
+       29,
+       4
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       31,
+       7
+      ],
+      [
+       33,
+       3
+      ],
+      [
+       34,
+       4
+      ],
+      [
+       35,
+       1
+      ],
+      [
+       37,
+       5
+      ],
+      [
+       38,
+       1
+      ],
+      [
+       49,
+       1
+      ],
+      [
+       62,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 12,
+     "violation_prob_cp95": 0.009703194529571085,
+     "violation_prob_given_accepted_cp95": 0.009703194529571085,
+     "significant_incl_fallback": 12,
+     "significant_incl_fallback_cp95": 0.009703194529571085,
+     "p_oracle_mean_accepted": 0.00041337000000000004,
+     "p_oracle_max_accepted": 0.03824,
+     "p_oracle_gt_eps_accepted": 12,
+     "p_oracle_mean_all": 0.00041337000000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93396141,
+     "power_mean": 0.50021,
+     "cert_mean_selected_accepted": 0.01798594511124834,
+     "plug_mean_selected_accepted": 2.1149808013896376e-05,
+     "selected_counts": [
+      [
+       0,
+       1990
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       13,
+       1
+      ]
+     ],
+     "value_violations": 1906,
+     "value_violation_prob_cp95": 0.9605362630063276
+    },
+    "conformal|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00032652500000000004,
+     "p_oracle_max_accepted": 0.00881,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00032652500000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.935024635,
+     "power_mean": 0.500985,
+     "cert_mean_selected_accepted": 0.01776242284875948,
+     "plug_mean_selected_accepted": 0.0007408971565076765,
+     "selected_counts": [
+      [
+       0,
+       1986
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       12,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00010147,
+     "p_oracle_max_accepted": 0.00432,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00010147,
+     "rate_mean": 6.886,
+     "rate_mean_accepted": 6.886,
+     "goodput_mean": 6.8521669,
+     "power_mean": 0.6032199999999999,
+     "cert_mean_selected_accepted": 0.006269460057840104,
+     "plug_mean_selected_accepted": 2.1433342193871877e-07,
+     "selected_counts": [
+      [
+       0,
+       983
+      ],
+      [
+       1,
+       585
+      ],
+      [
+       2,
+       105
+      ],
+      [
+       3,
+       50
+      ],
+      [
+       4,
+       39
+      ],
+      [
+       5,
+       15
+      ],
+      [
+       6,
+       38
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       20
+      ],
+      [
+       10,
+       9
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       6
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       14,
+       5
+      ],
+      [
+       24,
+       104
+      ],
+      [
+       25,
+       3
+      ],
+      [
+       28,
+       2
+      ],
+      [
+       29,
+       1
+      ],
+      [
+       30,
+       1
+      ],
+      [
+       34,
+       1
+      ],
+      [
+       50,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=10": {
+     "accepted": 1999,
+     "rejection_rate": 0.0004999999999999449,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014974930811077142,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.6568284142071036e-05,
+     "p_oracle_max_accepted": 0.00128,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.655000000000001e-05,
+     "rate_mean": 6.808,
+     "rate_mean_accepted": 6.810905452726363,
+     "goodput_mean": 6.78929546,
+     "power_mean": 0.7079550000000001,
+     "cert_mean_selected_accepted": 0.004257410322573402,
+     "plug_mean_selected_accepted": 3.7853362546962575e-11,
+     "selected_counts": [
+      [
+       0,
+       427
+      ],
+      [
+       1,
+       742
+      ],
+      [
+       2,
+       361
+      ],
+      [
+       3,
+       24
+      ],
+      [
+       4,
+       65
+      ],
+      [
+       5,
+       30
+      ],
+      [
+       6,
+       32
+      ],
+      [
+       7,
+       31
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       10,
+       29
+      ],
+      [
+       11,
+       10
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       13
+      ],
+      [
+       24,
+       115
+      ],
+      [
+       25,
+       17
+      ],
+      [
+       26,
+       15
+      ],
+      [
+       27,
+       3
+      ],
+      [
+       28,
+       7
+      ],
+      [
+       29,
+       4
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       31,
+       7
+      ],
+      [
+       33,
+       3
+      ],
+      [
+       34,
+       4
+      ],
+      [
+       35,
+       1
+      ],
+      [
+       37,
+       5
+      ],
+      [
+       38,
+       1
+      ],
+      [
+       49,
+       1
+      ],
+      [
+       62,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 12,
+     "violation_prob_cp95": 0.009703194529571085,
+     "violation_prob_given_accepted_cp95": 0.009703194529571085,
+     "significant_incl_fallback": 12,
+     "significant_incl_fallback_cp95": 0.009703194529571085,
+     "p_oracle_mean_accepted": 0.00041337000000000004,
+     "p_oracle_max_accepted": 0.03824,
+     "p_oracle_gt_eps_accepted": 12,
+     "p_oracle_mean_all": 0.00041337000000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93396141,
+     "power_mean": 0.50021,
+     "cert_mean_selected_accepted": 0.01798594511124834,
+     "plug_mean_selected_accepted": 2.1149808013896376e-05,
+     "selected_counts": [
+      [
+       0,
+       1990
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       13,
+       1
+      ]
+     ],
+     "value_violations": 1906,
+     "value_violation_prob_cp95": 0.9605362630063276
+    },
+    "conformal|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00032652500000000004,
+     "p_oracle_max_accepted": 0.00881,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00032652500000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.935024635,
+     "power_mean": 0.500985,
+     "cert_mean_selected_accepted": 0.01776242284875948,
+     "plug_mean_selected_accepted": 0.0007408971565076765,
+     "selected_counts": [
+      [
+       0,
+       1986
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       12,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 8.3795e-05,
+     "p_oracle_max_accepted": 0.00432,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 8.3795e-05,
+     "rate_mean": 6.065,
+     "rate_mean_accepted": 6.065,
+     "goodput_mean": 6.041091875,
+     "power_mean": 0.500355,
+     "cert_mean_selected_accepted": 0.005160298357507463,
+     "plug_mean_selected_accepted": 4.3209401274000334e-08,
+     "selected_counts": [
+      [
+       0,
+       983
+      ],
+      [
+       3,
+       50
+      ],
+      [
+       6,
+       38
+      ],
+      [
+       9,
+       20
+      ],
+      [
+       12,
+       6
+      ],
+      [
+       24,
+       829
+      ],
+      [
+       27,
+       25
+      ],
+      [
+       30,
+       7
+      ],
+      [
+       33,
+       2
+      ],
+      [
+       36,
+       7
+      ],
+      [
+       37,
+       1
+      ],
+      [
+       48,
+       29
+      ],
+      [
+       50,
+       1
+      ],
+      [
+       51,
+       1
+      ],
+      [
+       57,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=100": {
+     "accepted": 1999,
+     "rejection_rate": 0.0004999999999999449,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014974930811077142,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 3.4047023511755884e-05,
+     "p_oracle_max_accepted": 0.00128,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 3.4035e-05,
+     "rate_mean": 5.389,
+     "rate_mean_accepted": 5.391195597798899,
+     "goodput_mean": 5.379896404999999,
+     "power_mean": 0.501865,
+     "cert_mean_selected_accepted": 0.0030609303430614745,
+     "plug_mean_selected_accepted": 2.1603260268434652e-11,
+     "selected_counts": [
+      [
+       0,
+       427
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       24
+      ],
+      [
+       6,
+       32
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       24,
+       1275
+      ],
+      [
+       25,
+       1
+      ],
+      [
+       27,
+       56
+      ],
+      [
+       28,
+       1
+      ],
+      [
+       30,
+       15
+      ],
+      [
+       31,
+       1
+      ],
+      [
+       33,
+       12
+      ],
+      [
+       34,
+       1
+      ],
+      [
+       36,
+       8
+      ],
+      [
+       37,
+       1
+      ],
+      [
+       38,
+       1
+      ],
+      [
+       48,
+       90
+      ],
+      [
+       49,
+       7
+      ],
+      [
+       51,
+       13
+      ],
+      [
+       54,
+       2
+      ],
+      [
+       57,
+       6
+      ],
+      [
+       62,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 12,
+     "violation_prob_cp95": 0.009703194529571085,
+     "violation_prob_given_accepted_cp95": 0.009703194529571085,
+     "significant_incl_fallback": 12,
+     "significant_incl_fallback_cp95": 0.009703194529571085,
+     "p_oracle_mean_accepted": 0.00041337000000000004,
+     "p_oracle_max_accepted": 0.03824,
+     "p_oracle_gt_eps_accepted": 12,
+     "p_oracle_mean_all": 0.00041337000000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93396141,
+     "power_mean": 0.50021,
+     "cert_mean_selected_accepted": 0.01798594511124834,
+     "plug_mean_selected_accepted": 2.1149808013896376e-05,
+     "selected_counts": [
+      [
+       0,
+       1990
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       13,
+       1
+      ]
+     ],
+     "value_violations": 1906,
+     "value_violation_prob_cp95": 0.9605362630063276
+    },
+    "conformal|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 14,
+     "violation_prob_cp95": 0.010921660754660173,
+     "violation_prob_given_accepted_cp95": 0.010921660754660173,
+     "significant_incl_fallback": 14,
+     "significant_incl_fallback_cp95": 0.010921660754660173,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 14,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.000330755,
+     "p_oracle_max_accepted": 0.00884,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.000330755,
+     "rate_mean": 6.991,
+     "rate_mean_accepted": 6.991,
+     "goodput_mean": 6.92578805,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018875070039843914,
+     "plug_mean_selected_accepted": 0.0007591791145461211,
+     "selected_counts": [
+      [
+       0,
+       1986
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       39,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    }
+   }
+  },
+  "0.001": {
+   "detectable": {
+    "n_f": 100000,
+    "critical_losses": 125,
+    "p_detected_power90": 0.0013951437921153461,
+    "ratio_detected_power90": 1.395143792115346
+   },
+   "pairs_certified": {
+    "pairs": 51006,
+    "states_with_pair": 1940,
+    "mean_pairs_per_state": 25.503,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.0,
+      "0.99": 0.033867953523099376,
+      "0.999": 0.16642534445118198,
+      "1.0": 0.9177455924799149
+     },
+     "zero_losses": 49486,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      0,
+      1393,
+      109,
+      18,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.0015185305713927774,
+     "mean_p": 7.001137121123005e-07,
+     "mean_value": 0.0004610468338942725
+    }
+   },
+   "pairs_certified_k1": {
+    "pairs": 38567,
+    "states_with_pair": 1925,
+    "mean_pairs_per_state": 19.2835,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.0,
+      "0.99": 0.012388720407314945,
+      "0.999": 0.059293629936196884,
+      "1.0": 0.24576783145449374
+     },
+     "zero_losses": 38085,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      0,
+      466,
+      16,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.00044267037308881504,
+     "mean_p": 2.2091425311795056e-07,
+     "mean_value": 0.0004990491041369681
+    }
+   },
+   "pairs_plugin": {
+    "pairs": 131754,
+    "states_with_pair": 2000,
+    "mean_pairs_per_state": 65.877,
+    "H0_p_le_value": {
+     "significant_pairs": 33339,
+     "significant_pairs_bonferroni_all": 33046,
+     "states_any_significant": 1996,
+     "states_any_significant_cp95": 0.9993165615619543,
+     "states_any_significant_bonferroni_in_state": 1996,
+     "states_any_significant_bonferroni_in_state_cp95": 0.9993165615619543
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 1273,
+     "significant_pairs_bonferroni_all": 992,
+     "states_any_significant": 337,
+     "states_any_significant_cp95": 0.1828754132743171,
+     "states_any_significant_bonferroni_in_state": 307,
+     "states_any_significant_bonferroni_in_state_cp95": 0.16738366697464435
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 3000000000.0,
+      "0.99": 45000000000.0,
+      "0.999": 230354677383.5813,
+      "1.0": 1434833568043.401
+     },
+     "zero_losses": 98322,
+     "gt_1": 33387,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      0,
+      8,
+      14,
+      23,
+      53,
+      65,
+      33269
+     ],
+     "sum_p_over_sum_value": 143.73210837960897,
+     "mean_p": 6.47991711826586e-05,
+     "mean_value": 4.5083295523306714e-07
+    }
+   },
+   "policies": {
+    "ours|Q=0": {
+     "accepted": 1940,
+     "rejection_rate": 0.030000000000000027,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001543000242740539,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.438144329896908e-06,
+     "p_oracle_max_accepted": 0.00051,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.309999999999999e-06,
+     "rate_mean": 4.689,
+     "rate_mean_accepted": 4.8030927835051545,
+     "goodput_mean": 4.68828708,
+     "power_mean": 0.6900700000000001,
+     "cert_mean_selected_accepted": 0.00070422420835096,
+     "plug_mean_selected_accepted": 1.0000000004676065e-14,
+     "selected_counts": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       65
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       24,
+       460
+      ],
+      [
+       25,
+       541
+      ],
+      [
+       26,
+       218
+      ],
+      [
+       27,
+       51
+      ],
+      [
+       28,
+       114
+      ],
+      [
+       29,
+       28
+      ],
+      [
+       30,
+       45
+      ],
+      [
+       31,
+       20
+      ],
+      [
+       32,
+       17
+      ],
+      [
+       33,
+       8
+      ],
+      [
+       34,
+       5
+      ],
+      [
+       35,
+       5
+      ],
+      [
+       36,
+       7
+      ],
+      [
+       37,
+       38
+      ],
+      [
+       38,
+       12
+      ],
+      [
+       48,
+       112
+      ],
+      [
+       49,
+       13
+      ],
+      [
+       50,
+       11
+      ],
+      [
+       51,
+       130
+      ],
+      [
+       52,
+       2
+      ],
+      [
+       53,
+       7
+      ],
+      [
+       57,
+       1
+      ],
+      [
+       59,
+       5
+      ],
+      [
+       62,
+       60
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=0": {
+     "accepted": 1925,
+     "rejection_rate": 0.03749999999999998,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015550142681622454,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 9.506493506493507e-07,
+     "p_oracle_max_accepted": 0.00017,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 9.200000000000001e-07,
+     "rate_mean": 4.454,
+     "rate_mean_accepted": 4.588571428571429,
+     "goodput_mean": 4.453805585,
+     "power_mean": 0.803315,
+     "cert_mean_selected_accepted": 0.0005501618830854284,
+     "plug_mean_selected_accepted": 9.999999999999998e-15,
+     "selected_counts": [
+      [
+       2,
+       5
+      ],
+      [
+       24,
+       74
+      ],
+      [
+       25,
+       548
+      ],
+      [
+       26,
+       486
+      ],
+      [
+       27,
+       5
+      ],
+      [
+       28,
+       71
+      ],
+      [
+       29,
+       148
+      ],
+      [
+       30,
+       19
+      ],
+      [
+       31,
+       39
+      ],
+      [
+       32,
+       27
+      ],
+      [
+       33,
+       1
+      ],
+      [
+       34,
+       13
+      ],
+      [
+       35,
+       19
+      ],
+      [
+       36,
+       1
+      ],
+      [
+       37,
+       18
+      ],
+      [
+       38,
+       50
+      ],
+      [
+       48,
+       117
+      ],
+      [
+       49,
+       55
+      ],
+      [
+       50,
+       62
+      ],
+      [
+       51,
+       133
+      ],
+      [
+       52,
+       8
+      ],
+      [
+       53,
+       13
+      ],
+      [
+       56,
+       9
+      ],
+      [
+       58,
+       1
+      ],
+      [
+       59,
+       3
+      ],
+      [
+       62,
+       75
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 95,
+     "violation_prob_cp95": 0.05608126188176723,
+     "violation_prob_given_accepted_cp95": 0.05608126188176723,
+     "significant_incl_fallback": 95,
+     "significant_incl_fallback_cp95": 0.05608126188176723,
+     "p_oracle_mean_accepted": 0.00036807500000000004,
+     "p_oracle_max_accepted": 0.02924,
+     "p_oracle_gt_eps_accepted": 119,
+     "p_oracle_mean_all": 0.00036807500000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93546004,
+     "power_mean": 0.50255,
+     "cert_mean_selected_accepted": 0.016746819101958202,
+     "plug_mean_selected_accepted": 2.694925690536187e-06,
+     "selected_counts": [
+      [
+       0,
+       1984
+      ],
+      [
+       1,
+       10
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "value_violations": 1908,
+     "value_violation_prob_cp95": 0.9614559115293355
+    },
+    "conformal|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00015604500000000003,
+     "p_oracle_max_accepted": 0.00083,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00015604500000000003,
+     "rate_mean": 6.992,
+     "rate_mean_accepted": 6.992,
+     "goodput_mean": 6.937749635,
+     "power_mean": 0.52146,
+     "cert_mean_selected_accepted": 0.01556308694693406,
+     "plug_mean_selected_accepted": 0.00037310269155845936,
+     "selected_counts": [
+      [
+       0,
+       1855
+      ],
+      [
+       1,
+       102
+      ],
+      [
+       2,
+       29
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       17,
+       8
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=1": {
+     "accepted": 1940,
+     "rejection_rate": 0.030000000000000027,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001543000242740539,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.6752577319587626e-06,
+     "p_oracle_max_accepted": 0.00051,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.54e-06,
+     "rate_mean": 4.689,
+     "rate_mean_accepted": 4.8030927835051545,
+     "goodput_mean": 4.688226485,
+     "power_mean": 0.66335,
+     "cert_mean_selected_accepted": 0.0007328715183425007,
+     "plug_mean_selected_accepted": 1.0000000125389501e-14,
+     "selected_counts": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       65
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       24,
+       460
+      ],
+      [
+       25,
+       503
+      ],
+      [
+       26,
+       115
+      ],
+      [
+       27,
+       65
+      ],
+      [
+       28,
+       131
+      ],
+      [
+       29,
+       20
+      ],
+      [
+       30,
+       84
+      ],
+      [
+       31,
+       38
+      ],
+      [
+       32,
+       16
+      ],
+      [
+       33,
+       37
+      ],
+      [
+       34,
+       20
+      ],
+      [
+       35,
+       4
+      ],
+      [
+       36,
+       10
+      ],
+      [
+       37,
+       54
+      ],
+      [
+       38,
+       12
+      ],
+      [
+       48,
+       112
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       50,
+       4
+      ],
+      [
+       51,
+       130
+      ],
+      [
+       52,
+       4
+      ],
+      [
+       53,
+       5
+      ],
+      [
+       55,
+       4
+      ],
+      [
+       57,
+       2
+      ],
+      [
+       58,
+       3
+      ],
+      [
+       59,
+       5
+      ],
+      [
+       62,
+       60
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=1": {
+     "accepted": 1925,
+     "rejection_rate": 0.03749999999999998,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015550142681622454,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.0233766233766235e-06,
+     "p_oracle_max_accepted": 0.00017,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 9.900000000000003e-07,
+     "rate_mean": 4.454,
+     "rate_mean_accepted": 4.588571428571429,
+     "goodput_mean": 4.453782745000001,
+     "power_mean": 0.7749350000000002,
+     "cert_mean_selected_accepted": 0.0005690328120883021,
+     "plug_mean_selected_accepted": 9.999999999999998e-15,
+     "selected_counts": [
+      [
+       2,
+       5
+      ],
+      [
+       24,
+       74
+      ],
+      [
+       25,
+       533
+      ],
+      [
+       26,
+       378
+      ],
+      [
+       27,
+       6
+      ],
+      [
+       28,
+       110
+      ],
+      [
+       29,
+       110
+      ],
+      [
+       30,
+       26
+      ],
+      [
+       31,
+       88
+      ],
+      [
+       32,
+       26
+      ],
+      [
+       33,
+       11
+      ],
+      [
+       34,
+       62
+      ],
+      [
+       35,
+       19
+      ],
+      [
+       36,
+       2
+      ],
+      [
+       37,
+       24
+      ],
+      [
+       38,
+       50
+      ],
+      [
+       48,
+       117
+      ],
+      [
+       49,
+       44
+      ],
+      [
+       50,
+       38
+      ],
+      [
+       51,
+       140
+      ],
+      [
+       52,
+       21
+      ],
+      [
+       53,
+       11
+      ],
+      [
+       54,
+       1
+      ],
+      [
+       55,
+       7
+      ],
+      [
+       56,
+       8
+      ],
+      [
+       57,
+       3
+      ],
+      [
+       58,
+       8
+      ],
+      [
+       59,
+       3
+      ],
+      [
+       62,
+       75
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 96,
+     "violation_prob_cp95": 0.05661953085499011,
+     "violation_prob_given_accepted_cp95": 0.05661953085499011,
+     "significant_incl_fallback": 96,
+     "significant_incl_fallback_cp95": 0.05661953085499011,
+     "p_oracle_mean_accepted": 0.00040336500000000004,
+     "p_oracle_max_accepted": 0.04138,
+     "p_oracle_gt_eps_accepted": 120,
+     "p_oracle_mean_all": 0.00040336500000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93467988,
+     "power_mean": 0.500815,
+     "cert_mean_selected_accepted": 0.01733549030866793,
+     "plug_mean_selected_accepted": 1.724272922802504e-06,
+     "selected_counts": [
+      [
+       0,
+       1984
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "value_violations": 1912,
+     "value_violation_prob_cp95": 0.9632921666802211
+    },
+    "conformal|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=1": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.000165025,
+     "p_oracle_max_accepted": 0.00083,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.000165025,
+     "rate_mean": 6.992,
+     "rate_mean_accepted": 6.992,
+     "goodput_mean": 6.93511219,
+     "power_mean": 0.5112599999999999,
+     "cert_mean_selected_accepted": 0.016290888428325774,
+     "plug_mean_selected_accepted": 0.0004048641455352562,
+     "selected_counts": [
+      [
+       0,
+       1855
+      ],
+      [
+       1,
+       39
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       37
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       3
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       17,
+       3
+      ],
+      [
+       31,
+       4
+      ],
+      [
+       34,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=10": {
+     "accepted": 1940,
+     "rejection_rate": 0.030000000000000027,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001543000242740539,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 4.6752577319587626e-06,
+     "p_oracle_max_accepted": 0.00051,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 4.54e-06,
+     "rate_mean": 4.689,
+     "rate_mean_accepted": 4.8030927835051545,
+     "goodput_mean": 4.688226485,
+     "power_mean": 0.66335,
+     "cert_mean_selected_accepted": 0.0007328715183425007,
+     "plug_mean_selected_accepted": 1.0000000125389501e-14,
+     "selected_counts": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       65
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       24,
+       460
+      ],
+      [
+       25,
+       503
+      ],
+      [
+       26,
+       115
+      ],
+      [
+       27,
+       65
+      ],
+      [
+       28,
+       131
+      ],
+      [
+       29,
+       20
+      ],
+      [
+       30,
+       84
+      ],
+      [
+       31,
+       38
+      ],
+      [
+       32,
+       16
+      ],
+      [
+       33,
+       37
+      ],
+      [
+       34,
+       20
+      ],
+      [
+       35,
+       4
+      ],
+      [
+       36,
+       10
+      ],
+      [
+       37,
+       54
+      ],
+      [
+       38,
+       12
+      ],
+      [
+       48,
+       112
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       50,
+       4
+      ],
+      [
+       51,
+       130
+      ],
+      [
+       52,
+       4
+      ],
+      [
+       53,
+       5
+      ],
+      [
+       55,
+       4
+      ],
+      [
+       57,
+       2
+      ],
+      [
+       58,
+       3
+      ],
+      [
+       59,
+       5
+      ],
+      [
+       62,
+       60
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=10": {
+     "accepted": 1925,
+     "rejection_rate": 0.03749999999999998,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015550142681622454,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.0233766233766235e-06,
+     "p_oracle_max_accepted": 0.00017,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 9.900000000000003e-07,
+     "rate_mean": 4.454,
+     "rate_mean_accepted": 4.588571428571429,
+     "goodput_mean": 4.453782745000001,
+     "power_mean": 0.7749350000000002,
+     "cert_mean_selected_accepted": 0.0005690328120883021,
+     "plug_mean_selected_accepted": 9.999999999999998e-15,
+     "selected_counts": [
+      [
+       2,
+       5
+      ],
+      [
+       24,
+       74
+      ],
+      [
+       25,
+       533
+      ],
+      [
+       26,
+       378
+      ],
+      [
+       27,
+       6
+      ],
+      [
+       28,
+       110
+      ],
+      [
+       29,
+       110
+      ],
+      [
+       30,
+       26
+      ],
+      [
+       31,
+       88
+      ],
+      [
+       32,
+       26
+      ],
+      [
+       33,
+       11
+      ],
+      [
+       34,
+       62
+      ],
+      [
+       35,
+       19
+      ],
+      [
+       36,
+       2
+      ],
+      [
+       37,
+       24
+      ],
+      [
+       38,
+       50
+      ],
+      [
+       48,
+       117
+      ],
+      [
+       49,
+       44
+      ],
+      [
+       50,
+       38
+      ],
+      [
+       51,
+       140
+      ],
+      [
+       52,
+       21
+      ],
+      [
+       53,
+       11
+      ],
+      [
+       54,
+       1
+      ],
+      [
+       55,
+       7
+      ],
+      [
+       56,
+       8
+      ],
+      [
+       57,
+       3
+      ],
+      [
+       58,
+       8
+      ],
+      [
+       59,
+       3
+      ],
+      [
+       62,
+       75
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 96,
+     "violation_prob_cp95": 0.05661953085499011,
+     "violation_prob_given_accepted_cp95": 0.05661953085499011,
+     "significant_incl_fallback": 96,
+     "significant_incl_fallback_cp95": 0.05661953085499011,
+     "p_oracle_mean_accepted": 0.00040336500000000004,
+     "p_oracle_max_accepted": 0.04138,
+     "p_oracle_gt_eps_accepted": 120,
+     "p_oracle_mean_all": 0.00040336500000000004,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.93467988,
+     "power_mean": 0.500815,
+     "cert_mean_selected_accepted": 0.01733549030866793,
+     "plug_mean_selected_accepted": 1.724272922802504e-06,
+     "selected_counts": [
+      [
+       0,
+       1984
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "value_violations": 1912,
+     "value_violation_prob_cp95": 0.9632921666802211
+    },
+    "conformal|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=10": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.000165025,
+     "p_oracle_max_accepted": 0.00083,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.000165025,
+     "rate_mean": 6.992,
+     "rate_mean_accepted": 6.992,
+     "goodput_mean": 6.93511219,
+     "power_mean": 0.5112599999999999,
+     "cert_mean_selected_accepted": 0.016290888428325774,
+     "plug_mean_selected_accepted": 0.0004048641455352562,
+     "selected_counts": [
+      [
+       0,
+       1855
+      ],
+      [
+       1,
+       39
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       37
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       3
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       17,
+       3
+      ],
+      [
+       31,
+       4
+      ],
+      [
+       34,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=100": {
+     "accepted": 1940,
+     "rejection_rate": 0.030000000000000027,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001543000242740539,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 3.81958762886598e-06,
+     "p_oracle_max_accepted": 0.00051,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 3.71e-06,
+     "rate_mean": 3.676,
+     "rate_mean_accepted": 3.758762886597938,
+     "goodput_mean": 3.67562893,
+     "power_mean": 0.526745,
+     "cert_mean_selected_accepted": 0.0006362130714674335,
+     "plug_mean_selected_accepted": 1.0000290420925902e-14,
+     "selected_counts": [
+      [
+       24,
+       519
+      ],
+      [
+       27,
+       74
+      ],
+      [
+       30,
+       84
+      ],
+      [
+       32,
+       1
+      ],
+      [
+       33,
+       41
+      ],
+      [
+       36,
+       12
+      ],
+      [
+       37,
+       2
+      ],
+      [
+       38,
+       3
+      ],
+      [
+       48,
+       892
+      ],
+      [
+       49,
+       50
+      ],
+      [
+       50,
+       4
+      ],
+      [
+       51,
+       216
+      ],
+      [
+       52,
+       7
+      ],
+      [
+       53,
+       5
+      ],
+      [
+       54,
+       7
+      ],
+      [
+       55,
+       7
+      ],
+      [
+       57,
+       8
+      ],
+      [
+       58,
+       3
+      ],
+      [
+       59,
+       5
+      ],
+      [
+       62,
+       60
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours_k1|Q=100": {
+     "accepted": 1925,
+     "rejection_rate": 0.03749999999999998,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015550142681622454,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 6.805194805194805e-07,
+     "p_oracle_max_accepted": 0.0001,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 6.600000000000001e-07,
+     "rate_mean": 3.06,
+     "rate_mean_accepted": 3.14025974025974,
+     "goodput_mean": 3.05994712,
+     "power_mean": 0.561315,
+     "cert_mean_selected_accepted": 0.0004344271612384966,
+     "plug_mean_selected_accepted": 1.0000000000000147e-14,
+     "selected_counts": [
+      [
+       24,
+       78
+      ],
+      [
+       25,
+       2
+      ],
+      [
+       27,
+       6
+      ],
+      [
+       29,
+       3
+      ],
+      [
+       30,
+       26
+      ],
+      [
+       31,
+       1
+      ],
+      [
+       33,
+       11
+      ],
+      [
+       35,
+       2
+      ],
+      [
+       36,
+       2
+      ],
+      [
+       37,
+       5
+      ],
+      [
+       38,
+       1
+      ],
+      [
+       48,
+       1143
+      ],
+      [
+       49,
+       169
+      ],
+      [
+       50,
+       37
+      ],
+      [
+       51,
+       292
+      ],
+      [
+       52,
+       49
+      ],
+      [
+       53,
+       10
+      ],
+      [
+       54,
+       28
+      ],
+      [
+       55,
+       15
+      ],
+      [
+       56,
+       8
+      ],
+      [
+       57,
+       22
+      ],
+      [
+       58,
+       10
+      ],
+      [
+       59,
+       3
+      ],
+      [
+       61,
+       2
+      ],
+      [
+       62,
+       75
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "plugin|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 96,
+     "violation_prob_cp95": 0.05661953085499011,
+     "violation_prob_given_accepted_cp95": 0.05661953085499011,
+     "significant_incl_fallback": 96,
+     "significant_incl_fallback_cp95": 0.05661953085499011,
+     "p_oracle_mean_accepted": 0.00039879000000000005,
+     "p_oracle_max_accepted": 0.04138,
+     "p_oracle_gt_eps_accepted": 120,
+     "p_oracle_mean_all": 0.00039879000000000005,
+     "rate_mean": 6.993,
+     "rate_mean_accepted": 6.993,
+     "goodput_mean": 6.92790345,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.017291424256703995,
+     "plug_mean_selected_accepted": 2.5725564671795806e-06,
+     "selected_counts": [
+      [
+       0,
+       1984
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       48,
+       2
+      ]
+     ],
+     "value_violations": 1912,
+     "value_violation_prob_cp95": 0.9632921666802211
+    },
+    "conformal|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ],
+     "value_violations": 1898,
+     "value_violation_prob_cp95": 0.9568482213779295,
+     "lambda": 1.0
+    },
+    "maxrate|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 99,
+     "violation_prob_cp95": 0.05823295567271825,
+     "violation_prob_given_accepted_cp95": 0.05823295567271825,
+     "significant_incl_fallback": 99,
+     "significant_incl_fallback_cp95": 0.05823295567271825,
+     "p_oracle_mean_accepted": 0.000430475,
+     "p_oracle_max_accepted": 0.03219,
+     "p_oracle_gt_eps_accepted": 122,
+     "p_oracle_mean_all": 0.000430475,
+     "rate_mean": 7.0,
+     "rate_mean_accepted": 7.0,
+     "goodput_mean": 6.933382025000001,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.018520639293287688,
+     "plug_mean_selected_accepted": 0.0018519112947362254,
+     "selected_counts": [
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    "oracle_cp|Q=100": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 0.00016224,
+     "p_oracle_max_accepted": 0.00083,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 0.00016224,
+     "rate_mean": 6.9045,
+     "rate_mean_accepted": 6.9045,
+     "goodput_mean": 6.84522704,
+     "power_mean": 0.5,
+     "cert_mean_selected_accepted": 0.01806870280651821,
+     "plug_mean_selected_accepted": 0.00038203891817446773,
+     "selected_counts": [
+      [
+       0,
+       1855
+      ],
+      [
+       3,
+       37
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       15,
+       55
+      ],
+      [
+       18,
+       1
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       27,
+       4
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       36,
+       2
+      ],
+      [
+       39,
+       5
+      ],
+      [
+       48,
+       2
+      ],
+      [
+       51,
+       3
+      ],
+      [
+       57,
+       1
+      ],
+      [
+       60,
+       2
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    }
+   }
+  }
+ },
+ "timing": {
+  "draw_states_s": 0.8005232810974121,
+  "cert_plug_main_s": 1866.4543342590332,
+  "plug_cal_s": 410.67128562927246,
+  "oracle_main_states_this_run": 2000,
+  "oracle_main_s": 16029.937796354294,
+  "oracle_cal_states_this_run": 2000,
+  "oracle_cal_s": 3241.0806119441986,
+  "analysis_s": 1541.6623458862305,
+  "total_s": 23106.885252952576,
+  "gpu_peak_gib": 1.8537611961364746,
+  "cert_plug_s_per_state": 0.9332271671295166,
+  "oracle_s_per_state_per_1e5_draws": 8.014968898177147,
+  "extrapolated_oracle_2000x1e5_h": 4.4527604989873035,
+  "extrapolated_default_run_h": 5.975847493198183
+ },
+ "torch": "2.10.0+cu128",
+ "device": "NVIDIA L40S"
+}

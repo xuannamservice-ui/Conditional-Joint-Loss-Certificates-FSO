@@ -1,0 +1,39 @@
+{
+ "law": "gg",
+ "law_source": "gg",
+ "alpha": 7.3259919832257365,
+ "beta": 23.57727712828341,
+ "pac": "~/jsac_paper1/results/e2/pac_gg_tc2.5.npz",
+ "tau_c": 2.5,
+ "tau": 1,
+ "sig_e": 0.01,
+ "eps": 0.001,
+ "slots": 5000,
+ "V": 10.0,
+ "seed": 12701,
+ "n_cand": 66,
+ "fallback": 62,
+ "rho_tau": 0.8048064950109477,
+ "rho_tau_enclosure": [
+  0.8048064950109475,
+  0.8048064950109479
+ ],
+ "s_tau_enclosure": [
+  0.5935372823910838,
+  0.5935372823910843
+ ],
+ "reference": "pac.certificate, finest node set (K=400), lazy in objective order",
+ "certificates_evaluated": 28543,
+ "skipped_pairs": 69893,
+ "reference_rejected_rate": 0.0248,
+ "table_extra_ulps": [
+  27863093566355080,
+  2460792120300619,
+  3289943582365741,
+  388648
+ ],
+ "table_nudge_ulps": 2,
+ "table_check_digits": 50,
+ "device": "cpu",
+ "runtime_s": 512.0435793399811
+}

@@ -1,0 +1,476 @@
+{
+ "s2": 2.5,
+ "tau_c_ms": 10.0,
+ "rho": 0.9786860748129649,
+ "chains": 4000,
+ "slots": 250,
+ "seed": 9401,
+ "K": 100,
+ "eps": [
+  0.01,
+  0.001
+ ],
+ "cfgs": {
+  "T8R11": [
+   "M8",
+   -5.0
+  ],
+  "T6R11": [
+   "M6",
+   -10.0
+  ]
+ },
+ "sets": {
+  "(-1,+1)": [
+   [
+    -1,
+    1
+   ],
+   2
+  ],
+  "Q rep": [
+   [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   4
+  ]
+ },
+ "totals": {
+  "T8R11|(-1,+1)|1|0.0|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.0|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.0|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.01|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.01|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.01|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.05|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.05|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|1|0.05|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.0|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.0|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.0|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.01|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.01|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.01|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.05|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.05|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|2|0.05|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.0|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.0|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.0|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.01|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.01|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.01|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.05|cert": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.05|genie": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|(-1,+1)|5|0.05|plugin": {
+   "slots": 980000,
+   "loss": 69
+  },
+  "T8R11|Q rep|1|0.0|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.0|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.0|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.01|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.01|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.01|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.05|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.05|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|1|0.05|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.0|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.0|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.0|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.01|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.01|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.01|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.05|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.05|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|2|0.05|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.0|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.0|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.0|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.01|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.01|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.01|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.05|cert": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.05|genie": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T8R11|Q rep|5|0.05|plugin": {
+   "slots": 980000,
+   "loss": 6
+  },
+  "T6R11|(-1,+1)|1|0.0|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.0|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.0|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.01|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.01|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.01|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.05|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.05|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|1|0.05|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.0|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.0|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.0|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.01|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.01|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.01|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.05|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.05|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|2|0.05|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.0|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.0|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.0|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.01|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.01|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.01|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.05|cert": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.05|genie": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|(-1,+1)|5|0.05|plugin": {
+   "slots": 980000,
+   "loss": 130
+  },
+  "T6R11|Q rep|1|0.0|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.0|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.0|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.01|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.01|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.01|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.05|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.05|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|1|0.05|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.0|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.0|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.0|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.01|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.01|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.01|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.05|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.05|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|2|0.05|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.0|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.0|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.0|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.01|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.01|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.01|plugin": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.05|cert": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.05|genie": {
+   "slots": 980000,
+   "loss": 17
+  },
+  "T6R11|Q rep|5|0.05|plugin": {
+   "slots": 980000,
+   "loss": 17
+  }
+ },
+ "runtime_s": 11090.928570747375
+}

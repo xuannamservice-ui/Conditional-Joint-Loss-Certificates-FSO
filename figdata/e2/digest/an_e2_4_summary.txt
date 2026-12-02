@@ -1,0 +1,162 @@
+== e2_4_gg_tc10 {'law': 'gg', 's2': 2.5, 'tau_c_ms': 10.0, 'zmodel': 'single', 'chains': 4000, 'seed': 12401}  
+   pac          eps=0.001  testable  36 reject   0 max L/B 0.008 min L/B among rejections None
+   pac          eps=0.01   testable  36 reject   0 max L/B 0.012 min L/B among rejections None
+   pac_div10    eps=0.001  testable  36 reject   0 max L/B 0.116 min L/B among rejections None
+   pac_div10    eps=0.01   testable  36 reject   0 max L/B 0.264 min L/B among rejections None
+   pac_div3     eps=0.001  testable  36 reject   0 max L/B 0.024 min L/B among rejections None
+   pac_div3     eps=0.01   testable  36 reject   0 max L/B 0.056 min L/B among rejections None
+   pac_div30    eps=0.001  testable  36 reject   0 max L/B 0.566 min L/B among rejections None
+   pac_div30    eps=0.01   testable  36 reject   0 max L/B 0.962 min L/B among rejections None
+   pac_k1       eps=0.001  testable  36 reject   0 max L/B 0.039 min L/B among rejections None
+   pac_k1       eps=0.01   testable  36 reject   0 max L/B 0.002 min L/B among rejections None
+   plugin       eps=0.001  testable  36 reject  15 max L/B 3.511 min L/B among rejections 1.7867477804162615
+   plugin       eps=0.01   testable  36 reject   0 max L/B 1.239 min L/B among rejections None
+      T6R11|(-1,+1)|pac|eps0.01: cert 0.9710 loss 2/951616 real 2.10e-06 meanB 5.57e-04 uncond freq 1.14e-04 z -122.99
+      T6R11|(-1,+1)|pac|eps0.001: cert 0.8712 loss 0/853738 real 0.00e+00 meanB 2.48e-04 uncond freq 1.14e-04 z -510.36
+      T6R11|(-1,+1)|pac_k1|eps0.01: cert 0.9409 loss 0/922048 real 0.00e+00 meanB 8.33e-04 uncond freq 1.14e-04 z -155.73
+      T6R11|(-1,+1)|pac_k1|eps0.001: cert 0.7701 loss 0/754669 real 0.00e+00 meanB 3.08e-04 uncond freq 1.14e-04 z -423.42
+      T6R11|(-1,+1)|plugin|eps0.01: cert 0.9958 loss 49/975932 real 5.02e-05 meanB 6.50e-05 uncond freq 1.14e-04 z -1.66
+      T6R11|(-1,+1)|plugin|eps0.001: cert 0.9810 loss 23/961399 real 2.39e-05 meanB 1.98e-05 uncond freq 1.14e-04 z 0.80
+      T6R11|Q rep|pac|eps0.01: cert 0.9590 loss 0/939832 real 0.00e+00 meanB 6.98e-04 uncond freq 2.65e-05 z -139.18
+      T6R11|Q rep|pac|eps0.001: cert 0.8191 loss 0/802727 real 0.00e+00 meanB 2.78e-04 uncond freq 2.65e-05 z -498.25
+      T6R11|Q rep|pac_k1|eps0.01: cert 0.9163 loss 0/897951 real 0.00e+00 meanB 1.03e-03 uncond freq 2.65e-05 z -176.25
+      T6R11|Q rep|pac_k1|eps0.001: cert 0.6805 loss 0/666896 real 0.00e+00 meanB 3.33e-04 uncond freq 2.65e-05 z -351.39
+      T6R11|Q rep|plugin|eps0.01: cert 0.9990 loss 10/978981 real 1.02e-05 meanB 2.58e-05 uncond freq 2.65e-05 z -4.09
+      T6R11|Q rep|plugin|eps0.001: cert 0.9936 loss 5/973679 real 5.14e-06 meanB 1.03e-05 uncond freq 2.65e-05 z -2.26
+      T8R11|(-1,+1)|pac|eps0.01: cert 0.9578 loss 4/938657 real 4.26e-06 meanB 1.01e-03 uncond freq 6.73e-05 z -187.80
+      T8R11|(-1,+1)|pac|eps0.001: cert 0.7753 loss 1/759776 real 1.32e-06 meanB 5.00e-04 uncond freq 6.73e-05 z -284.65
+      T8R11|(-1,+1)|pac_k1|eps0.01: cert 0.9240 loss 2/905567 real 2.21e-06 meanB 1.39e-03 uncond freq 6.73e-05 z -210.59
+      T8R11|(-1,+1)|pac_k1|eps0.001: cert 0.6689 loss 1/655538 real 1.53e-06 meanB 5.44e-04 uncond freq 6.73e-05 z -235.80
+      T8R11|(-1,+1)|plugin|eps0.01: cert 0.9968 loss 39/976895 real 3.99e-05 meanB 4.22e-05 uncond freq 6.73e-05 z -0.30
+      T8R11|(-1,+1)|plugin|eps0.001: cert 0.9873 loss 27/967576 real 2.79e-05 meanB 1.21e-05 uncond freq 6.73e-05 z 2.68
+      T8R11|Q rep|pac|eps0.01: cert 0.9306 loss 0/911989 real 0.00e+00 meanB 1.41e-03 uncond freq 7.14e-06 z -246.58
+      T8R11|Q rep|pac|eps0.001: cert 0.5687 loss 0/557317 real 0.00e+00 meanB 5.93e-04 uncond freq 7.14e-06 z -305.91
+      T8R11|Q rep|pac_k1|eps0.01: cert 0.8764 loss 0/858873 real 0.00e+00 meanB 1.90e-03 uncond freq 7.14e-06 z -286.73
+      T8R11|Q rep|pac_k1|eps0.001: cert 0.4211 loss 0/412724 real 0.00e+00 meanB 6.41e-04 uncond freq 7.14e-06 z -201.47
+      T8R11|Q rep|plugin|eps0.01: cert 0.9992 loss 3/979244 real 3.06e-06 meanB 1.53e-05 uncond freq 7.14e-06 z -6.75
+      T8R11|Q rep|plugin|eps0.001: cert 0.9960 loss 2/976050 real 2.05e-06 meanB 5.76e-06 uncond freq 7.14e-06 z -2.56
+== e2_4_gg_tc2.5 {'law': 'gg', 's2': 2.5, 'tau_c_ms': 2.5, 'zmodel': 'single', 'chains': 4000, 'seed': 12401}  mismatch=pac_gg_tc10.npz
+   pac          eps=0.001  testable  36 reject   0 max L/B 0.022 min L/B among rejections None
+   pac          eps=0.01   testable  36 reject   0 max L/B 0.042 min L/B among rejections None
+   pac_div10    eps=0.001  testable  36 reject   0 max L/B 0.399 min L/B among rejections None
+   pac_div10    eps=0.01   testable  36 reject   0 max L/B 0.296 min L/B among rejections None
+   pac_div3     eps=0.001  testable  36 reject   0 max L/B 0.099 min L/B among rejections None
+   pac_div3     eps=0.01   testable  36 reject   0 max L/B 0.097 min L/B among rejections None
+   pac_div30    eps=0.001  testable  36 reject   0 max L/B 0.903 min L/B among rejections None
+   pac_div30    eps=0.01   testable  36 reject   0 max L/B 0.808 min L/B among rejections None
+   pac_k1       eps=0.001  testable  20 reject   0 max L/B 0.000 min L/B among rejections None
+   pac_k1       eps=0.01   testable  36 reject   0 max L/B 0.003 min L/B among rejections None
+   pac_mismatch eps=0.001  testable  36 reject   0 max L/B 0.141 min L/B among rejections None
+   pac_mismatch eps=0.01   testable  36 reject   0 max L/B 0.102 min L/B among rejections None
+   plugin       eps=0.001  testable  36 reject  36 max L/B 8.250 min L/B among rejections 2.3268521380553446
+   plugin       eps=0.01   testable  36 reject  18 max L/B 2.555 min L/B among rejections 2.0899343791736156
+      T6R11|(-1,+1)|pac|eps0.01: cert 0.9419 loss 26/923047 real 2.82e-05 meanB 2.40e-03 uncond freq 1.64e-04 z -368.36
+      T6R11|(-1,+1)|pac|eps0.001: cert 0.2782 loss 1/272606 real 3.67e-06 meanB 6.82e-04 uncond freq 1.64e-04 z -164.27
+      T6R11|(-1,+1)|pac_k1|eps0.01: cert 0.6134 loss 6/601144 real 9.98e-06 meanB 4.58e-03 uncond freq 1.64e-04 z -564.90
+      T6R11|(-1,+1)|pac_k1|eps0.001: cert 0.0195 loss 0/19137 real 0.00e+00 meanB 7.95e-04 uncond freq 1.64e-04 z -95.66
+      T6R11|(-1,+1)|pac_mismatch|eps0.01: cert 0.9681 loss 46/948697 real 4.85e-05 meanB 6.38e-04 uncond freq 1.64e-04 z -80.83
+      T6R11|(-1,+1)|pac_mismatch|eps0.001: cert 0.8397 loss 17/822923 real 2.07e-05 meanB 2.63e-04 uncond freq 1.64e-04 z -48.48
+      T6R11|(-1,+1)|plugin|eps0.01: cert 0.9960 loss 132/976071 real 1.35e-04 meanB 6.47e-05 uncond freq 1.64e-04 z 5.68
+      T6R11|(-1,+1)|plugin|eps0.001: cert 0.9813 loss 104/961700 real 1.08e-04 meanB 1.96e-05 uncond freq 1.64e-04 z 8.00
+      T6R11|Q rep|pac|eps0.01: cert 0.9157 loss 3/897347 real 3.34e-06 meanB 2.68e-03 uncond freq 3.27e-05 z -649.11
+      T6R11|Q rep|pac|eps0.001: cert 0.2379 loss 0/233120 real 0.00e+00 meanB 6.91e-04 uncond freq 3.27e-05 z -309.40
+      T6R11|Q rep|pac_k1|eps0.01: cert 0.5320 loss 1/521311 real 1.92e-06 meanB 5.05e-03 uncond freq 3.27e-05 z -534.38
+      T6R11|Q rep|pac_k1|eps0.001: cert 0.0117 loss 0/11487 real 0.00e+00 meanB 8.19e-04 uncond freq 3.27e-05 z -75.81
+      T6R11|Q rep|pac_mismatch|eps0.01: cert 0.9552 loss 8/936139 real 8.55e-06 meanB 8.13e-04 uncond freq 3.27e-05 z -215.01
+      T6R11|Q rep|pac_mismatch|eps0.001: cert 0.7810 loss 3/765353 real 3.92e-06 meanB 3.02e-04 uncond freq 3.27e-05 z -130.12
+      T6R11|Q rep|plugin|eps0.01: cert 0.9989 loss 28/978885 real 2.86e-05 meanB 2.59e-05 uncond freq 3.27e-05 z 0.47
+      T6R11|Q rep|plugin|eps0.001: cert 0.9935 loss 23/973637 real 2.36e-05 meanB 1.01e-05 uncond freq 3.27e-05 z 2.63
+      T8R11|(-1,+1)|pac|eps0.01: cert 0.8673 loss 25/849932 real 2.94e-05 meanB 3.56e-03 uncond freq 9.80e-05 z -500.57
+      T8R11|(-1,+1)|pac|eps0.001: cert 0.0510 loss 0/49932 real 0.00e+00 meanB 8.11e-04 uncond freq 9.80e-05 z -152.45
+      T8R11|(-1,+1)|pac_k1|eps0.01: cert 0.5308 loss 2/520229 real 3.84e-06 meanB 5.60e-03 uncond freq 9.80e-05 z -565.35
+      T8R11|(-1,+1)|pac_k1|eps0.001: cert 0.0008 loss 0/822 real 0.00e+00 meanB 8.85e-04 uncond freq 9.80e-05 z -24.48
+      T8R11|(-1,+1)|pac_mismatch|eps0.01: cert 0.9560 loss 37/936878 real 3.95e-05 meanB 1.12e-03 uncond freq 9.80e-05 z -156.71
+      T8R11|(-1,+1)|pac_mismatch|eps0.001: cert 0.7339 loss 9/719180 real 1.25e-05 meanB 5.30e-04 uncond freq 9.80e-05 z -123.27
+      T8R11|(-1,+1)|plugin|eps0.01: cert 0.9969 loss 88/976928 real 9.01e-05 meanB 4.13e-05 uncond freq 9.80e-05 z 4.87
+      T8R11|(-1,+1)|plugin|eps0.001: cert 0.9876 loss 75/967812 real 7.75e-05 meanB 1.19e-05 uncond freq 9.80e-05 z 7.12
+      T8R11|Q rep|pac|eps0.01: cert 0.7961 loss 1/780129 real 1.28e-06 meanB 3.83e-03 uncond freq 1.73e-05 z -909.49
+      T8R11|Q rep|pac|eps0.001: cert 0.0314 loss 0/30806 real 0.00e+00 meanB 8.06e-04 uncond freq 1.73e-05 z -123.05
+      T8R11|Q rep|pac_k1|eps0.01: cert 0.3721 loss 0/364678 real 0.00e+00 meanB 5.92e-03 uncond freq 1.73e-05 z -417.20
+      T8R11|Q rep|pac_k1|eps0.001: cert 0.0003 loss 0/253 real 0.00e+00 meanB 8.68e-04 uncond freq 1.73e-05 z -14.27
+      T8R11|Q rep|pac_mismatch|eps0.01: cert 0.9269 loss 3/908331 real 3.30e-06 meanB 1.57e-03 uncond freq 1.73e-05 z -503.30
+      T8R11|Q rep|pac_mismatch|eps0.001: cert 0.5053 loss 1/495200 real 2.02e-06 meanB 6.44e-04 uncond freq 1.73e-05 z -285.54
+      T8R11|Q rep|plugin|eps0.01: cert 0.9992 loss 16/979241 real 1.63e-05 meanB 1.57e-05 uncond freq 1.73e-05 z 0.15
+      T8R11|Q rep|plugin|eps0.001: cert 0.9959 loss 15/976002 real 1.54e-05 meanB 5.67e-06 uncond freq 1.73e-05 z 2.30
+== e2_4_wo_tc10 {'law': '~/jsac_paper1/results/wo_law_s2.5.json', 's2': 2.5, 'tau_c_ms': 10.0, 'zmodel': 'single', 'chains': 4000, 'seed': 12401}  
+   pac          eps=0.001  testable  36 reject   0 max L/B 0.014 min L/B among rejections None
+   pac          eps=0.01   testable  36 reject   0 max L/B 0.006 min L/B among rejections None
+   pac_div10    eps=0.001  testable  36 reject   0 max L/B 0.063 min L/B among rejections None
+   pac_div10    eps=0.01   testable  36 reject   0 max L/B 0.150 min L/B among rejections None
+   pac_div3     eps=0.001  testable  36 reject   0 max L/B 0.019 min L/B among rejections None
+   pac_div3     eps=0.01   testable  36 reject   0 max L/B 0.027 min L/B among rejections None
+   pac_div30    eps=0.001  testable  36 reject   0 max L/B 0.272 min L/B among rejections None
+   pac_div30    eps=0.01   testable  36 reject   0 max L/B 0.493 min L/B among rejections None
+   pac_k1       eps=0.001  testable  36 reject   0 max L/B 0.017 min L/B among rejections None
+   pac_k1       eps=0.01   testable  36 reject   0 max L/B 0.003 min L/B among rejections None
+   plugin       eps=0.001  testable  36 reject  18 max L/B 109.212 min L/B among rejections 51.07694446797339
+   plugin       eps=0.01   testable  36 reject  18 max L/B 17.211 min L/B among rejections 7.807283721953154
+      T6R11|(-1,+1)|pac|eps0.01: cert 0.9861 loss 1/966368 real 1.03e-06 meanB 4.88e-04 uncond freq 2.86e-05 z -130.43
+      T6R11|(-1,+1)|pac|eps0.001: cert 0.9113 loss 0/893046 real 0.00e+00 meanB 2.46e-04 uncond freq 2.86e-05 z -558.94
+      T6R11|(-1,+1)|pac_k1|eps0.01: cert 0.9818 loss 0/962136 real 0.00e+00 meanB 6.11e-04 uncond freq 2.86e-05 z -137.72
+      T6R11|(-1,+1)|pac_k1|eps0.001: cert 0.8842 loss 0/866470 real 0.00e+00 meanB 2.79e-04 uncond freq 2.86e-05 z -524.92
+      T6R11|(-1,+1)|plugin|eps0.01: cert 0.9997 loss 10/979660 real 1.02e-05 meanB 1.31e-06 uncond freq 2.86e-05 z 2.77
+      T6R11|(-1,+1)|plugin|eps0.001: cert 0.9993 loss 10/979357 real 1.02e-05 meanB 1.94e-07 uncond freq 2.86e-05 z 3.11
+      T6R11|Q rep|pac|eps0.01: cert 0.9734 loss 0/953928 real 0.00e+00 meanB 7.47e-04 uncond freq 3.06e-06 z -156.73
+      T6R11|Q rep|pac|eps0.001: cert 0.8392 loss 0/822384 real 0.00e+00 meanB 3.17e-04 uncond freq 3.06e-06 z -570.59
+      T6R11|Q rep|pac_k1|eps0.01: cert 0.9622 loss 0/942988 real 0.00e+00 meanB 9.19e-04 uncond freq 3.06e-06 z -174.24
+      T6R11|Q rep|pac_k1|eps0.001: cert 0.7738 loss 0/758316 real 0.00e+00 meanB 3.49e-04 uncond freq 3.06e-06 z -537.20
+      T6R11|Q rep|plugin|eps0.01: cert 0.9999 loss 0/979941 real 0.00e+00 meanB 3.62e-07 uncond freq 3.06e-06 z -6.86
+      T6R11|Q rep|plugin|eps0.001: cert 0.9999 loss 0/979867 real 0.00e+00 meanB 5.63e-08 uncond freq 3.06e-06 z -7.79
+      T8R11|(-1,+1)|pac|eps0.01: cert 0.9714 loss 2/951996 real 2.10e-06 meanB 9.04e-04 uncond freq 2.04e-05 z -236.48
+      T8R11|(-1,+1)|pac|eps0.001: cert 0.8201 loss 1/803683 real 1.24e-06 meanB 5.14e-04 uncond freq 2.04e-05 z -337.80
+      T8R11|(-1,+1)|pac_k1|eps0.01: cert 0.9630 loss 2/943763 real 2.12e-06 meanB 1.05e-03 uncond freq 2.04e-05 z -234.80
+      T8R11|(-1,+1)|pac_k1|eps0.001: cert 0.7869 loss 1/771157 real 1.30e-06 meanB 5.42e-04 uncond freq 2.04e-05 z -332.64
+      T8R11|(-1,+1)|plugin|eps0.01: cert 0.9996 loss 12/979652 real 1.22e-05 meanB 9.56e-07 uncond freq 2.04e-05 z 3.21
+      T8R11|(-1,+1)|plugin|eps0.001: cert 0.9994 loss 10/979427 real 1.02e-05 meanB 1.55e-07 uncond freq 2.04e-05 z 3.12
+      T8R11|Q rep|pac|eps0.01: cert 0.9402 loss 0/921370 real 0.00e+00 meanB 1.51e-03 uncond freq 2.04e-06 z -308.08
+      T8R11|Q rep|pac|eps0.001: cert 0.5211 loss 0/510654 real 0.00e+00 meanB 6.35e-04 uncond freq 2.04e-06 z -332.24
+      T8R11|Q rep|pac_k1|eps0.01: cert 0.9262 loss 0/907630 real 0.00e+00 meanB 1.80e-03 uncond freq 2.04e-06 z -311.18
+      T8R11|Q rep|pac_k1|eps0.001: cert 0.4319 loss 0/423286 real 0.00e+00 meanB 6.55e-04 uncond freq 2.04e-06 z -273.69
+      T8R11|Q rep|plugin|eps0.01: cert 0.9999 loss 1/979939 real 1.02e-06 meanB 2.03e-07 uncond freq 2.04e-06 z 0.81
+      T8R11|Q rep|plugin|eps0.001: cert 0.9999 loss 1/979891 real 1.02e-06 meanB 3.80e-08 uncond freq 2.04e-06 z 0.96
+== e2_4_wo_tc2.5 {'law': '~/jsac_paper1/results/wo_law_s2.5.json', 's2': 2.5, 'tau_c_ms': 2.5, 'zmodel': 'single', 'chains': 4000, 'seed': 12401}  
+   pac          eps=0.001  testable  29 reject   0 max L/B 0.029 min L/B among rejections None
+   pac          eps=0.01   testable  36 reject   0 max L/B 0.014 min L/B among rejections None
+   pac_div10    eps=0.001  testable  36 reject   0 max L/B 0.141 min L/B among rejections None
+   pac_div10    eps=0.01   testable  36 reject   0 max L/B 0.131 min L/B among rejections None
+   pac_div3     eps=0.001  testable  36 reject   0 max L/B 0.056 min L/B among rejections None
+   pac_div3     eps=0.01   testable  36 reject   0 max L/B 0.034 min L/B among rejections None
+   pac_div30    eps=0.001  testable  36 reject   0 max L/B 0.322 min L/B among rejections None
+   pac_div30    eps=0.01   testable  36 reject   0 max L/B 0.402 min L/B among rejections None
+   pac_k1       eps=0.001  testable  19 reject   0 max L/B 0.000 min L/B among rejections None
+   pac_k1       eps=0.01   testable  36 reject   0 max L/B 0.006 min L/B among rejections None
+   plugin       eps=0.001  testable  36 reject  33 max L/B 229.383 min L/B among rejections 62.64565529597808
+   plugin       eps=0.01   testable  36 reject  27 max L/B 31.006 min L/B among rejections 12.033360430863379
+      T6R11|(-1,+1)|pac|eps0.01: cert 0.9822 loss 18/962537 real 1.87e-05 meanB 2.02e-03 uncond freq 3.47e-05 z -397.44
+      T6R11|(-1,+1)|pac|eps0.001: cert 0.3692 loss 2/361784 real 5.53e-06 meanB 7.18e-04 uncond freq 3.47e-05 z -173.96
+      T6R11|(-1,+1)|pac_k1|eps0.01: cert 0.9265 loss 10/907968 real 1.10e-05 meanB 3.03e-03 uncond freq 3.47e-05 z -653.59
+      T6R11|(-1,+1)|pac_k1|eps0.001: cert 0.0978 loss 0/95851 real 0.00e+00 meanB 8.14e-04 uncond freq 3.47e-05 z -234.94
+      T6R11|(-1,+1)|plugin|eps0.01: cert 0.9997 loss 28/979683 real 2.86e-05 meanB 1.31e-06 uncond freq 3.47e-05 z 4.89
+      T6R11|(-1,+1)|plugin|eps0.001: cert 0.9994 loss 27/979385 real 2.76e-05 meanB 1.99e-07 uncond freq 3.47e-05 z 4.99
+      T6R11|Q rep|pac|eps0.01: cert 0.9525 loss 0/933475 real 0.00e+00 meanB 2.60e-03 uncond freq 5.10e-06 z -925.90
+      T6R11|Q rep|pac|eps0.001: cert 0.1923 loss 0/188414 real 0.00e+00 meanB 7.95e-04 uncond freq 5.10e-06 z -332.72
+      T6R11|Q rep|pac_k1|eps0.01: cert 0.8537 loss 0/836666 real 0.00e+00 meanB 4.16e-03 uncond freq 5.10e-06 z -1118.40
+      T6R11|Q rep|pac_k1|eps0.001: cert 0.0208 loss 0/20375 real 0.00e+00 meanB 8.84e-04 uncond freq 5.10e-06 z -111.82
+      T6R11|Q rep|plugin|eps0.01: cert 0.9999 loss 4/979929 real 4.08e-06 meanB 3.20e-07 uncond freq 5.10e-06 z 1.84
+      T6R11|Q rep|plugin|eps0.001: cert 0.9999 loss 4/979853 real 4.08e-06 meanB 6.07e-08 uncond freq 5.10e-06 z 1.97
+      T8R11|(-1,+1)|pac|eps0.01: cert 0.8855 loss 20/867759 real 2.30e-05 meanB 3.04e-03 uncond freq 3.27e-05 z -524.38
+      T8R11|(-1,+1)|pac|eps0.001: cert 0.0292 loss 0/28618 real 0.00e+00 meanB 9.03e-04 uncond freq 3.27e-05 z -133.08
+      T8R11|(-1,+1)|pac_k1|eps0.01: cert 0.8316 loss 13/815012 real 1.60e-05 meanB 4.14e-03 uncond freq 3.27e-05 z -732.97
+      T8R11|(-1,+1)|pac_k1|eps0.001: cert 0.0010 loss 0/945 real 0.00e+00 meanB 9.45e-04 uncond freq 3.27e-05 z -27.70
+      T8R11|(-1,+1)|plugin|eps0.01: cert 0.9996 loss 29/979642 real 2.96e-05 meanB 1.05e-06 uncond freq 3.27e-05 z 5.04
+      T8R11|(-1,+1)|plugin|eps0.001: cert 0.9994 loss 29/979403 real 2.96e-05 meanB 1.45e-07 uncond freq 3.27e-05 z 5.20
+      T8R11|Q rep|pac|eps0.01: cert 0.8395 loss 1/822745 real 1.22e-06 meanB 3.96e-03 uncond freq 3.06e-06 z -1096.83
+      T8R11|Q rep|pac|eps0.001: cert 0.0022 loss 0/2202 real 0.00e+00 meanB 9.37e-04 uncond freq 3.06e-06 z -40.99
+      T8R11|Q rep|pac_k1|eps0.01: cert 0.6595 loss 1/646323 real 1.55e-06 meanB 5.31e-03 uncond freq 3.06e-06 z -962.47
+      T8R11|Q rep|pac_k1|eps0.001: cert 0.0000 loss 0/26 real 0.00e+00 meanB 9.52e-04 uncond freq 3.06e-06 z -4.93
+      T8R11|Q rep|plugin|eps0.01: cert 0.9999 loss 2/979936 real 2.04e-06 meanB 2.77e-07 uncond freq 3.06e-06 z 1.23
+      T8R11|Q rep|plugin|eps0.001: cert 0.9999 loss 2/979869 real 2.04e-06 meanB 3.67e-08 uncond freq 3.06e-06 z 1.39
+Holm: 430 groups, rejections 3 min p 5.684149715794265e-11
+    e2_4_gg_tc2.5::T6R11|(-1,+1)|5|0.05|pac|0.01|afterloss
+    e2_4_gg_tc2.5::T6R11|(-1,+1)|5|0.01|pac|0.01|afterloss
+    e2_4_gg_tc2.5::T6R11|(-1,+1)|5|0.0|pac|0.01|afterloss

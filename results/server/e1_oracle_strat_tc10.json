@@ -1,0 +1,45 @@
+{
+ "tau_c": 10.0,
+ "states": 1000,
+ "n_f": 100000,
+ "results": {
+  "0.01": {
+   "single_margin": {
+    "rejection": 0.0,
+    "mean_rate": 6.992,
+    "certified_pairs": 53329,
+    "violations_vs_oracle": 0
+   },
+   "stratified": {
+    "rejection": 0.0,
+    "mean_rate": 6.996,
+    "certified_pairs": 65326,
+    "violations_vs_oracle": 0
+   },
+   "oracle": {
+    "rejection": 0.0,
+    "mean_rate": 7.0,
+    "ok_pairs": 65991
+   }
+  },
+  "0.001": {
+   "single_margin": {
+    "rejection": 0.0040000000000000036,
+    "mean_rate": 4.377510040160643,
+    "certified_pairs": 19942,
+    "violations_vs_oracle": 0
+   },
+   "stratified": {
+    "rejection": 0.0,
+    "mean_rate": 6.982,
+    "certified_pairs": 61347,
+    "violations_vs_oracle": 0
+   },
+   "oracle": {
+    "rejection": 0.0,
+    "mean_rate": 7.0,
+    "ok_pairs": 65922
+   }
+  }
+ }
+}

@@ -1,0 +1,3605 @@
+{
+ "experiment": "E2-15 conditional reliability (e2_condrel.py)",
+ "label": "exploratory",
+ "file": "../results/e2/e2_oracle_gg_tc10.npz",
+ "n_states": 2000,
+ "n_f": 100000,
+ "alpha_test": 0.01,
+ "cp_confidence": 0.95,
+ "run_meta": {
+  "settings": {
+   "states": 2000,
+   "seed": 12501,
+   "nf": 100000,
+   "calib_states": 2000,
+   "calib_seed": 12502,
+   "nf_calib": 20000,
+   "chunk": 20000,
+   "tau_c": 10.0,
+   "tau": 1,
+   "s2": 2.5,
+   "law": "gg",
+   "snr_offset": 0.0,
+   "zmodel": "single"
+  },
+  "alpha_test": 0.01,
+  "pac_table": "~/jsac_paper1/results/e2/pac_gg_tc10.npz"
+ },
+ "strata": {
+  "all": {
+   "n": 2000,
+   "threshold_max_in_stratum": null,
+   "definition": "every state"
+  },
+  "sumI_q10": {
+   "n": 200,
+   "threshold_max_in_stratum": 4.429893912443369,
+   "definition": "lowest 10% of sum_n I_n (8 carriers)"
+  },
+  "sumI_q01": {
+   "n": 20,
+   "threshold_max_in_stratum": 2.728267550287547,
+   "definition": "lowest 1% of sum_n I_n (8 carriers)"
+  },
+  "mind2_q10": {
+   "n": 200,
+   "threshold_max_in_stratum": 0.00020743320486984543,
+   "definition": "lowest 10% of min_n delta_hat_n^2 (8 modes, from C_hat)"
+  }
+ },
+ "overlap_sumI_q10_mind2_q10": 21,
+ "results": {
+  "0.01|ours|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 3076,
+    "pooled_loss_freq": 1.538e-05,
+    "pooled_loss_freq_accepted": 1.538e-05,
+    "pooled_loss_freq_over_eps": 0.0015379999999999999
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1379,
+    "pooled_loss_freq": 6.895e-05,
+    "pooled_loss_freq_accepted": 6.895e-05,
+    "pooled_loss_freq_over_eps": 0.006894999999999999
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 492,
+    "pooled_loss_freq": 0.000246,
+    "pooled_loss_freq_accepted": 0.000246,
+    "pooled_loss_freq_over_eps": 0.0246
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 782,
+    "pooled_loss_freq": 3.91e-05,
+    "pooled_loss_freq_accepted": 3.91e-05,
+    "pooled_loss_freq_over_eps": 0.00391
+   }
+  },
+  "0.01|ours_k1|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 1999,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014974930811077142,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1772,
+    "pooled_loss_freq": 8.86e-06,
+    "pooled_loss_freq_accepted": 8.864432216108054e-06,
+    "pooled_loss_freq_over_eps": 0.000886
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 516,
+    "pooled_loss_freq": 2.58e-05,
+    "pooled_loss_freq_accepted": 2.592964824120603e-05,
+    "pooled_loss_freq_over_eps": 0.00258
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 13,
+    "pooled_loss_freq": 6.5e-06,
+    "pooled_loss_freq_accepted": 6.5e-06,
+    "pooled_loss_freq_over_eps": 0.00065
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 320,
+    "pooled_loss_freq": 1.6e-05,
+    "pooled_loss_freq_accepted": 1.608040201005025e-05,
+    "pooled_loss_freq_over_eps": 0.0015999999999999999
+   }
+  },
+  "0.01|plugin|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 7,
+    "violation_frac": 0.0035,
+    "violation_cp95_two_sided": [
+     0.0014083038325025412,
+     0.007197961714658002
+    ],
+    "violation_cp95_upper": 0.006563954853350077,
+    "violation_cp95_upper_given_accepted": 0.006563954853350077,
+    "ratio_p_over_eps_violators_median": 2.3800000000000003,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 29512,
+    "pooled_loss_freq": 0.00014756,
+    "pooled_loss_freq_accepted": 0.00014756,
+    "pooled_loss_freq_over_eps": 0.014756
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 7,
+    "violation_frac": 0.035,
+    "violation_cp95_two_sided": [
+     0.014185525898419248,
+     0.0707809983509772
+    ],
+    "violation_cp95_upper": 0.06473252213684852,
+    "violation_cp95_upper_given_accepted": 0.06473252213684852,
+    "ratio_p_over_eps_violators_median": 2.3800000000000003,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 25634,
+    "pooled_loss_freq": 0.0012817,
+    "pooled_loss_freq_accepted": 0.0012817,
+    "pooled_loss_freq_over_eps": 0.12817
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 1,
+    "violation_frac": 0.005,
+    "violation_cp95_two_sided": [
+     0.00012658102786701836,
+     0.02754189845720562
+    ],
+    "violation_cp95_upper": 0.023498470434950704,
+    "violation_cp95_upper_given_accepted": 0.023498470434950704,
+    "ratio_p_over_eps_violators_median": 1.237,
+    "ratio_p_over_eps_violators_max": 1.237,
+    "losses": 6862,
+    "pooled_loss_freq": 0.0003431,
+    "pooled_loss_freq_accepted": 0.0003431,
+    "pooled_loss_freq_over_eps": 0.03431
+   }
+  },
+  "0.01|conformal|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|maxrate|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|oracle_cp|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 11114,
+    "pooled_loss_freq": 5.557e-05,
+    "pooled_loss_freq_accepted": 5.557e-05,
+    "pooled_loss_freq_over_eps": 0.0055569999999999994
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 7786,
+    "pooled_loss_freq": 0.0003893,
+    "pooled_loss_freq_accepted": 0.0003893,
+    "pooled_loss_freq_over_eps": 0.03893
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1819,
+    "pooled_loss_freq": 0.0009095,
+    "pooled_loss_freq_accepted": 0.0009095,
+    "pooled_loss_freq_over_eps": 0.09095
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4721,
+    "pooled_loss_freq": 0.00023605,
+    "pooled_loss_freq_accepted": 0.00023605,
+    "pooled_loss_freq_over_eps": 0.023604999999999998
+   }
+  },
+  "0.01|ours|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2896,
+    "pooled_loss_freq": 1.448e-05,
+    "pooled_loss_freq_accepted": 1.448e-05,
+    "pooled_loss_freq_over_eps": 0.001448
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1386,
+    "pooled_loss_freq": 6.93e-05,
+    "pooled_loss_freq_accepted": 6.93e-05,
+    "pooled_loss_freq_over_eps": 0.00693
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 492,
+    "pooled_loss_freq": 0.000246,
+    "pooled_loss_freq_accepted": 0.000246,
+    "pooled_loss_freq_over_eps": 0.0246
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 691,
+    "pooled_loss_freq": 3.455e-05,
+    "pooled_loss_freq_accepted": 3.455e-05,
+    "pooled_loss_freq_over_eps": 0.0034549999999999997
+   }
+  },
+  "0.01|ours_k1|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 1999,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014974930811077142,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1758,
+    "pooled_loss_freq": 8.79e-06,
+    "pooled_loss_freq_accepted": 8.794397198599299e-06,
+    "pooled_loss_freq_over_eps": 0.000879
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 503,
+    "pooled_loss_freq": 2.515e-05,
+    "pooled_loss_freq_accepted": 2.527638190954774e-05,
+    "pooled_loss_freq_over_eps": 0.0025150000000000003
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 13,
+    "pooled_loss_freq": 6.5e-06,
+    "pooled_loss_freq_accepted": 6.5e-06,
+    "pooled_loss_freq_over_eps": 0.00065
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 364,
+    "pooled_loss_freq": 1.82e-05,
+    "pooled_loss_freq_accepted": 1.829145728643216e-05,
+    "pooled_loss_freq_over_eps": 0.0018199999999999998
+   }
+  },
+  "0.01|plugin|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 2.1655,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 30305,
+    "pooled_loss_freq": 0.000151525,
+    "pooled_loss_freq_accepted": 0.000151525,
+    "pooled_loss_freq_over_eps": 0.015152500000000001
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 2.1655,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 26445,
+    "pooled_loss_freq": 0.00132225,
+    "pooled_loss_freq_accepted": 0.00132225,
+    "pooled_loss_freq_over_eps": 0.132225
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 1.349,
+    "ratio_p_over_eps_violators_max": 1.4609999999999999,
+    "losses": 7655,
+    "pooled_loss_freq": 0.00038275,
+    "pooled_loss_freq_accepted": 0.00038275,
+    "pooled_loss_freq_over_eps": 0.038274999999999997
+   }
+  },
+  "0.01|conformal|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|maxrate|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|oracle_cp|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 8680,
+    "pooled_loss_freq": 4.34e-05,
+    "pooled_loss_freq_accepted": 4.34e-05,
+    "pooled_loss_freq_over_eps": 0.00434
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5265,
+    "pooled_loss_freq": 0.00026325,
+    "pooled_loss_freq_accepted": 0.00026325,
+    "pooled_loss_freq_over_eps": 0.026324999999999998
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1126,
+    "pooled_loss_freq": 0.000563,
+    "pooled_loss_freq_accepted": 0.000563,
+    "pooled_loss_freq_over_eps": 0.0563
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4356,
+    "pooled_loss_freq": 0.0002178,
+    "pooled_loss_freq_accepted": 0.0002178,
+    "pooled_loss_freq_over_eps": 0.02178
+   }
+  },
+  "0.01|ours|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2896,
+    "pooled_loss_freq": 1.448e-05,
+    "pooled_loss_freq_accepted": 1.448e-05,
+    "pooled_loss_freq_over_eps": 0.001448
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1386,
+    "pooled_loss_freq": 6.93e-05,
+    "pooled_loss_freq_accepted": 6.93e-05,
+    "pooled_loss_freq_over_eps": 0.00693
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 492,
+    "pooled_loss_freq": 0.000246,
+    "pooled_loss_freq_accepted": 0.000246,
+    "pooled_loss_freq_over_eps": 0.0246
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 691,
+    "pooled_loss_freq": 3.455e-05,
+    "pooled_loss_freq_accepted": 3.455e-05,
+    "pooled_loss_freq_over_eps": 0.0034549999999999997
+   }
+  },
+  "0.01|ours_k1|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 1999,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014974930811077142,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1758,
+    "pooled_loss_freq": 8.79e-06,
+    "pooled_loss_freq_accepted": 8.794397198599299e-06,
+    "pooled_loss_freq_over_eps": 0.000879
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 503,
+    "pooled_loss_freq": 2.515e-05,
+    "pooled_loss_freq_accepted": 2.527638190954774e-05,
+    "pooled_loss_freq_over_eps": 0.0025150000000000003
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 13,
+    "pooled_loss_freq": 6.5e-06,
+    "pooled_loss_freq_accepted": 6.5e-06,
+    "pooled_loss_freq_over_eps": 0.00065
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 364,
+    "pooled_loss_freq": 1.82e-05,
+    "pooled_loss_freq_accepted": 1.829145728643216e-05,
+    "pooled_loss_freq_over_eps": 0.0018199999999999998
+   }
+  },
+  "0.01|plugin|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 2.1655,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 30305,
+    "pooled_loss_freq": 0.000151525,
+    "pooled_loss_freq_accepted": 0.000151525,
+    "pooled_loss_freq_over_eps": 0.015152500000000001
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 2.1655,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 26445,
+    "pooled_loss_freq": 0.00132225,
+    "pooled_loss_freq_accepted": 0.00132225,
+    "pooled_loss_freq_over_eps": 0.132225
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 1.349,
+    "ratio_p_over_eps_violators_max": 1.4609999999999999,
+    "losses": 7655,
+    "pooled_loss_freq": 0.00038275,
+    "pooled_loss_freq_accepted": 0.00038275,
+    "pooled_loss_freq_over_eps": 0.038274999999999997
+   }
+  },
+  "0.01|conformal|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|maxrate|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|oracle_cp|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 8680,
+    "pooled_loss_freq": 4.34e-05,
+    "pooled_loss_freq_accepted": 4.34e-05,
+    "pooled_loss_freq_over_eps": 0.00434
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5265,
+    "pooled_loss_freq": 0.00026325,
+    "pooled_loss_freq_accepted": 0.00026325,
+    "pooled_loss_freq_over_eps": 0.026324999999999998
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1126,
+    "pooled_loss_freq": 0.000563,
+    "pooled_loss_freq_accepted": 0.000563,
+    "pooled_loss_freq_over_eps": 0.0563
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4356,
+    "pooled_loss_freq": 0.0002178,
+    "pooled_loss_freq_accepted": 0.0002178,
+    "pooled_loss_freq_over_eps": 0.02178
+   }
+  },
+  "0.01|ours|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2125,
+    "pooled_loss_freq": 1.0625e-05,
+    "pooled_loss_freq_accepted": 1.0625e-05,
+    "pooled_loss_freq_over_eps": 0.0010625
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 670,
+    "pooled_loss_freq": 3.35e-05,
+    "pooled_loss_freq_accepted": 3.35e-05,
+    "pooled_loss_freq_over_eps": 0.00335
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 15,
+    "pooled_loss_freq": 7.5e-06,
+    "pooled_loss_freq_accepted": 7.5e-06,
+    "pooled_loss_freq_over_eps": 0.00075
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 458,
+    "pooled_loss_freq": 2.29e-05,
+    "pooled_loss_freq_accepted": 2.29e-05,
+    "pooled_loss_freq_over_eps": 0.00229
+   }
+  },
+  "0.01|ours_k1|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 1999,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014974930811077142,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1584,
+    "pooled_loss_freq": 7.92e-06,
+    "pooled_loss_freq_accepted": 7.923961980990495e-06,
+    "pooled_loss_freq_over_eps": 0.0007920000000000001
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 459,
+    "pooled_loss_freq": 2.295e-05,
+    "pooled_loss_freq_accepted": 2.306532663316583e-05,
+    "pooled_loss_freq_over_eps": 0.0022949999999999997
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5,
+    "pooled_loss_freq": 2.5e-06,
+    "pooled_loss_freq_accepted": 2.5e-06,
+    "pooled_loss_freq_over_eps": 0.00025
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 269,
+    "pooled_loss_freq": 1.345e-05,
+    "pooled_loss_freq_accepted": 1.3517587939698493e-05,
+    "pooled_loss_freq_over_eps": 0.001345
+   }
+  },
+  "0.01|plugin|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 7,
+    "violation_frac": 0.0035,
+    "violation_cp95_two_sided": [
+     0.0014083038325025412,
+     0.007197961714658002
+    ],
+    "violation_cp95_upper": 0.006563954853350077,
+    "violation_cp95_upper_given_accepted": 0.006563954853350077,
+    "ratio_p_over_eps_violators_median": 2.3800000000000003,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 29167,
+    "pooled_loss_freq": 0.000145835,
+    "pooled_loss_freq_accepted": 0.000145835,
+    "pooled_loss_freq_over_eps": 0.0145835
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 7,
+    "violation_frac": 0.035,
+    "violation_cp95_two_sided": [
+     0.014185525898419248,
+     0.0707809983509772
+    ],
+    "violation_cp95_upper": 0.06473252213684852,
+    "violation_cp95_upper_given_accepted": 0.06473252213684852,
+    "ratio_p_over_eps_violators_median": 2.3800000000000003,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 25307,
+    "pooled_loss_freq": 0.00126535,
+    "pooled_loss_freq_accepted": 0.00126535,
+    "pooled_loss_freq_over_eps": 0.12653499999999998
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 1,
+    "violation_frac": 0.005,
+    "violation_cp95_two_sided": [
+     0.00012658102786701836,
+     0.02754189845720562
+    ],
+    "violation_cp95_upper": 0.023498470434950704,
+    "violation_cp95_upper_given_accepted": 0.023498470434950704,
+    "ratio_p_over_eps_violators_median": 1.4609999999999999,
+    "ratio_p_over_eps_violators_max": 1.4609999999999999,
+    "losses": 6517,
+    "pooled_loss_freq": 0.00032585,
+    "pooled_loss_freq_accepted": 0.00032585,
+    "pooled_loss_freq_over_eps": 0.032584999999999996
+   }
+  },
+  "0.01|conformal|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|maxrate|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 8,
+    "violation_frac": 0.004,
+    "violation_cp95_two_sided": [
+     0.0017284495734761454,
+     0.007866303828537383
+    ],
+    "violation_cp95_upper": 0.007205716652398641,
+    "violation_cp95_upper_given_accepted": 0.007205716652398641,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.023975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 8,
+    "violation_frac": 0.04,
+    "violation_cp95_two_sided": [
+     0.017424808994480605,
+     0.07729196822601608
+    ],
+    "violation_cp95_upper": 0.07101416861601978,
+    "violation_cp95_upper_given_accepted": 0.07101416861601978,
+    "ratio_p_over_eps_violators_median": 3.2520000000000002,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 0.218555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 1.9509999999999998,
+    "ratio_p_over_eps_violators_max": 7.17,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 0.5756
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 2,
+    "violation_frac": 0.01,
+    "violation_cp95_two_sided": [
+     0.001213349013736031,
+     0.035654668397239776
+    ],
+    "violation_cp95_upper": 0.031142599414083726,
+    "violation_cp95_upper_given_accepted": 0.031142599414083726,
+    "ratio_p_over_eps_violators_median": 9.982,
+    "ratio_p_over_eps_violators_max": 11.873,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 0.1265
+   }
+  },
+  "0.01|oracle_cp|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 8183,
+    "pooled_loss_freq": 4.0915e-05,
+    "pooled_loss_freq_accepted": 4.0915e-05,
+    "pooled_loss_freq_over_eps": 0.0040915
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4768,
+    "pooled_loss_freq": 0.0002384,
+    "pooled_loss_freq_accepted": 0.0002384,
+    "pooled_loss_freq_over_eps": 0.02384
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1126,
+    "pooled_loss_freq": 0.000563,
+    "pooled_loss_freq_accepted": 0.000563,
+    "pooled_loss_freq_over_eps": 0.0563
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4287,
+    "pooled_loss_freq": 0.00021435,
+    "pooled_loss_freq_accepted": 0.00021435,
+    "pooled_loss_freq_over_eps": 0.021435
+   }
+  },
+  "0.001|ours|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 359,
+    "pooled_loss_freq": 1.795e-06,
+    "pooled_loss_freq_accepted": 1.7967967967967968e-06,
+    "pooled_loss_freq_over_eps": 0.001795
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 58,
+    "pooled_loss_freq": 2.9e-06,
+    "pooled_loss_freq_accepted": 2.914572864321608e-06,
+    "pooled_loss_freq_over_eps": 0.0029000000000000002
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 4,
+    "pooled_loss_freq": 2e-06,
+    "pooled_loss_freq_accepted": 2e-06,
+    "pooled_loss_freq_over_eps": 0.002
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 22,
+    "pooled_loss_freq": 1.1e-06,
+    "pooled_loss_freq_accepted": 1.111111111111111e-06,
+    "pooled_loss_freq_over_eps": 0.0011
+   }
+  },
+  "0.001|ours_k1|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 183,
+    "pooled_loss_freq": 9.15e-07,
+    "pooled_loss_freq_accepted": 9.159159159159159e-07,
+    "pooled_loss_freq_over_eps": 0.000915
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 12,
+    "pooled_loss_freq": 6e-07,
+    "pooled_loss_freq_accepted": 6.030150753768844e-07,
+    "pooled_loss_freq_over_eps": 0.0006
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 0,
+    "pooled_loss_freq": 0.0,
+    "pooled_loss_freq_accepted": 0.0,
+    "pooled_loss_freq_over_eps": 0.0
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 7,
+    "pooled_loss_freq": 3.5e-07,
+    "pooled_loss_freq_accepted": 3.535353535353535e-07,
+    "pooled_loss_freq_over_eps": 0.00035
+   }
+  },
+  "0.001|plugin|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 16,
+    "violation_frac": 0.008,
+    "violation_cp95_two_sided": [
+     0.00457940466139855,
+     0.01295906858847171
+    ],
+    "violation_cp95_upper": 0.012125364173913439,
+    "violation_cp95_upper_given_accepted": 0.012125364173913439,
+    "ratio_p_over_eps_violators_median": 5.415,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 13336,
+    "pooled_loss_freq": 6.668e-05,
+    "pooled_loss_freq_accepted": 6.668e-05,
+    "pooled_loss_freq_over_eps": 0.06668
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 12,
+    "violation_frac": 0.06,
+    "violation_cp95_two_sided": [
+     0.031383953893483446,
+     0.1024618313083245
+    ],
+    "violation_cp95_upper": 0.09540141772987734,
+    "violation_cp95_upper_given_accepted": 0.09540141772987734,
+    "ratio_p_over_eps_violators_median": 8.92,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 10927,
+    "pooled_loss_freq": 0.00054635,
+    "pooled_loss_freq_accepted": 0.00054635,
+    "pooled_loss_freq_over_eps": 0.54635
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 13.224999999999998,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 5599,
+    "pooled_loss_freq": 0.0027995,
+    "pooled_loss_freq_accepted": 0.0027995,
+    "pooled_loss_freq_over_eps": 2.7994999999999997
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 6,
+    "violation_frac": 0.03,
+    "violation_cp95_two_sided": [
+     0.011087455672254776,
+     0.064150626705027
+    ],
+    "violation_cp95_upper": 0.05834976037591087,
+    "violation_cp95_upper_given_accepted": 0.05834976037591087,
+    "ratio_p_over_eps_violators_median": 5.5,
+    "ratio_p_over_eps_violators_max": 9.82,
+    "losses": 3817,
+    "pooled_loss_freq": 0.00019085,
+    "pooled_loss_freq_accepted": 0.00019085,
+    "pooled_loss_freq_over_eps": 0.19085
+   }
+  },
+  "0.001|conformal|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|maxrate|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|oracle_cp|Q=0": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 3328,
+    "pooled_loss_freq": 1.664e-05,
+    "pooled_loss_freq_accepted": 1.664e-05,
+    "pooled_loss_freq_over_eps": 0.01664
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1220,
+    "pooled_loss_freq": 6.1e-05,
+    "pooled_loss_freq_accepted": 6.1e-05,
+    "pooled_loss_freq_over_eps": 0.061
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 190,
+    "pooled_loss_freq": 9.5e-05,
+    "pooled_loss_freq_accepted": 9.5e-05,
+    "pooled_loss_freq_over_eps": 0.095
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 942,
+    "pooled_loss_freq": 4.71e-05,
+    "pooled_loss_freq_accepted": 4.71e-05,
+    "pooled_loss_freq_over_eps": 0.047099999999999996
+   }
+  },
+  "0.001|ours|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 300,
+    "pooled_loss_freq": 1.5e-06,
+    "pooled_loss_freq_accepted": 1.5015015015015015e-06,
+    "pooled_loss_freq_over_eps": 0.0015
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 52,
+    "pooled_loss_freq": 2.6e-06,
+    "pooled_loss_freq_accepted": 2.613065326633166e-06,
+    "pooled_loss_freq_over_eps": 0.0026
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2,
+    "pooled_loss_freq": 1e-06,
+    "pooled_loss_freq_accepted": 1e-06,
+    "pooled_loss_freq_over_eps": 0.001
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 17,
+    "pooled_loss_freq": 8.5e-07,
+    "pooled_loss_freq_accepted": 8.585858585858586e-07,
+    "pooled_loss_freq_over_eps": 0.00085
+   }
+  },
+  "0.001|ours_k1|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 159,
+    "pooled_loss_freq": 7.95e-07,
+    "pooled_loss_freq_accepted": 7.957957957957958e-07,
+    "pooled_loss_freq_over_eps": 0.000795
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5,
+    "pooled_loss_freq": 2.5e-07,
+    "pooled_loss_freq_accepted": 2.5125628140703517e-07,
+    "pooled_loss_freq_over_eps": 0.00025
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 0,
+    "pooled_loss_freq": 0.0,
+    "pooled_loss_freq_accepted": 0.0,
+    "pooled_loss_freq_over_eps": 0.0
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 7,
+    "pooled_loss_freq": 3.5e-07,
+    "pooled_loss_freq_accepted": 3.535353535353535e-07,
+    "pooled_loss_freq_over_eps": 0.00035
+   }
+  },
+  "0.001|plugin|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 14,
+    "violation_frac": 0.007,
+    "violation_cp95_two_sided": [
+     0.003832093900373913,
+     0.01171694577053208
+    ],
+    "violation_cp95_upper": 0.010921660754660173,
+    "violation_cp95_upper_given_accepted": 0.010921660754660173,
+    "ratio_p_over_eps_violators_median": 3.315,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 13132,
+    "pooled_loss_freq": 6.566e-05,
+    "pooled_loss_freq_accepted": 6.566e-05,
+    "pooled_loss_freq_over_eps": 0.06566000000000001
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 10,
+    "violation_frac": 0.05,
+    "violation_cp95_two_sided": [
+     0.024234165472108552,
+     0.09002753770135137
+    ],
+    "violation_cp95_upper": 0.08333515106637196,
+    "violation_cp95_upper_given_accepted": 0.08333515106637196,
+    "ratio_p_over_eps_violators_median": 9.14,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 10744,
+    "pooled_loss_freq": 0.0005372,
+    "pooled_loss_freq_accepted": 0.0005372,
+    "pooled_loss_freq_over_eps": 0.5372
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 13.879999999999999,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 4357,
+    "pooled_loss_freq": 0.0021785,
+    "pooled_loss_freq_accepted": 0.0021785,
+    "pooled_loss_freq_over_eps": 2.1784999999999997
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 6,
+    "violation_frac": 0.03,
+    "violation_cp95_two_sided": [
+     0.011087455672254776,
+     0.064150626705027
+    ],
+    "violation_cp95_upper": 0.05834976037591087,
+    "violation_cp95_upper_given_accepted": 0.05834976037591087,
+    "ratio_p_over_eps_violators_median": 5.5,
+    "ratio_p_over_eps_violators_max": 9.82,
+    "losses": 3811,
+    "pooled_loss_freq": 0.00019055,
+    "pooled_loss_freq_accepted": 0.00019055,
+    "pooled_loss_freq_over_eps": 0.19055
+   }
+  },
+  "0.001|conformal|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|maxrate|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|oracle_cp|Q=1": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2864,
+    "pooled_loss_freq": 1.432e-05,
+    "pooled_loss_freq_accepted": 1.432e-05,
+    "pooled_loss_freq_over_eps": 0.01432
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 934,
+    "pooled_loss_freq": 4.67e-05,
+    "pooled_loss_freq_accepted": 4.67e-05,
+    "pooled_loss_freq_over_eps": 0.0467
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 179,
+    "pooled_loss_freq": 8.95e-05,
+    "pooled_loss_freq_accepted": 8.95e-05,
+    "pooled_loss_freq_over_eps": 0.0895
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 770,
+    "pooled_loss_freq": 3.85e-05,
+    "pooled_loss_freq_accepted": 3.85e-05,
+    "pooled_loss_freq_over_eps": 0.0385
+   }
+  },
+  "0.001|ours|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 300,
+    "pooled_loss_freq": 1.5e-06,
+    "pooled_loss_freq_accepted": 1.5015015015015015e-06,
+    "pooled_loss_freq_over_eps": 0.0015
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 52,
+    "pooled_loss_freq": 2.6e-06,
+    "pooled_loss_freq_accepted": 2.613065326633166e-06,
+    "pooled_loss_freq_over_eps": 0.0026
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2,
+    "pooled_loss_freq": 1e-06,
+    "pooled_loss_freq_accepted": 1e-06,
+    "pooled_loss_freq_over_eps": 0.001
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 17,
+    "pooled_loss_freq": 8.5e-07,
+    "pooled_loss_freq_accepted": 8.585858585858586e-07,
+    "pooled_loss_freq_over_eps": 0.00085
+   }
+  },
+  "0.001|ours_k1|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 159,
+    "pooled_loss_freq": 7.95e-07,
+    "pooled_loss_freq_accepted": 7.957957957957958e-07,
+    "pooled_loss_freq_over_eps": 0.000795
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5,
+    "pooled_loss_freq": 2.5e-07,
+    "pooled_loss_freq_accepted": 2.5125628140703517e-07,
+    "pooled_loss_freq_over_eps": 0.00025
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 0,
+    "pooled_loss_freq": 0.0,
+    "pooled_loss_freq_accepted": 0.0,
+    "pooled_loss_freq_over_eps": 0.0
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 7,
+    "pooled_loss_freq": 3.5e-07,
+    "pooled_loss_freq_accepted": 3.535353535353535e-07,
+    "pooled_loss_freq_over_eps": 0.00035
+   }
+  },
+  "0.001|plugin|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 14,
+    "violation_frac": 0.007,
+    "violation_cp95_two_sided": [
+     0.003832093900373913,
+     0.01171694577053208
+    ],
+    "violation_cp95_upper": 0.010921660754660173,
+    "violation_cp95_upper_given_accepted": 0.010921660754660173,
+    "ratio_p_over_eps_violators_median": 3.315,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 13132,
+    "pooled_loss_freq": 6.566e-05,
+    "pooled_loss_freq_accepted": 6.566e-05,
+    "pooled_loss_freq_over_eps": 0.06566000000000001
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 10,
+    "violation_frac": 0.05,
+    "violation_cp95_two_sided": [
+     0.024234165472108552,
+     0.09002753770135137
+    ],
+    "violation_cp95_upper": 0.08333515106637196,
+    "violation_cp95_upper_given_accepted": 0.08333515106637196,
+    "ratio_p_over_eps_violators_median": 9.14,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 10744,
+    "pooled_loss_freq": 0.0005372,
+    "pooled_loss_freq_accepted": 0.0005372,
+    "pooled_loss_freq_over_eps": 0.5372
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 13.879999999999999,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 4357,
+    "pooled_loss_freq": 0.0021785,
+    "pooled_loss_freq_accepted": 0.0021785,
+    "pooled_loss_freq_over_eps": 2.1784999999999997
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 6,
+    "violation_frac": 0.03,
+    "violation_cp95_two_sided": [
+     0.011087455672254776,
+     0.064150626705027
+    ],
+    "violation_cp95_upper": 0.05834976037591087,
+    "violation_cp95_upper_given_accepted": 0.05834976037591087,
+    "ratio_p_over_eps_violators_median": 5.5,
+    "ratio_p_over_eps_violators_max": 9.82,
+    "losses": 3811,
+    "pooled_loss_freq": 0.00019055,
+    "pooled_loss_freq_accepted": 0.00019055,
+    "pooled_loss_freq_over_eps": 0.19055
+   }
+  },
+  "0.001|conformal|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|maxrate|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|oracle_cp|Q=10": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2864,
+    "pooled_loss_freq": 1.432e-05,
+    "pooled_loss_freq_accepted": 1.432e-05,
+    "pooled_loss_freq_over_eps": 0.01432
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 934,
+    "pooled_loss_freq": 4.67e-05,
+    "pooled_loss_freq_accepted": 4.67e-05,
+    "pooled_loss_freq_over_eps": 0.0467
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 179,
+    "pooled_loss_freq": 8.95e-05,
+    "pooled_loss_freq_accepted": 8.95e-05,
+    "pooled_loss_freq_over_eps": 0.0895
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 770,
+    "pooled_loss_freq": 3.85e-05,
+    "pooled_loss_freq_accepted": 3.85e-05,
+    "pooled_loss_freq_over_eps": 0.0385
+   }
+  },
+  "0.001|ours|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 260,
+    "pooled_loss_freq": 1.3e-06,
+    "pooled_loss_freq_accepted": 1.3013013013013014e-06,
+    "pooled_loss_freq_over_eps": 0.0013
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 46,
+    "pooled_loss_freq": 2.3e-06,
+    "pooled_loss_freq_accepted": 2.3115577889447236e-06,
+    "pooled_loss_freq_over_eps": 0.0023
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 0,
+    "pooled_loss_freq": 0.0,
+    "pooled_loss_freq_accepted": 0.0,
+    "pooled_loss_freq_over_eps": 0.0
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 9,
+    "pooled_loss_freq": 4.5e-07,
+    "pooled_loss_freq_accepted": 4.545454545454545e-07,
+    "pooled_loss_freq_over_eps": 0.00045
+   }
+  },
+  "0.001|ours_k1|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 1998,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.001498242015400536,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 101,
+    "pooled_loss_freq": 5.05e-07,
+    "pooled_loss_freq_accepted": 5.055055055055055e-07,
+    "pooled_loss_freq_over_eps": 0.000505
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 199,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.01494118705889525,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 5,
+    "pooled_loss_freq": 2.5e-07,
+    "pooled_loss_freq_accepted": 2.5125628140703517e-07,
+    "pooled_loss_freq_over_eps": 0.00025
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 0,
+    "pooled_loss_freq": 0.0,
+    "pooled_loss_freq_accepted": 0.0,
+    "pooled_loss_freq_over_eps": 0.0
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 198,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.015016078188760934,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 8,
+    "pooled_loss_freq": 4e-07,
+    "pooled_loss_freq_accepted": 4.0404040404040405e-07,
+    "pooled_loss_freq_over_eps": 0.00039999999999999996
+   }
+  },
+  "0.001|plugin|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 14,
+    "violation_frac": 0.007,
+    "violation_cp95_two_sided": [
+     0.003832093900373913,
+     0.01171694577053208
+    ],
+    "violation_cp95_upper": 0.010921660754660173,
+    "violation_cp95_upper_given_accepted": 0.010921660754660173,
+    "ratio_p_over_eps_violators_median": 3.315,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 13037,
+    "pooled_loss_freq": 6.5185e-05,
+    "pooled_loss_freq_accepted": 6.5185e-05,
+    "pooled_loss_freq_over_eps": 0.06518499999999999
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 10,
+    "violation_frac": 0.05,
+    "violation_cp95_two_sided": [
+     0.024234165472108552,
+     0.09002753770135137
+    ],
+    "violation_cp95_upper": 0.08333515106637196,
+    "violation_cp95_upper_given_accepted": 0.08333515106637196,
+    "ratio_p_over_eps_violators_median": 9.14,
+    "ratio_p_over_eps_violators_max": 26.13,
+    "losses": 10733,
+    "pooled_loss_freq": 0.00053665,
+    "pooled_loss_freq_accepted": 0.00053665,
+    "pooled_loss_freq_over_eps": 0.53665
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 3,
+    "violation_frac": 0.15,
+    "violation_cp95_two_sided": [
+     0.032070937185463715,
+     0.37892682654531396
+    ],
+    "violation_cp95_upper": 0.3436638043142818,
+    "violation_cp95_upper_given_accepted": 0.3436638043142818,
+    "ratio_p_over_eps_violators_median": 13.879999999999999,
+    "ratio_p_over_eps_violators_max": 19.509999999999998,
+    "losses": 4357,
+    "pooled_loss_freq": 0.0021785,
+    "pooled_loss_freq_accepted": 0.0021785,
+    "pooled_loss_freq_over_eps": 2.1784999999999997
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 6,
+    "violation_frac": 0.03,
+    "violation_cp95_two_sided": [
+     0.011087455672254776,
+     0.064150626705027
+    ],
+    "violation_cp95_upper": 0.05834976037591087,
+    "violation_cp95_upper_given_accepted": 0.05834976037591087,
+    "ratio_p_over_eps_violators_median": 5.5,
+    "ratio_p_over_eps_violators_max": 9.82,
+    "losses": 3716,
+    "pooled_loss_freq": 0.0001858,
+    "pooled_loss_freq_accepted": 0.0001858,
+    "pooled_loss_freq_over_eps": 0.1858
+   }
+  },
+  "0.001|conformal|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|maxrate|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 21,
+    "violation_frac": 0.0105,
+    "violation_cp95_two_sided": [
+     0.006511085658164155,
+     0.01600579487869697
+    ],
+    "violation_cp95_upper": 0.015085260718575591,
+    "violation_cp95_upper_given_accepted": 0.015085260718575591,
+    "ratio_p_over_eps_violators_median": 9.48,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 47950,
+    "pooled_loss_freq": 0.00023975,
+    "pooled_loss_freq_accepted": 0.00023975,
+    "pooled_loss_freq_over_eps": 0.23975
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 13,
+    "violation_frac": 0.065,
+    "violation_cp95_two_sided": [
+     0.03506070865697905,
+     0.10858723650381519
+    ],
+    "violation_cp95_upper": 0.10135703959723762,
+    "violation_cp95_upper_given_accepted": 0.10135703959723762,
+    "ratio_p_over_eps_violators_median": 19.509999999999998,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 43711,
+    "pooled_loss_freq": 0.00218555,
+    "pooled_loss_freq_accepted": 0.00218555,
+    "pooled_loss_freq_over_eps": 2.18555
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 4,
+    "violation_frac": 0.2,
+    "violation_cp95_two_sided": [
+     0.05733399705003278,
+     0.4366140029966683
+    ],
+    "violation_cp95_upper": 0.4010281173319745,
+    "violation_cp95_upper_given_accepted": 0.4010281173319745,
+    "ratio_p_over_eps_violators_median": 16.695,
+    "ratio_p_over_eps_violators_max": 71.7,
+    "losses": 11512,
+    "pooled_loss_freq": 0.005756,
+    "pooled_loss_freq_accepted": 0.005756,
+    "pooled_loss_freq_over_eps": 5.755999999999999
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 11,
+    "violation_frac": 0.055,
+    "violation_cp95_two_sided": [
+     0.027772254552006544,
+     0.09627764443391285
+    ],
+    "violation_cp95_upper": 0.08939613810734559,
+    "violation_cp95_upper_given_accepted": 0.08939613810734559,
+    "ratio_p_over_eps_violators_median": 8.8,
+    "ratio_p_over_eps_violators_max": 118.73,
+    "losses": 25300,
+    "pooled_loss_freq": 0.001265,
+    "pooled_loss_freq_accepted": 0.001265,
+    "pooled_loss_freq_over_eps": 1.2650000000000001
+   }
+  },
+  "0.001|oracle_cp|Q=100": {
+   "all": {
+    "n": 2000,
+    "accepted": 2000,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.0018427397934059364
+    ],
+    "violation_cp95_upper": 0.0014967448951882837,
+    "violation_cp95_upper_given_accepted": 0.0014967448951882837,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 2942,
+    "pooled_loss_freq": 1.471e-05,
+    "pooled_loss_freq_accepted": 1.471e-05,
+    "pooled_loss_freq_over_eps": 0.014709999999999999
+   },
+   "sumI_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 1012,
+    "pooled_loss_freq": 5.06e-05,
+    "pooled_loss_freq_accepted": 5.06e-05,
+    "pooled_loss_freq_over_eps": 0.05059999999999999
+   },
+   "sumI_q01": {
+    "n": 20,
+    "accepted": 20,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.1684334709830853
+    ],
+    "violation_cp95_upper": 0.13910834066826516,
+    "violation_cp95_upper_given_accepted": 0.13910834066826516,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 179,
+    "pooled_loss_freq": 8.95e-05,
+    "pooled_loss_freq_accepted": 8.95e-05,
+    "pooled_loss_freq_over_eps": 0.0895
+   },
+   "mind2_q10": {
+    "n": 200,
+    "accepted": 200,
+    "violations": 0,
+    "violation_frac": 0.0,
+    "violation_cp95_two_sided": [
+     0.0,
+     0.018275340355136237
+    ],
+    "violation_cp95_upper": 0.014867039231272056,
+    "violation_cp95_upper_given_accepted": 0.014867039231272056,
+    "ratio_p_over_eps_violators_median": null,
+    "ratio_p_over_eps_violators_max": null,
+    "losses": 834,
+    "pooled_loss_freq": 4.17e-05,
+    "pooled_loss_freq_accepted": 4.17e-05,
+    "pooled_loss_freq_over_eps": 0.041699999999999994
+   }
+  }
+ }
+}

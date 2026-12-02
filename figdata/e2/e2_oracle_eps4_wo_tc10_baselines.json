@@ -1,0 +1,3628 @@
+{
+ "experiment": "E2-5 baselines B1/B2 (preregistration_E2.md, deviation log item 8), e2_baselines.py",
+ "label": "confirmatory-descriptive",
+ "file": "~/jsac_paper1/results/e2/e2_oracle_eps4_wo_tc10.npz",
+ "run_settings": {
+  "states": 500,
+  "seed": 12511,
+  "nf": 1000000,
+  "calib_states": 2000,
+  "calib_seed": 12512,
+  "nf_calib": 20000,
+  "chunk": 20000,
+  "tau_c": 10.0,
+  "tau": 1,
+  "s2": 2.5,
+  "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+  "snr_offset": 0.0,
+  "zmodel": "single"
+ },
+ "n_states": 500,
+ "n_f": 1000000,
+ "calib_states": 2000,
+ "n_f_calib": 20000,
+ "alpha_test": 0.01,
+ "cp_confidence": 0.95,
+ "V": 10.0,
+ "fallback": 62,
+ "checks": {
+  "main_z_ux_uy_bitwise_equal": true,
+  "main_Chat_max_rel": 1.0556709828981647e-13,
+  "main_I8_max_rel": 0.0,
+  "main_d2_max_rel": 4.1648038023391276e-14,
+  "cal_plug_recomputed_states": 500,
+  "cal_plug_recomputed_max_rel": 3.0692216702567033e-16,
+  "regeneration_s": 2.4781224727630615
+ },
+ "definitions": {
+  "B1": "Mondrian conformal: per configuration u, cells = 10 deciles of cal_plug[:,u] x 5 quintiles of calibration sum_n I_n (edges = calibration quantiles, numpy linear interpolation, right-closed bins via searchsorted side=right); per cell lambda = largest LAM_GRID value with n>0 and (n Lhat+1)/(n+1) <= eps over calibration states of the cell with plug<=lambda; admissible iff plug <= lambda_cell; allocator order, first admissible, fallback",
+  "B1_diag": "B1 without the +1 (Lhat <= eps); NOT preregistered, diagnostic",
+  "B2": "50-NN in (ln sum I, ln f(u), ln plug(u)) standardised per configuration (calibration mean, std ddof 0), Euclidean, ties by lower calibration index; phat = mean cal_losses/n_f_calib; admissible iff phat <= eps; allocator order, first admissible, fallback",
+  "f": "min over protected modes of u of delta_hat^2 on the active mode set (C_hat, as e2_oracle.values)",
+  "calibration_features": "regenerated: e2_oracle.draw_states(calib_seed) + observe on CPU; verified by reproducing the main states and the stored cal_plug"
+ },
+ "strata": {
+  "all": {
+   "n": 500,
+   "threshold_max_in_stratum": null
+  },
+  "sumI_q10": {
+   "n": 50,
+   "threshold_max_in_stratum": 6.399908973537781
+  },
+  "sumI_q01": {
+   "n": 5,
+   "threshold_max_in_stratum": 5.5640807647376755
+  },
+  "mind2_q10": {
+   "n": 50,
+   "threshold_max_in_stratum": 0.0001606796822080539
+  }
+ },
+ "b2_phat_summary": {
+  "quantiles_0_.5_.9_.99_1": [
+   0.0,
+   0.0,
+   1e-06,
+   2.1000000000000002e-05,
+   0.017705
+  ],
+  "zero_fraction": 0.8943939393939394,
+  "seconds": 4.15193772315979
+ },
+ "results": {
+  "0.0001|Q=0": {
+   "ours": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 5.611222444889779e-08,
+    "p_oracle_max_accepted": 6e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 5.599999999999999e-08,
+    "rate_mean": 5.006,
+    "rate_mean_accepted": 5.014028056112225,
+    "goodput_mean": 5.00597086,
+    "power_mean": 0.54034,
+    "cert_mean_selected_accepted": 4.290075575084881e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 28,
+      "pooled_loss_freq": 5.6e-08,
+      "pooled_loss_freq_accepted": 5.6112224448897794e-08,
+      "pooled_loss_freq_over_eps": 0.00056
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 1,
+      "pooled_loss_freq": 2e-08,
+      "pooled_loss_freq_accepted": 2.0408163265306123e-08,
+      "pooled_loss_freq_over_eps": 0.00019999999999999998
+     }
+    }
+   },
+   "ours_k1": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 4.2084168336673344e-08,
+    "p_oracle_max_accepted": 6e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 4.2e-08,
+    "rate_mean": 4.996,
+    "rate_mean_accepted": 5.004008016032064,
+    "goodput_mean": 4.995971802,
+    "power_mean": 0.54428,
+    "cert_mean_selected_accepted": 4.155049118315861e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 21,
+      "pooled_loss_freq": 4.2e-08,
+      "pooled_loss_freq_accepted": 4.2084168336673344e-08,
+      "pooled_loss_freq_over_eps": 0.00041999999999999996
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "plugin": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.110999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 19,
+    "p_oracle_mean_all": 4.110999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976476044,
+    "power_mean": 0.50042,
+    "cert_mean_selected_accepted": 0.003485365189608129,
+    "plug_mean_selected_accepted": 1.7198494773042606e-08,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20555,
+      "pooled_loss_freq": 4.111e-05,
+      "pooled_loss_freq_accepted": 4.111e-05,
+      "pooled_loss_freq_over_eps": 0.41109999999999997
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 7991,
+      "pooled_loss_freq": 0.00015982,
+      "pooled_loss_freq_accepted": 0.00015982,
+      "pooled_loss_freq_over_eps": 1.5981999999999998
+     }
+    }
+   },
+   "conformal": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "lambda": 0.0,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "maxrate": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    }
+   },
+   "oracle_cp": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.005973551516349557,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 5.148e-06,
+    "p_oracle_max_accepted": 7.8e-05,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 5.148e-06,
+    "rate_mean": 6.996,
+    "rate_mean_accepted": 6.996,
+    "goodput_mean": 6.979564378,
+    "power_mean": 0.51146,
+    "cert_mean_selected_accepted": 0.0028297466565104265,
+    "plug_mean_selected_accepted": 1.697146087653588e-08,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.005973551516349557,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 2574,
+      "pooled_loss_freq": 5.148e-06,
+      "pooled_loss_freq_accepted": 5.148e-06,
+      "pooled_loss_freq_over_eps": 0.05147999999999999
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 509,
+      "pooled_loss_freq": 1.018e-05,
+      "pooled_loss_freq_accepted": 1.018e-05,
+      "pooled_loss_freq_over_eps": 0.1018
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 558,
+      "pooled_loss_freq": 1.116e-05,
+      "pooled_loss_freq_accepted": 1.116e-05,
+      "pooled_loss_freq_over_eps": 0.11159999999999999
+     }
+    }
+   },
+   "B1": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "selected_counts": [
+     [
+      62,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    },
+    "preregistered": true
+   },
+   "B2": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 17,
+    "violation_prob_cp95": 0.050564041188113786,
+    "violation_prob_given_accepted_cp95": 0.050564041188113786,
+    "significant_incl_fallback": 17,
+    "significant_incl_fallback_cp95": 0.050564041188113786,
+    "p_oracle_mean_accepted": 1.926e-05,
+    "p_oracle_max_accepted": 0.001707,
+    "p_oracle_gt_eps_accepted": 18,
+    "p_oracle_mean_all": 1.926e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.979670651999999,
+    "power_mean": 0.5058800000000001,
+    "cert_mean_selected_accepted": 0.0015207038586182164,
+    "plug_mean_selected_accepted": 1.6969320625055077e-08,
+    "selected_counts": [
+     [
+      0,
+      486
+     ],
+     [
+      1,
+      14
+     ]
+    ],
+    "value_violations": 55,
+    "value_violation_prob_cp95": 0.13575976618016078,
+    "phat_mean_selected_accepted": 9.69e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 17,
+      "violation_frac": 0.034,
+      "violation_cp95_two_sided": [
+       0.01992860004620631,
+       0.0538803507360769
+      ],
+      "violation_cp95_upper": 0.050564041188113786,
+      "violation_cp95_upper_given_accepted": 0.050564041188113786,
+      "ratio_p_over_eps_violators_median": 2.01,
+      "ratio_p_over_eps_violators_max": 17.07,
+      "losses": 9630,
+      "pooled_loss_freq": 1.926e-05,
+      "pooled_loss_freq_accepted": 1.926e-05,
+      "pooled_loss_freq_over_eps": 0.19259999999999997
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 2,
+      "violation_frac": 0.04,
+      "violation_cp95_two_sided": [
+       0.004881433426164383,
+       0.1371376256039674
+      ],
+      "violation_cp95_upper": 0.12061415542204412,
+      "violation_cp95_upper_given_accepted": 0.12061415542204412,
+      "ratio_p_over_eps_violators_median": 7.7349999999999985,
+      "ratio_p_over_eps_violators_max": 13.439999999999998,
+      "losses": 2033,
+      "pooled_loss_freq": 4.066e-05,
+      "pooled_loss_freq_accepted": 4.066e-05,
+      "pooled_loss_freq_over_eps": 0.40659999999999996
+     }
+    },
+    "preregistered": true
+   },
+   "B1_diag": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "selected_counts": [
+     [
+      0,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    },
+    "preregistered": false
+   }
+  },
+  "0.0001|Q=1": {
+   "ours": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 3.406813627254509e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 3.4e-08,
+    "rate_mean": 5.006,
+    "rate_mean_accepted": 5.014028056112225,
+    "goodput_mean": 5.005966214,
+    "power_mean": 0.51688,
+    "cert_mean_selected_accepted": 4.220444372918754e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 17,
+      "pooled_loss_freq": 3.4e-08,
+      "pooled_loss_freq_accepted": 3.406813627254509e-08,
+      "pooled_loss_freq_over_eps": 0.00033999999999999997
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 1,
+      "pooled_loss_freq": 2e-08,
+      "pooled_loss_freq_accepted": 2.0408163265306123e-08,
+      "pooled_loss_freq_over_eps": 0.00019999999999999998
+     }
+    }
+   },
+   "ours_k1": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 2.404809619238477e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 2.4e-08,
+    "rate_mean": 4.996,
+    "rate_mean_accepted": 5.004008016032064,
+    "goodput_mean": 4.995968174000001,
+    "power_mean": 0.5206600000000001,
+    "cert_mean_selected_accepted": 4.112289586216468e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 12,
+      "pooled_loss_freq": 2.4e-08,
+      "pooled_loss_freq_accepted": 2.404809619238477e-08,
+      "pooled_loss_freq_over_eps": 0.00023999999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "plugin": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.1043999999999995e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 19,
+    "p_oracle_mean_all": 4.1043999999999995e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976456578,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0033974739499099266,
+    "plug_mean_selected_accepted": 2.296179354825691e-10,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20522,
+      "pooled_loss_freq": 4.1044e-05,
+      "pooled_loss_freq_accepted": 4.1044e-05,
+      "pooled_loss_freq_over_eps": 0.41044
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 7958,
+      "pooled_loss_freq": 0.00015916,
+      "pooled_loss_freq_accepted": 0.00015916,
+      "pooled_loss_freq_over_eps": 1.5916
+     }
+    }
+   },
+   "conformal": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "lambda": 0.0,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "maxrate": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    }
+   },
+   "oracle_cp": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.005973551516349557,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 4.408e-06,
+    "p_oracle_max_accepted": 8.3e-05,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 4.408e-06,
+    "rate_mean": 6.996,
+    "rate_mean_accepted": 6.996,
+    "goodput_mean": 6.979236574000001,
+    "power_mean": 0.5018400000000001,
+    "cert_mean_selected_accepted": 0.0027923719734839867,
+    "plug_mean_selected_accepted": 2.5851718912927195e-12,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.005973551516349557,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 2204,
+      "pooled_loss_freq": 4.408e-06,
+      "pooled_loss_freq_accepted": 4.408e-06,
+      "pooled_loss_freq_over_eps": 0.04408
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 373,
+      "pooled_loss_freq": 7.46e-06,
+      "pooled_loss_freq_accepted": 7.46e-06,
+      "pooled_loss_freq_over_eps": 0.0746
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 544,
+      "pooled_loss_freq": 1.088e-05,
+      "pooled_loss_freq_accepted": 1.088e-05,
+      "pooled_loss_freq_over_eps": 0.10879999999999998
+     }
+    }
+   },
+   "B1": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "selected_counts": [
+     [
+      62,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    },
+    "preregistered": true
+   },
+   "B2": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 13,
+    "violation_prob_cp95": 0.041019868160438115,
+    "violation_prob_given_accepted_cp95": 0.041019868160438115,
+    "significant_incl_fallback": 13,
+    "significant_incl_fallback_cp95": 0.041019868160438115,
+    "p_oracle_mean_accepted": 1.6291999999999996e-05,
+    "p_oracle_max_accepted": 0.001707,
+    "p_oracle_gt_eps_accepted": 14,
+    "p_oracle_mean_all": 1.6291999999999996e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.979051784,
+    "power_mean": 0.50126,
+    "cert_mean_selected_accepted": 0.0014997385729743139,
+    "plug_mean_selected_accepted": 6.430332992611479e-14,
+    "selected_counts": [
+     [
+      0,
+      486
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      12,
+      1
+     ]
+    ],
+    "value_violations": 52,
+    "value_violation_prob_cp95": 0.12923092513204568,
+    "phat_mean_selected_accepted": 9.611999999999999e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 13,
+      "violation_frac": 0.026,
+      "violation_cp95_two_sided": [
+       0.013914930062859744,
+       0.044050436856873765
+      ],
+      "violation_cp95_upper": 0.041019868160438115,
+      "violation_cp95_upper_given_accepted": 0.041019868160438115,
+      "ratio_p_over_eps_violators_median": 2.01,
+      "ratio_p_over_eps_violators_max": 17.07,
+      "losses": 8146,
+      "pooled_loss_freq": 1.6292e-05,
+      "pooled_loss_freq_accepted": 1.6292e-05,
+      "pooled_loss_freq_over_eps": 0.16291999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 2,
+      "violation_frac": 0.04,
+      "violation_cp95_two_sided": [
+       0.004881433426164383,
+       0.1371376256039674
+      ],
+      "violation_cp95_upper": 0.12061415542204412,
+      "violation_cp95_upper_given_accepted": 0.12061415542204412,
+      "ratio_p_over_eps_violators_median": 7.7349999999999985,
+      "ratio_p_over_eps_violators_max": 13.439999999999998,
+      "losses": 2089,
+      "pooled_loss_freq": 4.178e-05,
+      "pooled_loss_freq_accepted": 4.178e-05,
+      "pooled_loss_freq_over_eps": 0.4178
+     }
+    },
+    "preregistered": true
+   },
+   "B1_diag": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "selected_counts": [
+     [
+      0,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    },
+    "preregistered": false
+   }
+  },
+  "0.0001|Q=10": {
+   "ours": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 3.406813627254509e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 3.4e-08,
+    "rate_mean": 5.006,
+    "rate_mean_accepted": 5.014028056112225,
+    "goodput_mean": 5.005966214,
+    "power_mean": 0.51688,
+    "cert_mean_selected_accepted": 4.220444372918754e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 17,
+      "pooled_loss_freq": 3.4e-08,
+      "pooled_loss_freq_accepted": 3.406813627254509e-08,
+      "pooled_loss_freq_over_eps": 0.00033999999999999997
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 1,
+      "pooled_loss_freq": 2e-08,
+      "pooled_loss_freq_accepted": 2.0408163265306123e-08,
+      "pooled_loss_freq_over_eps": 0.00019999999999999998
+     }
+    }
+   },
+   "ours_k1": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 2.404809619238477e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 2.4e-08,
+    "rate_mean": 4.996,
+    "rate_mean_accepted": 5.004008016032064,
+    "goodput_mean": 4.995968174000001,
+    "power_mean": 0.5206600000000001,
+    "cert_mean_selected_accepted": 4.112289586216468e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 12,
+      "pooled_loss_freq": 2.4e-08,
+      "pooled_loss_freq_accepted": 2.404809619238477e-08,
+      "pooled_loss_freq_over_eps": 0.00023999999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "plugin": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.1043999999999995e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 19,
+    "p_oracle_mean_all": 4.1043999999999995e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976456578,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0033974739499099266,
+    "plug_mean_selected_accepted": 2.296179354825691e-10,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20522,
+      "pooled_loss_freq": 4.1044e-05,
+      "pooled_loss_freq_accepted": 4.1044e-05,
+      "pooled_loss_freq_over_eps": 0.41044
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 7958,
+      "pooled_loss_freq": 0.00015916,
+      "pooled_loss_freq_accepted": 0.00015916,
+      "pooled_loss_freq_over_eps": 1.5916
+     }
+    }
+   },
+   "conformal": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "lambda": 0.0,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "maxrate": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    }
+   },
+   "oracle_cp": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.005973551516349557,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 4.408e-06,
+    "p_oracle_max_accepted": 8.3e-05,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 4.408e-06,
+    "rate_mean": 6.996,
+    "rate_mean_accepted": 6.996,
+    "goodput_mean": 6.979236574000001,
+    "power_mean": 0.5018400000000001,
+    "cert_mean_selected_accepted": 0.0027923719734839867,
+    "plug_mean_selected_accepted": 2.5851718912927195e-12,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.005973551516349557,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 2204,
+      "pooled_loss_freq": 4.408e-06,
+      "pooled_loss_freq_accepted": 4.408e-06,
+      "pooled_loss_freq_over_eps": 0.04408
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 373,
+      "pooled_loss_freq": 7.46e-06,
+      "pooled_loss_freq_accepted": 7.46e-06,
+      "pooled_loss_freq_over_eps": 0.0746
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 544,
+      "pooled_loss_freq": 1.088e-05,
+      "pooled_loss_freq_accepted": 1.088e-05,
+      "pooled_loss_freq_over_eps": 0.10879999999999998
+     }
+    }
+   },
+   "B1": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "selected_counts": [
+     [
+      62,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    },
+    "preregistered": true
+   },
+   "B2": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 13,
+    "violation_prob_cp95": 0.041019868160438115,
+    "violation_prob_given_accepted_cp95": 0.041019868160438115,
+    "significant_incl_fallback": 13,
+    "significant_incl_fallback_cp95": 0.041019868160438115,
+    "p_oracle_mean_accepted": 1.6291999999999996e-05,
+    "p_oracle_max_accepted": 0.001707,
+    "p_oracle_gt_eps_accepted": 14,
+    "p_oracle_mean_all": 1.6291999999999996e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.979051784,
+    "power_mean": 0.50126,
+    "cert_mean_selected_accepted": 0.0014997385729743139,
+    "plug_mean_selected_accepted": 6.430332992611479e-14,
+    "selected_counts": [
+     [
+      0,
+      486
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      12,
+      1
+     ]
+    ],
+    "value_violations": 52,
+    "value_violation_prob_cp95": 0.12923092513204568,
+    "phat_mean_selected_accepted": 9.611999999999999e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 13,
+      "violation_frac": 0.026,
+      "violation_cp95_two_sided": [
+       0.013914930062859744,
+       0.044050436856873765
+      ],
+      "violation_cp95_upper": 0.041019868160438115,
+      "violation_cp95_upper_given_accepted": 0.041019868160438115,
+      "ratio_p_over_eps_violators_median": 2.01,
+      "ratio_p_over_eps_violators_max": 17.07,
+      "losses": 8146,
+      "pooled_loss_freq": 1.6292e-05,
+      "pooled_loss_freq_accepted": 1.6292e-05,
+      "pooled_loss_freq_over_eps": 0.16291999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 2,
+      "violation_frac": 0.04,
+      "violation_cp95_two_sided": [
+       0.004881433426164383,
+       0.1371376256039674
+      ],
+      "violation_cp95_upper": 0.12061415542204412,
+      "violation_cp95_upper_given_accepted": 0.12061415542204412,
+      "ratio_p_over_eps_violators_median": 7.7349999999999985,
+      "ratio_p_over_eps_violators_max": 13.439999999999998,
+      "losses": 2089,
+      "pooled_loss_freq": 4.178e-05,
+      "pooled_loss_freq_accepted": 4.178e-05,
+      "pooled_loss_freq_over_eps": 0.4178
+     }
+    },
+    "preregistered": true
+   },
+   "B1_diag": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "selected_counts": [
+     [
+      0,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    },
+    "preregistered": false
+   }
+  },
+  "0.0001|Q=100": {
+   "ours": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 2.404809619238477e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 2.4e-08,
+    "rate_mean": 4.912,
+    "rate_mean_accepted": 4.919839679358717,
+    "goodput_mean": 4.911978308,
+    "power_mean": 0.50142,
+    "cert_mean_selected_accepted": 4.126654119048592e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 12,
+      "pooled_loss_freq": 2.4e-08,
+      "pooled_loss_freq_accepted": 2.404809619238477e-08,
+      "pooled_loss_freq_over_eps": 0.00023999999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 1,
+      "pooled_loss_freq": 2e-08,
+      "pooled_loss_freq_accepted": 2.0408163265306123e-08,
+      "pooled_loss_freq_over_eps": 0.00019999999999999998
+     }
+    }
+   },
+   "ours_k1": {
+    "accepted": 499,
+    "rejection_rate": 0.0020000000000000018,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.0059854866635848285,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 2.2044088176352703e-08,
+    "p_oracle_max_accepted": 4e-06,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 2.2e-08,
+    "rate_mean": 4.872,
+    "rate_mean_accepted": 4.8797595190380765,
+    "goodput_mean": 4.871980008,
+    "power_mean": 0.5018400000000001,
+    "cert_mean_selected_accepted": 4.049471120689352e-05,
+    "plug_mean_selected_accepted": 9.999999999999998e-15,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 499,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.0059854866635848285,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 11,
+      "pooled_loss_freq": 2.2e-08,
+      "pooled_loss_freq_accepted": 2.2044088176352707e-08,
+      "pooled_loss_freq_over_eps": 0.00021999999999999998
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 6,
+      "pooled_loss_freq": 1.2e-07,
+      "pooled_loss_freq_accepted": 1.2e-07,
+      "pooled_loss_freq_over_eps": 0.0012
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 49,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.059306014189697054,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": 0.0,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "plugin": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.1043999999999995e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 19,
+    "p_oracle_mean_all": 4.1043999999999995e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976456578,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0033974739499099266,
+    "plug_mean_selected_accepted": 2.296179354825691e-10,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20522,
+      "pooled_loss_freq": 4.1044e-05,
+      "pooled_loss_freq_accepted": 4.1044e-05,
+      "pooled_loss_freq_over_eps": 0.41044
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 7958,
+      "pooled_loss_freq": 0.00015916,
+      "pooled_loss_freq_accepted": 0.00015916,
+      "pooled_loss_freq_over_eps": 1.5916
+     }
+    }
+   },
+   "conformal": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "lambda": 0.0,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    }
+   },
+   "maxrate": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    }
+   },
+   "oracle_cp": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 0.005973551516349557,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": 4.2559999999999996e-06,
+    "p_oracle_max_accepted": 7.8e-05,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 4.2559999999999996e-06,
+    "rate_mean": 6.98,
+    "rate_mean_accepted": 6.98,
+    "goodput_mean": 6.9669110419999996,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0033023052351274,
+    "plug_mean_selected_accepted": 1.4773168443592077e-11,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 0.005973551516349557,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 2128,
+      "pooled_loss_freq": 4.256e-06,
+      "pooled_loss_freq_accepted": 4.256e-06,
+      "pooled_loss_freq_over_eps": 0.04256
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 373,
+      "pooled_loss_freq": 7.46e-06,
+      "pooled_loss_freq_accepted": 7.46e-06,
+      "pooled_loss_freq_over_eps": 0.0746
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 0.05815507911697226,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 468,
+      "pooled_loss_freq": 9.36e-06,
+      "pooled_loss_freq_accepted": 9.36e-06,
+      "pooled_loss_freq_over_eps": 0.0936
+     }
+    }
+   },
+   "B1": {
+    "accepted": 0,
+    "rejection_rate": 1.0,
+    "violations": 0,
+    "violation_prob_cp95": 0.005973551516349557,
+    "violation_prob_given_accepted_cp95": 1.0,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.005973551516349557,
+    "p_oracle_mean_accepted": null,
+    "p_oracle_max_accepted": null,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 0.0,
+    "rate_mean": 1.0,
+    "rate_mean_accepted": null,
+    "goodput_mean": 1.0,
+    "power_mean": 1.0,
+    "cert_mean_selected_accepted": null,
+    "plug_mean_selected_accepted": null,
+    "selected_counts": [
+     [
+      62,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.007350610051907784
+      ],
+      "violation_cp95_upper": 0.005973551516349557,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 0,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.07112173646419764
+      ],
+      "violation_cp95_upper": 0.05815507911697226,
+      "violation_cp95_upper_given_accepted": 1.0,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 0,
+      "pooled_loss_freq": 0.0,
+      "pooled_loss_freq_accepted": null,
+      "pooled_loss_freq_over_eps": 0.0
+     }
+    },
+    "preregistered": true
+   },
+   "B2": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 13,
+    "violation_prob_cp95": 0.041019868160438115,
+    "violation_prob_given_accepted_cp95": 0.041019868160438115,
+    "significant_incl_fallback": 13,
+    "significant_incl_fallback_cp95": 0.041019868160438115,
+    "p_oracle_mean_accepted": 2.4262000000000003e-05,
+    "p_oracle_max_accepted": 0.00517,
+    "p_oracle_gt_eps_accepted": 14,
+    "p_oracle_mean_all": 2.4262000000000003e-05,
+    "rate_mean": 6.99,
+    "rate_mean_accepted": 6.99,
+    "goodput_mean": 6.969074335999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0034019719585771735,
+    "plug_mean_selected_accepted": 2.265329066166301e-10,
+    "selected_counts": [
+     [
+      0,
+      486
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      15,
+      2
+     ],
+     [
+      18,
+      1
+     ]
+    ],
+    "value_violations": 52,
+    "value_violation_prob_cp95": 0.12923092513204568,
+    "phat_mean_selected_accepted": 9.564e-06,
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 13,
+      "violation_frac": 0.026,
+      "violation_cp95_two_sided": [
+       0.013914930062859744,
+       0.044050436856873765
+      ],
+      "violation_cp95_upper": 0.041019868160438115,
+      "violation_cp95_upper_given_accepted": 0.041019868160438115,
+      "ratio_p_over_eps_violators_median": 2.01,
+      "ratio_p_over_eps_violators_max": 51.699999999999996,
+      "losses": 12131,
+      "pooled_loss_freq": 2.4262e-05,
+      "pooled_loss_freq_accepted": 2.4262e-05,
+      "pooled_loss_freq_over_eps": 0.24261999999999997
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 2,
+      "violation_frac": 0.04,
+      "violation_cp95_two_sided": [
+       0.004881433426164383,
+       0.1371376256039674
+      ],
+      "violation_cp95_upper": 0.12061415542204412,
+      "violation_cp95_upper_given_accepted": 0.12061415542204412,
+      "ratio_p_over_eps_violators_median": 27.729999999999997,
+      "ratio_p_over_eps_violators_max": 51.699999999999996,
+      "losses": 6074,
+      "pooled_loss_freq": 0.00012148,
+      "pooled_loss_freq_accepted": 0.00012148,
+      "pooled_loss_freq_over_eps": 1.2147999999999999
+     }
+    },
+    "preregistered": true
+   },
+   "B1_diag": {
+    "accepted": 500,
+    "rejection_rate": 0.0,
+    "violations": 18,
+    "violation_prob_cp95": 0.052918336969788586,
+    "violation_prob_given_accepted_cp95": 0.052918336969788586,
+    "significant_incl_fallback": 18,
+    "significant_incl_fallback_cp95": 0.052918336969788586,
+    "p_oracle_mean_accepted": 4.128999999999999e-05,
+    "p_oracle_max_accepted": 0.00635,
+    "p_oracle_gt_eps_accepted": 20,
+    "p_oracle_mean_all": 4.128999999999999e-05,
+    "rate_mean": 7.0,
+    "rate_mean_accepted": 7.0,
+    "goodput_mean": 6.976459697999999,
+    "power_mean": 0.5,
+    "cert_mean_selected_accepted": 0.0037337489048248265,
+    "plug_mean_selected_accepted": 9.085303969885478e-06,
+    "selected_counts": [
+     [
+      0,
+      500
+     ]
+    ],
+    "strata": {
+     "all": {
+      "n": 500,
+      "accepted": 500,
+      "violations": 18,
+      "violation_frac": 0.036,
+      "violation_cp95_two_sided": [
+       0.021472856586093284,
+       0.05630017620179107
+      ],
+      "violation_cp95_upper": 0.052918336969788586,
+      "violation_cp95_upper_given_accepted": 0.052918336969788586,
+      "ratio_p_over_eps_violators_median": 3.2649999999999997,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 20645,
+      "pooled_loss_freq": 4.129e-05,
+      "pooled_loss_freq_accepted": 4.129e-05,
+      "pooled_loss_freq_over_eps": 0.4129
+     },
+     "sumI_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 6,
+      "violation_frac": 0.12,
+      "violation_cp95_two_sided": [
+       0.04533532077366386,
+       0.24310131670556254
+      ],
+      "violation_cp95_upper": 0.22316998970044383,
+      "violation_cp95_upper_given_accepted": 0.22316998970044383,
+      "ratio_p_over_eps_violators_median": 1.42,
+      "ratio_p_over_eps_violators_max": 2.01,
+      "losses": 1210,
+      "pooled_loss_freq": 2.42e-05,
+      "pooled_loss_freq_accepted": 2.42e-05,
+      "pooled_loss_freq_over_eps": 0.24199999999999997
+     },
+     "sumI_q01": {
+      "n": 5,
+      "accepted": 5,
+      "violations": 0,
+      "violation_frac": 0.0,
+      "violation_cp95_two_sided": [
+       0.0,
+       0.5218237501049814
+      ],
+      "violation_cp95_upper": 0.45071972834694096,
+      "violation_cp95_upper_given_accepted": 0.45071972834694096,
+      "ratio_p_over_eps_violators_median": null,
+      "ratio_p_over_eps_violators_max": null,
+      "losses": 15,
+      "pooled_loss_freq": 3e-06,
+      "pooled_loss_freq_accepted": 3e-06,
+      "pooled_loss_freq_over_eps": 0.03
+     },
+     "mind2_q10": {
+      "n": 50,
+      "accepted": 50,
+      "violations": 3,
+      "violation_frac": 0.06,
+      "violation_cp95_two_sided": [
+       0.012548587835334064,
+       0.16548194660377288
+      ],
+      "violation_cp95_upper": 0.14783717636418123,
+      "violation_cp95_upper_given_accepted": 0.14783717636418123,
+      "ratio_p_over_eps_violators_median": 9.68,
+      "ratio_p_over_eps_violators_max": 63.49999999999999,
+      "losses": 8081,
+      "pooled_loss_freq": 0.00016162,
+      "pooled_loss_freq_accepted": 0.00016162,
+      "pooled_loss_freq_over_eps": 1.6161999999999999
+     }
+    },
+    "preregistered": false
+   }
+  }
+ },
+ "b1_cells": {
+  "0.0001|B1": {
+   "cells_per_configuration": 50,
+   "calib_states_per_cell_min_median_max": [
+    0,
+    0.0,
+    400
+   ],
+   "min_attainable_conformal_risk_largest_cell": 0.0024937655860349127,
+   "cells_admitting_something": 0,
+   "cells_total": 3300,
+   "pairs_admissible_main": 0,
+   "states_with_admissible_pair": 0
+  },
+  "0.0001|B1_diag": {
+   "cells_per_configuration": 50,
+   "calib_states_per_cell_min_median_max": [
+    0,
+    0.0,
+    400
+   ],
+   "min_attainable_conformal_risk_largest_cell": 0.0024937655860349127,
+   "cells_admitting_something": 337,
+   "cells_total": 3300,
+   "pairs_admissible_main": 32952,
+   "states_with_admissible_pair": 500
+  }
+ },
+ "seconds_total": 7.984837532043457
+}
