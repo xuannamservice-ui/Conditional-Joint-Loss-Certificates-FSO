@@ -111,10 +111,11 @@ class GPULink:
                 "tilt": torch.stack((tx, ty), 1).float()}
 
 
-def run(s2, n_real, batch, seed, out, shard=20000):
-    """Writes shards out_<k>.npz with G_tt (float32), Pap and tilt; G_raw is not stored."""
+def run(s2, n_real, batch, seed, out, shard=20000, N=ss.N_DEF, dx=ss.DX_DEF, Ns=ss.NS_DEF):
+    """Writes shards out_<k>.npz with G_tt (float32), Pap and tilt; G_raw is not stored.
+    N, dx, Ns: grid points per side, grid spacing, number of screens (E2-1b convergence check; defaults unchanged)."""
     t0 = time.time()
-    link = GPULink(s2)
+    link = GPULink(s2, N, dx, Ns)
     gen = torch.Generator(device=DEV).manual_seed(seed)
     acc = {"G_tt": [], "Pap": [], "tilt": []}
     done, k, inshard = 0, 0, 0
@@ -140,6 +141,9 @@ if __name__ == "__main__":
     ap.add_argument("--n", type=int, default=20000)
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--seed", type=int, default=9001)
+    ap.add_argument("--nx", type=int, default=ss.N_DEF, help="grid points per side (E2-1b; default N_DEF)")
+    ap.add_argument("--dx", type=float, default=ss.DX_DEF, help="grid spacing in m (E2-1b; default DX_DEF)")
+    ap.add_argument("--Ns", type=int, default=ss.NS_DEF, help="number of phase screens (E2-1b; default NS_DEF)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    run(a.s2, a.n, a.batch, a.seed, a.out)
+    run(a.s2, a.n, a.batch, a.seed, a.out, N=a.nx, dx=a.dx, Ns=a.Ns)

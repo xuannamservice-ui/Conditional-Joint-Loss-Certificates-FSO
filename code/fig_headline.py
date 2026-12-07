@@ -1,14 +1,17 @@
 """Main-text headline figure (single column, 2 x 2): state-level validity in deep fades, and the price of certification.
 
 (a) Violating-state fraction per fade stratum, confirmatory cell (GG-port, -5 dB, tau_c = 2.5 ms, eps = 1e-3, Q = 10):
-    all states; lowest 10% / 1% of the summed pilot power; lowest 10% of min_n delta-hat^2. Policies left to right:
-    ours, plug-in, conformal, B1, B2, oracle. Two-sided 95% CP; zero counts at the one-sided 95% upper limit (caret).
+    all states; lowest 10% / 1% of the summed pilot power; lowest 10% of min_n delta-hat^2. Shown law: WO (the
+    primary law; GG-port in panel (b) and in the supplement figure). Policies left to right: ours, plug-in,
+    conformal, nearest neighbor (B2), cell-wise conformal (B1), plug-in with a calibrated fixed margin (B3), oracle.
+    Two-sided 95% CP; zero counts at the one-sided 95% upper limit (caret).
 (b) Same cell, both laws: mean streams carried against the violating fraction over all states (price-validity plane).
 (c) Ours: mean streams against eps per (tau_c, SNR offset), both laws; grey band = oracle rates over the same files.
 (d) E2-17 decomposition (tau_c = 2.5 ms, 0 dB, eps = 1e-3): mean streams against the median ratio certificate /
     oracle probability (10-90% bar) for the deployed PAC certificate, five table-side relaxations, the exact
     conditional geometry law, and the oracle (ratio 1).
-Data: results/e2/e2_oracle_m5_{gg,wo}_tc2.5_baselines.json; results/e2/digest/sum_e2_5.json;
+Data: results/e2/e2_oracle_m5_{gg,wo}_tc2.5_baselines.json; results/e2/e2_oracle_m5_{gg,wo}_tc2.5_b3.json (B3,
+      deviation-log item 16 (a), exploratory); results/e2/digest/sum_e2_5.json;
       results/e2/e2_17_decomp_{gg,wo}.json. No result number is hard-coded.
 """
 import json
@@ -22,12 +25,19 @@ from matplotlib.lines import Line2D
 import figstyle as fs
 
 fs.setup()
-EPS, Q, LAW_A = "0.001", "10", "gg"
+EPS, Q, LAW_A = "0.001", "10", "wo"
 STEM = "e2_oracle_m5_{law}_tc2.5"
-POLS = ["ours", "plugin", "conformal", "B1", "B2", "oracle_cp"]
+POLS = ["ours", "plugin", "conformal", "B2", "B1", "B3", "oracle_cp"]
 STRATA = [("all", "all"), ("sumI_q10", "$\\Sigma I$ 10%"), ("sumI_q01", "$\\Sigma I$ 1%"),
           ("mind2_q10", "$\\hat\\delta^2$ 10%")]
 B = {law: json.load(open(os.path.join(fs.E2, STEM.format(law=law) + "_baselines.json"))) for law in ("gg", "wo")}
+for law in ("gg", "wo"):   # B3 (plug-in with a calibrated fixed margin) from its own file, same states and strata
+    b3 = json.load(open(os.path.join(fs.E2, STEM.format(law=law) + "_b3.json")))
+    assert b3["run_settings"]["seed"] == B[law].get("run_settings", b3["run_settings"])["seed"]
+    for key, r in b3["results"].items():
+        if key in B[law]["results"]:
+            B[law]["results"][key]["B3"] = r["B3"]
+            assert r["ours"]["violations"] == B[law]["results"][key]["ours"]["violations"]
 S5 = json.load(open(os.path.join(fs.E2, "digest", "sum_e2_5.json")))
 D17 = {law: json.load(open(os.path.join(fs.E2, f"e2_17_decomp_{law}.json"))) for law in ("gg", "wo")}
 
@@ -37,13 +47,14 @@ fig.subplots_adjust(left=0.12, right=0.98, bottom=0.08, top=0.90, wspace=0.40, h
 
 # ---------------- (a) violations by stratum ----------------
 res = B[LAW_A]["results"][f"{EPS}|Q={Q}"]
-off = np.linspace(-0.36, 0.36, len(POLS))
+off = np.linspace(-0.40, 0.40, len(POLS))
+ytop = 0.0
 for j, p in enumerate(POLS):
     for i, (sk, _) in enumerate(STRATA):
         st = res[p]["strata"][sk]; n, v = st["n"], st["violations"]
         sty = fs.mstyle(p, LAW_A, ms=3.4 if p != "oracle_cp" else 4.6); mk = sty.pop("marker")
         if v > 0:
-            lo, hi = st["violation_cp95_two_sided"]; f = v / n
+            lo, hi = st["violation_cp95_two_sided"]; f = v / n; ytop = max(ytop, hi)
             axa.errorbar(i + off[j], f, yerr=[[f - lo], [hi - f]], fmt=mk, elinewidth=0.7, **sty, zorder=3)
         else:
             axa.plot(i + off[j], st["violation_cp95_upper"], ls="", marker=7, ms=3.6, color=sty["color"],
@@ -55,7 +66,7 @@ ns = [res["ours"]["strata"][sk]["n"] for sk, _ in STRATA]
 axa.set_xticks(range(len(STRATA)))
 axa.set_xticklabels([f"{lab}\n({n})" for (_, lab), n in zip(STRATA, ns)], fontsize=7, linespacing=1.0)
 axa.tick_params(axis="x", length=0, pad=2); axa.grid(axis="x", visible=False)
-axa.set_xlim(-0.55, len(STRATA) - 0.45); axa.set_ylim(0, 1.02)
+axa.set_xlim(-0.55, len(STRATA) - 0.45); axa.set_ylim(0, min(1.02, 0.1 * np.ceil(11 * ytop)))
 axa.set_ylabel("Fraction of violating states")
 axa.text(0.03, 0.75, f"{fs.LAW_NAME[LAW_A]}, $-5$ dB,\n2.5 ms, $\\varepsilon = 10^{{-3}}$", transform=axa.transAxes,
          fontsize=7, color=fs.MUTED, ha="left", va="top", linespacing=1.0)
@@ -77,6 +88,11 @@ for law in ("gg", "wo"):
         print(f"(b) {law} {p:9s} rate {r[p]['rate_mean']:.3f} viol {v}/{n}")
 xmax = max(B[l]["results"][f"{EPS}|Q={Q}"][p]["strata"]["all"]["violation_cp95_two_sided"][1] for l in B for p in POLS)
 axb.set_xlim(-0.006, max(0.05, 1.08 * xmax)); axb.set_ylim(0.6, 7.45); axb.set_yticks([1, 3, 5, 7])
+r0 = B["wo"]["results"][f"{EPS}|Q={Q}"]
+if all(B[l]["results"][f"{EPS}|Q={Q}"][p]["strata"]["all"]["violations"] == 0 and
+       abs(B[l]["results"][f"{EPS}|Q={Q}"][p]["rate_mean"] - 1.0) < 1e-9 for l in B for p in ("B1", "B3")):
+    axb.text(0.008, 1.25, "cell-wise conformal,\nplug-in + margin", fontsize=7, color=fs.MUTED, ha="left",
+             va="bottom", linespacing=1.0)
 axb.set_xlabel("Violating fraction")
 axb.set_ylabel("Mean streams carried")
 axb.text(0.97, 0.40, "filled: GG-port\nopen: WO", transform=axb.transAxes, fontsize=7, color=fs.MUTED, ha="right",

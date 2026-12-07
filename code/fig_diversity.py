@@ -1,8 +1,9 @@
 """Fig. 2 (double column): the cross-mode diversity law, order (1/2) min{alpha, N_r - M + 1}.
 
-(a) MMSE joint-loss probability vs effective SNR (E2-12 subset simulation, GG-port, 10 repetitions; pairs solid,
+(a) MMSE joint-loss probability vs effective SNR (E2-12 subset simulation, WO = primary law, 10 repetitions; pairs solid,
     repetition on (+-1,+-2) dashed; band = +-1.96 SE of the mean over repetitions);
-(b) local slope of the mean curve vs loss probability (jackknife +-1 SE band), with the law's values dotted;
+(b) local slope of the mean curve vs loss probability (jackknife +-1 SE band), with the law's values dotted; GG-port
+    (stress law), whose T8R11 deep run reaches 1e-18 (WO slopes: supplement figure);
 (c) measured exponent vs the law: MMSE slope at the smallest resolved probability (both laws, both sets) and half the
     small-ball exponent kappa-hat of the coupling (E2-2, to P ~ 1e-12).
 Data: results/e2/e2_12_{gg,wo}.npz, e2_12_{gg,wo}_summary.json, e2_subset_s2.5.log, e2_1_gg.json / e2_1_wo.json (alpha).
@@ -52,9 +53,9 @@ def kappa_hat():
 gg, _ = es.load_with_deep(fs.E2, "gg")
 wo, _ = es.load_with_deep(fs.E2, "wo")
 kap = kappa_hat()
-# probability floor of (a, b): the decade below the smallest resolved mean P over all GG keys (deep run included)
-PMIN = min(float(k["P"][k["res"]].min()) for k in gg.values())
-DEC = int(np.floor(np.log10(PMIN)))
+# probability floor of (a) [WO] and (b) [GG-port]: the decade below the smallest resolved mean P (deep run included)
+DECA = int(np.floor(np.log10(min(float(k["P"][k["res"]].min()) for k in wo.values()))))
+DEC = int(np.floor(np.log10(min(float(k["P"][k["res"]].min()) for k in gg.values()))))
 
 fig = plt.figure(figsize=(fs.COL2, 2.55))
 gs = fig.add_gridspec(1, 3, left=0.068, right=0.985, bottom=0.165, top=0.865, wspace=0.34, width_ratios=[1.12, 1.0, 0.92])
@@ -64,25 +65,25 @@ axa, axb, axc = (fig.add_subplot(gs[0, i]) for i in range(3))
 XMAX = 165.0
 for c in CFG:
     for s, (slab, ls) in SETS.items():
-        k = gg[f"{c}|{s}"]
+        k = wo[f"{c}|{s}"]
         r = k["res"]; x, P, se = k["x"][r], k["P"][r], k["se"][r]
         axa.fill_between(x, np.clip(P - 1.96 * se, P * 0.05, None), P + 1.96 * se, color=COLOR[c], alpha=0.18, lw=0)
         axa.plot(x, P, color=COLOR[c], ls=ls, lw=1.0, marker=CMARK[c], ms=2.8, markevery=(10, 40),
                  mfc=COLOR[c] if s == "(-1,+1)" else "white", mew=0.7)
     # operating point gamma_0 of the configuration (snr where offset = 0)
-    k = gg[f"{c}|(-1,+1)"]
+    k = wo[f"{c}|(-1,+1)"]
     gop = k["x"][0] - k["offset"]
     j = int(np.argmin(np.abs(k["x"] - gop)))
     axa.plot(gop, k["P"][j], marker="|", ms=7, mew=1.0, color=fs.INK, zorder=5)
 axa.set_yscale("log")
 axa.set_xlim(40, XMAX)
-axa.set_ylim(10.0 ** DEC, 1)
+axa.set_ylim(10.0 ** DECA, 1)
 axa.set_xlabel("Effective SNR $\\gamma_0$ (dB)")
 axa.set_ylabel("MMSE joint-loss probability")
-axa.set_yticks(10.0 ** np.arange(0, DEC - 1, -3)[::-1])
+axa.set_yticks(10.0 ** np.arange(0, DECA - 1, -3)[::-1])
 axa.yaxis.set_minor_locator(plt.matplotlib.ticker.LogLocator(base=10, subs="all", numticks=30))
 axa.yaxis.set_minor_formatter(plt.NullFormatter())
-axa.text(0.97, 0.97, "GG-port", transform=axa.transAxes, ha="right", va="top", fontsize=7, color=fs.MUTED)
+axa.text(0.97, 0.97, "WO", transform=axa.transAxes, ha="right", va="top", fontsize=7, color=fs.MUTED)
 fs.panel(axa, "a")
 
 # ---------------- (b) local slope vs P ----------------

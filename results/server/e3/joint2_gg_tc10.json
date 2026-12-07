@@ -1,0 +1,24 @@
+{
+ "experiment": "E3-5 joint geometry tables",
+ "pairs": "M8:-1,1:1;M6:-1,1:2",
+ "s2": 2.5,
+ "law": "gg",
+ "tau_c": 10.0,
+ "tau": 1,
+ "sigma_e": 0.01,
+ "chains": 200000000,
+ "B": 20000,
+ "seed": 13513,
+ "edges_file": "~/jsac_paper1/results/e2/pac_edges_gg.npz",
+ "nb": [
+  46,
+  23
+ ],
+ "joint_cells": 1058,
+ "occupied_cells": 618,
+ "chains_per_occupied_cell_median": 46580.0,
+ "zeta": 0.05,
+ "n_cells": 35972,
+ "cp_level": 0.9999986100300233,
+ "runtime_s": 18806.983684778214
+}

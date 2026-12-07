@@ -1,0 +1,584 @@
+{
+ "experiment": "E3-5 joint-statistic (selection-closed) allocator on an E2-5 oracle file",
+ "oracle": "~/jsac_paper1/results/e2/e2_oracle_gg_tc10",
+ "table": "~/jsac_paper1/results/e3/joint2_gg_tc10.npz",
+ "table_meta": {
+  "experiment": "E3-5 joint geometry tables",
+  "pairs": "M8:-1,1:1;M6:-1,1:2",
+  "s2": 2.5,
+  "law": "gg",
+  "tau_c": 10.0,
+  "tau": 1,
+  "sigma_e": 0.01,
+  "chains": 200000000,
+  "B": 20000,
+  "seed": 13513,
+  "edges_file": "~/jsac_paper1/results/e2/pac_edges_gg.npz",
+  "nb": [
+   46,
+   23
+  ],
+  "joint_cells": 1058,
+  "occupied_cells": 618,
+  "chains_per_occupied_cell_median": 46580.0,
+  "zeta": 0.05,
+  "n_cells": 35972,
+  "cp_level": 0.9999986100300233,
+  "runtime_s": 18806.983684778214
+ },
+ "settings": {
+  "states": 2000,
+  "seed": 12501,
+  "nf": 100000,
+  "calib_states": 2000,
+  "calib_seed": 12502,
+  "nf_calib": 20000,
+  "chunk": 20000,
+  "tau_c": 10.0,
+  "tau": 1,
+  "s2": 2.5,
+  "law": "gg",
+  "snr_offset": 0.0,
+  "zmodel": "single"
+ },
+ "n_states": 2000,
+ "n_f": 100000,
+ "restricted_candidates": [
+  0,
+  1,
+  2,
+  24,
+  25,
+  26
+ ],
+ "fallback": 62,
+ "cert_seconds": 2.1002066135406494,
+ "joint_cell_count_quantiles_of_states": [
+  309.0,
+  23209.28,
+  262538.0,
+  1354271.0
+ ],
+ "results": {
+  "0.01": {
+   "pairs_joint": {
+    "pairs": 11797,
+    "states_with_pair": 1996,
+    "mean_pairs_per_state": 5.8985,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.0,
+      "0.99": 0.06364674139659389,
+      "0.999": 0.2773873810204396,
+      "1.0": 0.7155596097827303
+     },
+     "zero_losses": 11248,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      141,
+      336,
+      63,
+      9,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.010717179791636245,
+     "mean_p": 3.9315080105111475e-06,
+     "mean_value": 0.00036684165862173193
+    }
+   },
+   "policies": {
+    "joint|Q=0": {
+     "accepted": 1996,
+     "rejection_rate": 0.0020000000000000018,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014997421336022136,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.7740480961923845e-05,
+     "p_oracle_max_accepted": 0.00397,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 1.7704999999999997e-05,
+     "rate_mean": 6.973,
+     "rate_mean_accepted": 6.984969939879759,
+     "goodput_mean": 6.95885017,
+     "power_mean": 0.516245,
+     "cert_mean_selected_accepted": 0.0016109216632636026,
+     "plug_mean_selected_accepted": 6.610935065860442e-05,
+     "selected_counts": [
+      [
+       0,
+       1893
+      ],
+      [
+       1,
+       60
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       25,
+       9
+      ],
+      [
+       26,
+       4
+      ],
+      [
+       62,
+       4
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "own_restricted|Q=0": {
+     "accepted": 1998,
+     "rejection_rate": 0.0010000000000000009,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001498242015400536,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.5665665665665665e-05,
+     "p_oracle_max_accepted": 0.00397,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 1.565e-05,
+     "rate_mean": 6.971,
+     "rate_mean_accepted": 6.976976976976977,
+     "goodput_mean": 6.957143995,
+     "power_mean": 0.518465,
+     "cert_mean_selected_accepted": 0.0013847384281088326,
+     "plug_mean_selected_accepted": 9.32093760905767e-05,
+     "selected_counts": [
+      [
+       0,
+       1871
+      ],
+      [
+       1,
+       73
+      ],
+      [
+       2,
+       31
+      ],
+      [
+       24,
+       7
+      ],
+      [
+       25,
+       10
+      ],
+      [
+       26,
+       6
+      ],
+      [
+       62,
+       2
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=0": {
+     "accepted": 2000,
+     "rejection_rate": 0.0,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0014967448951882837,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.538e-05,
+     "p_oracle_max_accepted": 0.00397,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 1.538e-05,
+     "rate_mean": 6.994,
+     "rate_mean_accepted": 6.994,
+     "goodput_mean": 6.9794082,
+     "power_mean": 0.5191500000000001,
+     "cert_mean_selected_accepted": 0.0014056852378821372,
+     "plug_mean_selected_accepted": 9.309367811974541e-05,
+     "selected_counts": [
+      [
+       0,
+       1871
+      ],
+      [
+       1,
+       73
+      ],
+      [
+       2,
+       31
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       25,
+       1
+      ],
+      [
+       26,
+       2
+      ],
+      [
+       29,
+       1
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    }
+   }
+  },
+  "0.001": {
+   "pairs_joint": {
+    "pairs": 11008,
+    "states_with_pair": 1979,
+    "mean_pairs_per_state": 5.504,
+    "H0_p_le_value": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "H0_p_le_eps": {
+     "significant_pairs": 0,
+     "significant_pairs_bonferroni_all": 0,
+     "states_any_significant": 0,
+     "states_any_significant_cp95": 0.0014967448951882837,
+     "states_any_significant_bonferroni_in_state": 0,
+     "states_any_significant_bonferroni_in_state_cp95": 0.0014967448951882837
+    },
+    "p_oracle_over_value": {
+     "quantiles": {
+      "0.0": 0.0,
+      "0.5": 0.0,
+      "0.9": 0.0,
+      "0.99": 0.04876951985129855,
+      "0.999": 0.20927541978556408,
+      "1.0": 0.7155596097827303
+     },
+     "zero_losses": 10762,
+     "gt_1": 0,
+     "log10_hist_inner_edges": [
+      -3.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+     ],
+     "log10_hist_counts_positive": [
+      0,
+      0,
+      197,
+      45,
+      4,
+      0,
+      0,
+      0
+     ],
+     "sum_p_over_sum_value": 0.002867531388327116,
+     "mean_p": 4.914607558139535e-07,
+     "mean_value": 0.000171388099818034
+    }
+   },
+   "policies": {
+    "joint|Q=0": {
+     "accepted": 1979,
+     "rejection_rate": 0.010499999999999954,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015126154656139475,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 2.076806467913088e-06,
+     "p_oracle_max_accepted": 0.0002,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 2.055e-06,
+     "rate_mean": 6.833,
+     "rate_mean_accepted": 6.89489641232946,
+     "goodput_mean": 6.826680779999999,
+     "power_mean": 0.5694199999999999,
+     "cert_mean_selected_accepted": 0.0006077235584440012,
+     "plug_mean_selected_accepted": 6.070493302665077e-06,
+     "selected_counts": [
+      [
+       0,
+       1531
+      ],
+      [
+       1,
+       210
+      ],
+      [
+       2,
+       134
+      ],
+      [
+       24,
+       44
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       26,
+       16
+      ],
+      [
+       62,
+       21
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "own_restricted|Q=0": {
+     "accepted": 1978,
+     "rejection_rate": 0.01100000000000001,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.0015133796063152764,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.8048533872598586e-06,
+     "p_oracle_max_accepted": 0.0002,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 1.785e-06,
+     "rate_mean": 6.795,
+     "rate_mean_accepted": 6.859453993933266,
+     "goodput_mean": 6.78929501,
+     "power_mean": 0.5746100000000001,
+     "cert_mean_selected_accepted": 0.0005266353977262069,
+     "plug_mean_selected_accepted": 3.0598650315479685e-06,
+     "selected_counts": [
+      [
+       0,
+       1463
+      ],
+      [
+       1,
+       241
+      ],
+      [
+       2,
+       135
+      ],
+      [
+       24,
+       75
+      ],
+      [
+       25,
+       41
+      ],
+      [
+       26,
+       23
+      ],
+      [
+       62,
+       22
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    },
+    "ours|Q=0": {
+     "accepted": 1998,
+     "rejection_rate": 0.0010000000000000009,
+     "violations": 0,
+     "violation_prob_cp95": 0.0014967448951882837,
+     "violation_prob_given_accepted_cp95": 0.001498242015400536,
+     "significant_incl_fallback": 0,
+     "significant_incl_fallback_cp95": 0.0014967448951882837,
+     "p_oracle_mean_accepted": 1.796796796796797e-06,
+     "p_oracle_max_accepted": 0.0002,
+     "p_oracle_gt_eps_accepted": 0,
+     "p_oracle_mean_all": 1.795e-06,
+     "rate_mean": 6.919,
+     "rate_mean_accepted": 6.924924924924925,
+     "goodput_mean": 6.9129494,
+     "power_mean": 0.58366,
+     "cert_mean_selected_accepted": 0.0005318037524955537,
+     "plug_mean_selected_accepted": 2.982727637459104e-06,
+     "selected_counts": [
+      [
+       0,
+       1463
+      ],
+      [
+       1,
+       241
+      ],
+      [
+       2,
+       135
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       4,
+       17
+      ],
+      [
+       5,
+       22
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       24,
+       21
+      ],
+      [
+       25,
+       22
+      ],
+      [
+       26,
+       17
+      ],
+      [
+       27,
+       1
+      ],
+      [
+       28,
+       2
+      ],
+      [
+       29,
+       4
+      ],
+      [
+       31,
+       1
+      ],
+      [
+       35,
+       1
+      ],
+      [
+       36,
+       1
+      ],
+      [
+       37,
+       1
+      ],
+      [
+       49,
+       1
+      ],
+      [
+       50,
+       1
+      ],
+      [
+       62,
+       2
+      ]
+     ],
+     "value_violations": 0,
+     "value_violation_prob_cp95": 0.0014967448951882837
+    }
+   }
+  }
+ }
+}

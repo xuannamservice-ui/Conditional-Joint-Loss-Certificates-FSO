@@ -1,11 +1,12 @@
-# Conditional Joint-Loss Certificates and Reliability-Guaranteed Allocation for Mode-Multiplexed FSO Links
+# Conditional Joint-Loss Certificates and Certified Allocation for Crosstalk-Limited FSO Links
 
 Companion code, preregistered protocols and result summaries for the manuscript of the same title by
 Pham Vu Minh Tu and Nguyen Xuan Nam (Creative Technologies and Simulation Lab, Posts and Telecommunications Institute of Technology, Vietnam).
 
 The paper studies orbital-angular-momentum (OAM) mode-multiplexed free-space optical links with intensity modulation and direct detection. It gives
-(i) a cross-mode diversity law: the joint-loss diversity order of any code across modes is ½·min{α, N_r − M + 1} for zero-forcing and MMSE receivers alike, so spare sorter ports, not codes, raise the order; and
-(ii) a per-slot conditional loss certificate from delayed observations, with PAC-calibrated geometry tables, used by a reliability-guaranteed allocator and verified at the state level against an oracle.
+(i) a cross-mode diversity law: the joint-loss diversity order of any code across up to eight modes is at most ½·min{α, N_r − M + 1} for zero-forcing and MMSE receivers, under a regularity condition verified by interval arithmetic (equality under a small-ball assumption), so spare sorter ports, not codes, raise the order;
+(ii) a per-slot conditional PAC loss certificate from delayed observations, with calibrated geometry tables; and
+(iii) a certified allocator: a theorem bounds the loss probability after selection when the candidates share one joint geometry statistic (selection-closed allocator, E3-5), and the unrestricted 66-candidate allocator is verified at the state level against an oracle.
 
 ## Repository layout
 
@@ -15,8 +16,8 @@ The paper studies orbital-angular-momentum (OAM) mode-multiplexed free-space opt
 | `code/aux/tproof/` | Interval-arithmetic (Krawczyk) verification of condition (T) for the computed coupling map |
 | `code/aux/hardware/` | Beat-penalty and carrier-spacing sensitivity computations (125 GHz design) |
 | `code/aux/e212/` | Slope analysis of the subset-simulation runs (mean-curve estimator) |
-| `preregistration/` | Preregistered protocols for the E1 and E2 programmes, including every amendment and the full deviation log (written in Vietnamese) |
-| `results/server/` | JSON summaries of all E1/E2 runs (raw `.npz` traces are not included because of their size) |
+| `preregistration/` | Preregistered protocols for the E1, E2 and E3 programmes, including every amendment and the full deviation log (E1/E2 written in Vietnamese, E3 in English) |
+| `results/server/` | JSON summaries of all E1/E2 runs; `results/server/e3/` holds the E3 runs (budget-matched baselines, joint operating point, NACK in closed loop, decision boundary, selection-closed allocator). Raw `.npz` traces are not included because of their size |
 | `results/local/` | Early E1 certificate and split-step summaries |
 | `figdata/` | Cached data used to draw the figures of the paper |
 
@@ -34,3 +35,7 @@ Python ≥ 3.10 with NumPy, SciPy, mpmath and PyTorch (CUDA strongly recommended
 
 The link model, the temporal model (Model B) and the simulator follow
 [Semantic-Aware](https://github.com/xuannamservice-ui/Semantic-Aware) (reproducible pipeline and simulation data for semantic-aware generative error concealment over turbulent FSO backhaul).
+
+## License
+
+The code in this repository is released under the MIT License (see `LICENSE`).

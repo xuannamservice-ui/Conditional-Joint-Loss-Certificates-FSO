@@ -384,22 +384,32 @@ def export(a):
     ptab = pac.PacTable(a.pac)
     pmeta = json.load(open(a.pac[:-4] + ".json"))
     assert abs(float(pmeta["tau_c"]) - a.tau_c) < 1e-12 and pmeta["law"] == F.law, (pmeta["law"], F.law)
-    cands, fb = ac.candidates()
-    nc = len(cands)
     rho = rho_of(a.tau_c)
     rho_tau = rho ** TAU
-    n = a.slots
-    gen = torch.Generator(device=dev).manual_seed(a.seed)
-    z = torch.randn((n, F.J), generator=gen, dtype=DT, device=dev)
-    C = torch.cat([sub(F.coupling(z[i:i + 250]), gc.TX8) for i in range(0, n, 250)])
-    Chat = noisy(C, SE, gen)                                               # (n, 11, 8)
-    ux = torch.randn(n, generator=gen, dtype=DT, device=dev)
-    vy = torch.randn((n, 8), generator=gen, dtype=DT, device=dev)
-    X0 = torch.tensor(stats.gamma.ppf(special.ndtr(ux.cpu().numpy()), al, scale=1 / al), device=dev)
-    Y0 = torch.tensor(stats.gamma.ppf(special.ndtr(vy.cpu().numpy()), be, scale=1 / be), device=dev)
-    I8 = X0[:, None] * Y0
-    rng = np.random.default_rng(a.seed)
-    Q = rng.choice([0.0, 1.0, 10.0, 100.0], n)
+    if a.from_oracle:              # E3-2: the states of an E2-5 oracle file (stored C_hat, I8), Q = 0, its SNR offset
+        od = np.load(a.from_oracle + ".npz")
+        ost = json.load(open(a.from_oracle + ".json"))["settings"]
+        assert abs(ost["tau_c"] - a.tau_c) < 1e-12 and ost["tau"] == TAU and ost["law"] == F.law, ost
+        cands, fb = ac.candidates(ost["snr_offset"])
+        Chat = torch.as_tensor(od["Chat"], dtype=DT, device=dev)
+        I8 = torch.as_tensor(od["I8"], dtype=DT, device=dev)
+        n = Chat.shape[0]
+        Q = np.zeros(n)
+    else:
+        cands, fb = ac.candidates()
+        n = a.slots
+        gen = torch.Generator(device=dev).manual_seed(a.seed)
+        z = torch.randn((n, F.J), generator=gen, dtype=DT, device=dev)
+        C = torch.cat([sub(F.coupling(z[i:i + 250]), gc.TX8) for i in range(0, n, 250)])
+        Chat = noisy(C, SE, gen)                                           # (n, 11, 8)
+        ux = torch.randn(n, generator=gen, dtype=DT, device=dev)
+        vy = torch.randn((n, 8), generator=gen, dtype=DT, device=dev)
+        X0 = torch.tensor(stats.gamma.ppf(special.ndtr(ux.cpu().numpy()), al, scale=1 / al), device=dev)
+        Y0 = torch.tensor(stats.gamma.ppf(special.ndtr(vy.cpu().numpy()), be, scale=1 / be), device=dev)
+        I8 = X0[:, None] * Y0
+        rng = np.random.default_rng(a.seed)
+        Q = rng.choice([0.0, 1.0, 10.0, 100.0], n)
+    nc = len(cands)
     V = a.V
     d2 = {ms: gc.delta2(Chat[:, :, [gc.TX8.index(m) for m in tx]]) for ms, tx in MODESETS.items()}
     prep = rt.obs_prepare(otab, I8, al, be, J)                             # GIG posterior of ALL 8 carriers
@@ -457,6 +467,7 @@ def export(a):
                         rate=rate, pw=pw)
     meta = {"law": law, "law_source": F.law, "alpha": al, "beta": be, "pac": a.pac, "tau_c": a.tau_c, "tau": TAU,
             "sig_e": SE, "eps": a.eps, "slots": n, "V": V, "seed": a.seed, "n_cand": nc, "fallback": fb,
+            "from_oracle": a.from_oracle,
             "rho_tau": rho_tau, "rho_tau_enclosure": rho_enc[0], "s_tau_enclosure": rho_enc[1],
             "reference": "pac.certificate, finest node set (K=%d), lazy in objective order" % grid[0].numel(),
             "certificates_evaluated": int(n_eval), "skipped_pairs": int(skip.sum()),
@@ -607,6 +618,7 @@ if __name__ == "__main__":
     e.add_argument("--max_elems", type=float, default=1.5e7)
     e.add_argument("--cache", default=os.path.expanduser("~/jsac_paper1/results/e2/e2_7"))
     e.add_argument("--out", required=True)
+    e.add_argument("--from_oracle", default=None, help="E3-2: export the states of this E2-5 oracle prefix (Q = 0)")
     s = sp.add_parser("summarize")
     s.add_argument("--dirs", nargs="+", required=True)
     s.add_argument("--out", required=True)

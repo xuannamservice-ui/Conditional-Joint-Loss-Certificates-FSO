@@ -7,4 +7,4 @@ while true; do
   sleep 60
 done
 echo "start $(date) free $f"
-python3 e1_is.py --s2 2.5 --grid $HOME/jsac_paper1/results/e1_grid_s2.5.json --chunks 150 --cpr 15 --B 10000 --nc 400 --seed 9201 --out $HOME/jsac_paper1/results/e1_is_s2.5 --resume > $HOME/jsac_paper1/results/e1_is_s2.5.log 2>&1
+python3 e1_is.py --s2 2.5 --grid ~/jsac_paper1/results/e1_grid_s2.5.json --chunks 150 --cpr 15 --B 10000 --nc 400 --seed 9201 --out ~/jsac_paper1/results/e1_is_s2.5 --resume > ~/jsac_paper1/results/e1_is_s2.5.log 2>&1

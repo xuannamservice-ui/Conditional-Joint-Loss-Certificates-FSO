@@ -1,0 +1,226 @@
+{
+ "mode": "run",
+ "law": "gg",
+ "alpha": 7.3259919832257365,
+ "beta": 23.57727712828341,
+ "s2": 2.5,
+ "tau_c": 2.5,
+ "rho": 0.8048064950109477,
+ "zmodel": "single",
+ "snr_off_db": 0.0,
+ "tau": 2,
+ "sig_e": 0.01,
+ "chains": 500,
+ "slots": 600,
+ "seed": 13702,
+ "eps": [
+  0.01,
+  0.001
+ ],
+ "vs": [
+  1.0,
+  10.0,
+  100.0
+ ],
+ "pbars": [
+  0.75,
+  0.55
+ ],
+ "v_base": 10.0,
+ "pac": {
+  "path": "~/jsac_paper1/results/e2/pac_gg_tc2.5.npz",
+  "device_lookup": true,
+  "law": "gg",
+  "tau_c": 2.5,
+  "chains": 4000000,
+  "seed": 12021,
+  "zeta": 0.05,
+  "n_cells": 14858,
+  "cp_level": 0.9999966348095303,
+  "matches_run": true
+ },
+ "pac_claims": null,
+ "calib": "~/jsac_paper1/results/e2/e2_6_gg_tc2.5_o0",
+ "lambda_pairs": {
+  "0.01": 1.0,
+  "0.001": 1.0
+ },
+ "lambda_selected": {
+  "0.01|0.75": 1.0,
+  "0.001|0.75": 1.0,
+  "0.01|0.55": 1.0,
+  "0.001|0.55": 1.0
+ },
+ "n_candidates": 66,
+ "monitor": {
+  "lambdas": [
+   0.25,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "delta": 0.05,
+  "claim": "ours/ours_mis: certificate; plugin, conformal_*: min(plug-in, eps); longterm: eps"
+ },
+ "timing_per_slot": {
+  "slot": {
+   "mean_s": 22.069687968095142,
+   "median_s": 23.495718836784363,
+   "max_s": 28.7078640460968,
+   "mean_excl_first_s": 22.095729684192868
+  },
+  "channel": {
+   "mean_s": 0.6540238209565481,
+   "median_s": 0.689562201499939,
+   "max_s": 1.149996280670166,
+   "mean_excl_first_s": 0.6547499355768321
+  },
+  "plugin": {
+   "mean_s": 0.3203077169259389,
+   "median_s": 0.2861347198486328,
+   "max_s": 0.7194442749023438,
+   "mean_excl_first_s": 0.320634209452965
+  },
+  "posterior": {
+   "mean_s": 0.03833518385887146,
+   "median_s": 0.01783764362335205,
+   "max_s": 0.45057010650634766,
+   "mean_excl_first_s": 0.0383640549616742
+  },
+  "cert": {
+   "mean_s": 21.031955125729244,
+   "median_s": 22.373090267181396,
+   "max_s": 27.52666687965393,
+   "mean_excl_first_s": 21.0569484245797
+  },
+  "cert_mis": {
+   "mean_s": 0.0,
+   "median_s": 0.0,
+   "max_s": 0.0,
+   "mean_excl_first_s": 0.0
+  },
+  "policies": {
+   "mean_s": 0.025060484409332274,
+   "median_s": 0.020082592964172363,
+   "max_s": 0.35399842262268066,
+   "mean_excl_first_s": 0.025027424345828456
+  }
+ },
+ "runtime_s": 13246.502886295319,
+ "policies": {
+  "ours|0.01|10.0|0.75": {
+   "rejection_rate": 2e-05,
+   "loss_rate_all": 9.333333333333333e-05,
+   "certified_slots": 299994,
+   "losses_certified": 28,
+   "loss_rate_certified": 9.333520003733408e-05,
+   "mean_claim_on_certified": 0.005895057197521321,
+   "mean_cert_on_certified": 0.005895057197521321,
+   "goodput_streams": 6.75661,
+   "power": 0.5218623333333332,
+   "pbar": 0.75,
+   "Q_final_mean": 0.007799999999999999,
+   "loss_after_loss": 0.03571428571428571,
+   "loss_after_loss_certified": 0.03571428571428571,
+   "after_loss_certified_slots": 28,
+   "D_mean": -3.4809635778264223,
+   "D_se": 0.012989832811645594,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 0,
+   "nackable_cert_slots": 21.0,
+   "nackable_cert_losses": 1.0,
+   "nackable_cert_claim": 0.16592792054950758,
+   "post_cert_slots": 16.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.1267247328780033,
+   "monitor_median_alarm_slot": null
+  },
+  "ours_nack|0.01|10.0|0.75": {
+   "rejection_rate": 9e-05,
+   "loss_rate_all": 9e-05,
+   "certified_slots": 299973,
+   "losses_certified": 27,
+   "loss_rate_certified": 9.000810072906561e-05,
+   "mean_claim_on_certified": 0.0058949264869814595,
+   "mean_cert_on_certified": 0.0058949264869814595,
+   "goodput_streams": 6.756203333333334,
+   "power": 0.5218875999999999,
+   "pbar": 0.75,
+   "Q_final_mean": 0.008299999999999998,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 12,
+   "D_mean": -3.482637566158579,
+   "D_se": 0.012590570503627952,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 21,
+   "nackable_cert_slots": 0.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.0,
+   "post_cert_slots": 16.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.1267247328780033,
+   "monitor_median_alarm_slot": null
+  },
+  "ours|0.001|10.0|0.75": {
+   "rejection_rate": 0.16479,
+   "loss_rate_all": 0.0,
+   "certified_slots": 250563,
+   "losses_certified": 0,
+   "loss_rate_certified": 0.0,
+   "mean_claim_on_certified": 0.0008899757917576742,
+   "mean_cert_on_certified": 0.0008899757917576742,
+   "goodput_streams": 4.76108,
+   "power": 0.761771499999998,
+   "pbar": 0.75,
+   "Q_final_mean": 9.01978000000003,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 0,
+   "D_mean": -0.4459900086203562,
+   "D_se": 0.000560918407916488,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 0,
+   "nackable_cert_slots": 0.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.0,
+   "post_cert_slots": 2.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.0018071615111924684,
+   "monitor_median_alarm_slot": null
+  },
+  "ours_nack|0.001|10.0|0.75": {
+   "rejection_rate": 0.16479,
+   "loss_rate_all": 0.0,
+   "certified_slots": 250563,
+   "losses_certified": 0,
+   "loss_rate_certified": 0.0,
+   "mean_claim_on_certified": 0.0008899757917576742,
+   "mean_cert_on_certified": 0.0008899757917576742,
+   "goodput_streams": 4.76108,
+   "power": 0.761771499999998,
+   "pbar": 0.75,
+   "Q_final_mean": 9.01978000000003,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 0,
+   "D_mean": -0.4459900086203562,
+   "D_se": 0.000560918407916488,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 0,
+   "nackable_cert_slots": 0.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.0,
+   "post_cert_slots": 2.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.0018071615111924684,
+   "monitor_median_alarm_slot": null
+  }
+ },
+ "gpu_peak_gib": 1.4203391075134277,
+ "gpu": "NVIDIA L40S"
+}

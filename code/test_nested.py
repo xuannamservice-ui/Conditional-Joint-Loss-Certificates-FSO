@@ -1,10 +1,9 @@
-import os
 """Check: nested node-set stratified certificates give the same comparisons with eps as the finest grid."""
 import math, time, torch, numpy as np
 from scipy import special, stats
 import gpu_channel as gc, rtcert as rt, alloc_common as ac, strat as stm
 from e1_delay import MODESETS, GeoTable, noisy, rho_of, sub
-R = os.environ.get("JSAC_RESULTS", os.path.expanduser("~/jsac_paper1/results"))
+R = "~/jsac_paper1/results"
 F = gc.Field(2.5); dev = gc.DEV; al, be = F.alpha, F.beta
 tab = rt.Tables(al, be, dev); otab = rt.ObsTables(al, be, dev); lev = rt.Levels(dev)
 geo = GeoTable(f"{R}/e1_calib_tc10.npz"); stab = stm.StratTable(f"{R}/e1_strat_tc10.npz")

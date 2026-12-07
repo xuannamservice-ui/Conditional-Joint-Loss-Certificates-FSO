@@ -22,8 +22,9 @@ from scipy import stats  # noqa: E402
 
 DATA = os.environ.get(
     "FIGDATA",
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figdata"))
-OUT = os.environ.get("FIGOUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures"))
+    "/private/tmp/claude-501/-Users-illusorius-Documents-IEEE-Transactions-LaTeX2e-templates-and-instructions/"
+    "6bbe9671-4dd6-478a-96ba-d26e1dd3cb87/scratchpad/figdata")
+OUT = os.environ.get("FIGOUT", "<local>")
 E2 = os.path.join(DATA, "e2")
 
 COL1, COL2 = 3.5, 7.16          # IEEE column / text width (in)
@@ -36,14 +37,15 @@ POL = {
     "ours_k1":   ("Ours, single margin",    "#0072B2", "s", ":"),
     "plugin":    ("Plug-in",                "#D55E00", "^", "--"),
     "conformal": ("Conformal",              "#009E73", "D", "-."),
-    "B1":        ("B1 Mondrian conformal",  "#CC79A7", "P", (0, (5, 1.5))),
-    "B2":        ("B2 50-NN",               "#E69F00", "v", (0, (1, 1.2))),
+    "B1":        ("Cell-wise conformal",    "#CC79A7", "P", (0, (5, 1.5))),
+    "B2":        ("Nearest neighbor",       "#E69F00", "v", (0, (1, 1.2))),
+    "B3":        ("Plug-in + calibrated margin", "#8C564B", "<", (0, (6, 2, 1, 2))),
     "maxrate":   ("Max-rate (no check)",    "#56B4E9", "X", (0, (3, 1, 1, 1, 1, 1))),
     "longterm":  ("Long-term (claim = $\\varepsilon$)", "#7f7f7f", "h", (0, (4, 2))),
     "oracle_cp": ("Oracle (exact state, CP)", "#000000", "*", "-"),
 }
 SHORT = {"ours": "Ours", "ours_k1": "Ours, single margin", "plugin": "Plug-in", "conformal": "Conformal",
-         "B1": "B1 Mondrian", "B2": "B2 50-NN", "maxrate": "Max-rate", "longterm": "Long-term", "oracle_cp": "Oracle"}
+         "B1": "Cell-wise conformal", "B2": "Nearest neighbor", "B3": "Plug-in + margin", "maxrate": "Max-rate", "longterm": "Long-term", "oracle_cp": "Oracle"}
 LAW_FILL = {"gg": True, "wo": False}
 LAW_NAME = {"gg": "GG-port", "wo": "WO"}
 

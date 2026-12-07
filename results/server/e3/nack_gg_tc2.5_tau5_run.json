@@ -1,0 +1,226 @@
+{
+ "mode": "run",
+ "law": "gg",
+ "alpha": 7.3259919832257365,
+ "beta": 23.57727712828341,
+ "s2": 2.5,
+ "tau_c": 2.5,
+ "rho": 0.8048064950109477,
+ "zmodel": "single",
+ "snr_off_db": 0.0,
+ "tau": 5,
+ "sig_e": 0.01,
+ "chains": 500,
+ "slots": 600,
+ "seed": 13701,
+ "eps": [
+  0.01,
+  0.001
+ ],
+ "vs": [
+  1.0,
+  10.0,
+  100.0
+ ],
+ "pbars": [
+  0.75,
+  0.55
+ ],
+ "v_base": 10.0,
+ "pac": {
+  "path": "~/jsac_paper1/results/e2/pac_gg_tc2.5.npz",
+  "device_lookup": true,
+  "law": "gg",
+  "tau_c": 2.5,
+  "chains": 4000000,
+  "seed": 12021,
+  "zeta": 0.05,
+  "n_cells": 14858,
+  "cp_level": 0.9999966348095303,
+  "matches_run": true
+ },
+ "pac_claims": null,
+ "calib": "~/jsac_paper1/results/e2/e2_6_gg_tc2.5_o0",
+ "lambda_pairs": {
+  "0.01": 1.0,
+  "0.001": 1.0
+ },
+ "lambda_selected": {
+  "0.01|0.75": 1.0,
+  "0.001|0.75": 1.0,
+  "0.01|0.55": 1.0,
+  "0.001|0.55": 1.0
+ },
+ "n_candidates": 66,
+ "monitor": {
+  "lambdas": [
+   0.25,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "delta": 0.05,
+  "claim": "ours/ours_mis: certificate; plugin, conformal_*: min(plug-in, eps); longterm: eps"
+ },
+ "timing_per_slot": {
+  "slot": {
+   "mean_s": 23.967215079863866,
+   "median_s": 26.469430208206177,
+   "max_s": 31.391724824905396,
+   "mean_excl_first_s": 23.997255816881566
+  },
+  "channel": {
+   "mean_s": 0.6116719297568003,
+   "median_s": 0.671332597732544,
+   "max_s": 1.5506291389465332,
+   "mean_excl_first_s": 0.6123479057433012
+  },
+  "plugin": {
+   "mean_s": 0.274115788936615,
+   "median_s": 0.23611676692962646,
+   "max_s": 0.7612564563751221,
+   "mean_excl_first_s": 0.27437208411291564
+  },
+  "posterior": {
+   "mean_s": 0.0325352950890859,
+   "median_s": 0.015302777290344238,
+   "max_s": 0.4621095657348633,
+   "mean_excl_first_s": 0.03255892516376578
+  },
+  "cert": {
+   "mean_s": 23.022991703351337,
+   "median_s": 25.352495193481445,
+   "max_s": 30.2647647857666,
+   "mean_excl_first_s": 23.052091477510327
+  },
+  "cert_mis": {
+   "mean_s": 0.0,
+   "median_s": 0.0,
+   "max_s": 0.0,
+   "mean_excl_first_s": 0.0
+  },
+  "policies": {
+   "mean_s": 0.025896493196487427,
+   "median_s": 0.019490599632263184,
+   "max_s": 0.42919135093688965,
+   "mean_excl_first_s": 0.025881562288695065
+  }
+ },
+ "runtime_s": 14383.98293542862,
+ "policies": {
+  "ours|0.01|10.0|0.75": {
+   "rejection_rate": 0.024093333333333335,
+   "loss_rate_all": 0.00011666666666666667,
+   "certified_slots": 292772,
+   "losses_certified": 35,
+   "loss_rate_certified": 0.00011954695121118139,
+   "mean_claim_on_certified": 0.006944894098659448,
+   "mean_cert_on_certified": 0.006944894098659448,
+   "goodput_streams": 6.560783333333333,
+   "power": 0.5275332333333332,
+   "pbar": 0.75,
+   "Q_final_mean": 0.00992,
+   "loss_after_loss": 0.05714285714285714,
+   "loss_after_loss_certified": 0.05714285714285714,
+   "after_loss_certified_slots": 35,
+   "D_mean": -3.996541070105447,
+   "D_se": 0.012636796171753168,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 0,
+   "nackable_cert_slots": 126.0,
+   "nackable_cert_losses": 2.0,
+   "nackable_cert_claim": 1.0055187131107615,
+   "post_cert_slots": 121.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 1.005430952118445,
+   "monitor_median_alarm_slot": null
+  },
+  "ours_nack|0.01|10.0|0.75": {
+   "rejection_rate": 0.02452,
+   "loss_rate_all": 0.00011,
+   "certified_slots": 292644,
+   "losses_certified": 33,
+   "loss_rate_certified": 0.00011276499774470004,
+   "mean_claim_on_certified": 0.0069445206342438615,
+   "mean_cert_on_certified": 0.0069445206342438615,
+   "goodput_streams": 6.558356666666667,
+   "power": 0.5277120999999998,
+   "pbar": 0.75,
+   "Q_final_mean": 0.01242,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 4,
+   "D_mean": -3.9985445929753207,
+   "D_se": 0.012036723740792078,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 128,
+   "nackable_cert_slots": 0.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.0,
+   "post_cert_slots": 122.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 1.0147350034128408,
+   "monitor_median_alarm_slot": null
+  },
+  "ours|0.001|10.0|0.75": {
+   "rejection_rate": 0.2608566666666667,
+   "loss_rate_all": 0.0,
+   "certified_slots": 221743,
+   "losses_certified": 0,
+   "loss_rate_certified": 0.0,
+   "mean_claim_on_certified": 0.0009178915574251581,
+   "mean_cert_on_certified": 0.0009178915574251581,
+   "goodput_streams": 4.322323333333333,
+   "power": 0.817535133333331,
+   "pbar": 0.75,
+   "Q_final_mean": 40.67066000000012,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 0,
+   "D_mean": -0.40707205523625367,
+   "D_se": 0.0006494620585211646,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 0,
+   "nackable_cert_slots": 5.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.004603490423785637,
+   "post_cert_slots": 5.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.00473422951548833,
+   "monitor_median_alarm_slot": null
+  },
+  "ours_nack|0.001|10.0|0.75": {
+   "rejection_rate": 0.26087333333333335,
+   "loss_rate_all": 0.0,
+   "certified_slots": 221738,
+   "losses_certified": 0,
+   "loss_rate_certified": 0.0,
+   "mean_claim_on_certified": 0.0009178913784313645,
+   "mean_cert_on_certified": 0.0009178913784313645,
+   "goodput_streams": 4.322236666666667,
+   "power": 0.8175363666666644,
+   "pbar": 0.75,
+   "Q_final_mean": 40.67140000000012,
+   "loss_after_loss": 0.0,
+   "loss_after_loss_certified": 0.0,
+   "after_loss_certified_slots": 0,
+   "D_mean": -0.4070627969412278,
+   "D_se": 0.0006497093204331315,
+   "D_p_one_sided": 1.0,
+   "monitor_alarm_fraction_of_chains": 0.0,
+   "nack_fallbacks": 5,
+   "nackable_cert_slots": 0.0,
+   "nackable_cert_losses": 0.0,
+   "nackable_cert_claim": 0.0,
+   "post_cert_slots": 5.0,
+   "post_cert_losses": 0.0,
+   "post_cert_claim": 0.00473422951548833,
+   "monitor_median_alarm_slot": null
+  }
+ },
+ "gpu_peak_gib": 2.407400131225586,
+ "gpu": "NVIDIA L40S"
+}

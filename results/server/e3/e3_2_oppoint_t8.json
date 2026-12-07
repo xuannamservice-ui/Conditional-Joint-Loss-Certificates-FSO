@@ -1,0 +1,60 @@
+{
+ "experiment": "E3-2 joint operating point",
+ "results": {
+  "": {
+   "oracle": "~/jsac_paper1/results/e2/e2_oracle_wo_tc2.5",
+   "eps": 0.001,
+   "settings": {
+    "states": 2000,
+    "seed": 12501,
+    "nf": 100000,
+    "calib_states": 2000,
+    "calib_seed": 12502,
+    "nf_calib": 20000,
+    "chunk": 20000,
+    "tau_c": 2.5,
+    "tau": 1,
+    "s2": 2.5,
+    "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+    "snr_offset": 0.0,
+    "zmodel": "single"
+   },
+   "run_t8_dl180.txt": {
+    "accepted": 1937,
+    "rejection_rate": 0.03149999999999997,
+    "violations": 0,
+    "violation_prob_cp95": 0.0014967448951882837,
+    "violation_prob_given_accepted_cp95": 0.0015453881736048737,
+    "significant_incl_fallback": 0,
+    "significant_incl_fallback_cp95": 0.0014967448951882837,
+    "p_oracle_mean_accepted": 1.7501290655653073e-06,
+    "p_oracle_max_accepted": 0.0001,
+    "p_oracle_gt_eps_accepted": 0,
+    "p_oracle_mean_all": 1.695e-06,
+    "rate_mean": 5.501,
+    "rate_mean_accepted": 5.647392875580795,
+    "goodput_mean": 5.5000707349999995,
+    "power_mean": 0.724345,
+    "cert_mean_selected_accepted": 0.0006885141786519788,
+    "plug_mean_selected_accepted": 1e-14,
+    "slots": 2000,
+    "fallback_fraction": 0.03149999999999997,
+    "deadline_stopped_fraction": 0.24,
+    "affected_fraction": 0.24,
+    "wall_us": {
+     "median": 96.98349999999999,
+     "p90": 181.5389,
+     "p99": 185.2819,
+     "max": 419687.607,
+     "mean": 321.00998849999996
+    },
+    "wall_gt_1ms_fraction": 0.001,
+    "loss_prob_all_slots_mean": 1.695e-06,
+    "loss_prob_certified_mean": 1.7501290655653073e-06,
+    "losses_all_slots": 339,
+    "draws_all_slots": 200000000,
+    "agree_with_reference": 0.8465
+   }
+  }
+ }
+}
