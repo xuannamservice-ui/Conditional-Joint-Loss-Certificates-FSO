@@ -16,8 +16,8 @@ The paper studies orbital-angular-momentum (OAM) mode-multiplexed free-space opt
 | `code/aux/tproof/` | Interval-arithmetic (Krawczyk) verification of condition (T) for the computed coupling map |
 | `code/aux/hardware/` | Beat-penalty and carrier-spacing sensitivity computations (125 GHz design) |
 | `code/aux/e212/` | Slope analysis of the subset-simulation runs (mean-curve estimator) |
-| `preregistration/` | Preregistered protocols for the E1, E2 and E3 programmes, including every amendment and the full deviation log (E1/E2 written in Vietnamese, E3 in English) |
-| `results/server/` | JSON summaries of all E1/E2 runs; `results/server/e3/` holds the E3 runs (budget-matched baselines, joint operating point, NACK in closed loop, decision boundary, selection-closed allocator). Raw `.npz` traces are not included because of their size |
+| `preregistration/` | Preregistered protocols for the E1 to E4 programmes, including every amendment and the full deviation log (E1/E2 written in Vietnamese, E3/E4 in English) |
+| `results/server/` | JSON summaries of all E1/E2 runs; `results/server/e3/` holds the E3 runs (budget-matched baselines, joint operating point, NACK in closed loop, decision boundary, selection-closed allocator). `results/server/e4/` holds the E4 runs (two-dimensional geometry statistic, diversity law with a common pointing error). Raw `.npz` traces are not included because of their size |
 | `results/local/` | Early E1 certificate and split-step summaries |
 | `figdata/` | Cached data used to draw the figures of the paper |
 

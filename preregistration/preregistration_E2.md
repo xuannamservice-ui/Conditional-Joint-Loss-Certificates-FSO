@@ -271,3 +271,6 @@ Lúc viết mục này, đã xem kết quả E2-5 cho ε = 10⁻² và 10⁻³ �
    - Nguồn: e2_12_wo_summary.json và e2_12_gg_summary.json, trường snr_dB_at_P. Không chạy mô phỏng mới.
    - Nội dung: với M = 8 và N_r = 8, 9, 10, 11, cho cặp (−1, +1) và lặp trên bốn mode, báo cáo SNR cần để xác suất mất chung MMSE đạt 10⁻⁴, 10⁻⁶ và 10⁻⁸. Báo cáo thêm số dB cho mỗi bậc thập phân, bằng hồi quy bình phương tối thiểu của SNR theo −log₁₀ P trên các điểm 10⁻⁸, 10⁻¹⁰ và 10⁻¹². Đặt cạnh giá trị 10/d của luật, với d = (N_r − M + 1)/2.
    - Luật WO là luật chính, trình bày trong bài. Luật GG đưa vào tài liệu bổ sung.
+18. Ghi chú phân tích mục 16(c) (07/12/2026, sau khi chạy). Con số "tối đa 3,3%" trong bản thảo trước không truy được nguồn. Phép so sánh được tính lại từ các tệp ss_conv/{orig, gridonly, ns20only, fine2x, fine2x_wide}. Định nghĩa dùng: chỉ số nhấp nháy của 9 công suất khẩu độ; trung bình các phần tử ma trận ghép có trung bình trên 10⁻³; chỉ số nhấp nháy của chính các phần tử đó. Ngưỡng 10⁻³ được chọn sau khi thấy dữ liệu, vì các phần tử nhỏ hơn bị nhiễu lấy mẫu.
+   - Cấu hình đăng ký (fine2x): tối đa 3,1%, 4,1% và 5,5%. Đạt tiêu chí 10%.
+   - Cửa sổ rộng gấp đôi (fine2x_wide, thăm dò): chỉ số nhấp nháy của công suất khẩu độ đổi tới 15,5%. Kết quả này được báo cáo trong tài liệu bổ sung.

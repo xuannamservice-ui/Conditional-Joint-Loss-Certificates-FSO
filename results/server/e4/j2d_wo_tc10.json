@@ -1,0 +1,24 @@
+{
+ "experiment": "E4-1 two-dimensional joint geometry tables",
+ "pairs": "M8:-1,1:1;M8:-1,1:2:max",
+ "s2": 2.5,
+ "law": "~/jsac_paper1/results/wo_law_s2.5.json",
+ "tau_c": 10.0,
+ "tau": 1,
+ "sigma_e": 0.01,
+ "chains": 200000000,
+ "B": 20000,
+ "seed": 14101,
+ "edges_file": "~/jsac_paper1/results/e2/pac_edges_wo.npz",
+ "nb": [
+  46,
+  23
+ ],
+ "joint_cells": 1058,
+ "occupied_cells": 547,
+ "chains_per_occupied_cell_median": 183621.0,
+ "zeta": 0.05,
+ "n_cells": 17986,
+ "cp_level": 0.9999972200600467,
+ "runtime_s": 12731.542933225632
+}

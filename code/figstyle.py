@@ -22,7 +22,7 @@ from scipy import stats  # noqa: E402
 
 DATA = os.environ.get(
     "FIGDATA",
-    "/private/tmp/claude-501/-Users-illusorius-Documents-IEEE-Transactions-LaTeX2e-templates-and-instructions/"
+    "<local cache>"
     "6bbe9671-4dd6-478a-96ba-d26e1dd3cb87/scratchpad/figdata")
 OUT = os.environ.get("FIGOUT", "<local>")
 E2 = os.path.join(DATA, "e2")

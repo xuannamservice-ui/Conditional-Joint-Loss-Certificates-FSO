@@ -75,7 +75,11 @@ SETS_DEFAULT = ("(-1,+1)", "Q rep")
 CFGS_DEFAULT = ("T8R8", "T8R9", "T8R10", "T8R11", "T6R8", "T6R11")
 ACC_LO, ACC_HI, ACC_TARGET = 0.3, 0.5, 0.4
 P_TARGETS = (1e-4, 1e-6, 1e-8, 1e-10, 1e-12)
-NU = 9                                           # u_X and u_Y (8 modes of TX8)
+# E4-2 (preregistration_E4.md): XI2 > 0 adds a pointing factor H common to all modes, P(H < h) = h^XI2 on (0, 1]
+# (Rayleigh radial displacement, H = exp(-2 r^2 / w_eq^2), XI2 = w_eq^2 / (4 sigma_s^2)), drawn as H = Phi(u_P)^(1/XI2)
+# from one more standard-normal coordinate u_P; it multiplies X. XI2 unset or 0: the E2-12 model, unchanged.
+XI2 = float(os.environ.get("XI2", "0"))
+NU = 9 + (1 if XI2 > 0 else 0)                   # u_X and u_Y (8 modes of TX8) [and u_P]
 N_BISECT = 64
 RES = os.path.expanduser("~/jsac_paper1/results")
 E1_ANALYSIS = os.path.join(RES, "analysis_e1.json")
@@ -153,7 +157,9 @@ class LossStat:
 
     def gains(self, C, u):
         X = self.qX(u[:, 0])
-        Y = self.qY(u[:, 1:][:, self.cols])
+        if XI2 > 0:
+            X = X * torch.exp(torch.special.log_ndtr(u[:, 9]) / XI2)
+        Y = self.qY(u[:, 1:9][:, self.cols])
         return C * (X[:, None] * Y)[:, None, :]
 
     def log_sstar(self, G, idx, k):
@@ -475,7 +481,7 @@ def run(a):
     snr_db = snr_db_asc[::-1].copy()                           # q grid ascending <=> SNR descending
     qgrid = np.sqrt(gc.GTH / 10 ** (snr_db / 10))
     meta = {"experiment": "E2-12 subset simulation of the MMSE joint-loss probability", "s2": a.s2, "law": F.law,
-            "alpha": F.alpha, "beta": F.beta, "eta": None if F.eta is None else F.eta.cpu().tolist(),
+            "alpha": F.alpha, "beta": F.beta, "xi2": XI2, "eta": None if F.eta is None else F.eta.cpu().tolist(),
             "gamma_th": gc.GTH, "N": a.N, "p0": a.p0, "R": a.R, "db_max": a.db_max, "p_min": a.p_min,
             "p_slack": a.p_slack, "max_levels": a.max_levels, "s0": a.s0, "s0_u": a.s0_u, "s_min": a.s_min,
             "s_gamma": a.s_gamma, "seed": a.seed, "chunk": a.chunk, "acc_band": [ACC_LO, ACC_HI],

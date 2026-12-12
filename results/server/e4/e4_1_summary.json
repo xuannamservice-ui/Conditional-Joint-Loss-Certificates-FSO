@@ -1,0 +1,466 @@
+{
+ "fresh_wo_tc10": {
+  "0.01": {
+   "joint": {
+    "accepted": 1996,
+    "violations": 0,
+    "rate_mean": 6.988,
+    "rejection_rate": 0.0020000000000000018
+   },
+   "own_restricted": {
+    "accepted": 1994,
+    "violations": 0,
+    "rate_mean": 6.982,
+    "rejection_rate": 0.0030000000000000027
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 7.0,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 1906,
+    "violations": 0,
+    "rate_mean": 6.718,
+    "rejection_rate": 0.04700000000000004
+   },
+   "own_restricted": {
+    "accepted": 1898,
+    "violations": 0,
+    "rate_mean": 6.694,
+    "rejection_rate": 0.051000000000000045
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.961,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "fresh_wo_tc2.5": {
+  "0.01": {
+   "joint": {
+    "accepted": 1860,
+    "violations": 0,
+    "rate_mean": 6.58,
+    "rejection_rate": 0.06999999999999995
+   },
+   "own_restricted": {
+    "accepted": 1795,
+    "violations": 0,
+    "rate_mean": 6.385,
+    "rejection_rate": 0.10250000000000004
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.886,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 813,
+    "violations": 0,
+    "rate_mean": 3.439,
+    "rejection_rate": 0.5935
+   },
+   "own_restricted": {
+    "accepted": 611,
+    "violations": 0,
+    "rate_mean": 2.833,
+    "rejection_rate": 0.6945
+   },
+   "ours": {
+    "accepted": 1937,
+    "violations": 0,
+    "rate_mean": 5.625,
+    "rejection_rate": 0.03149999999999997
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "gg_tc10": {
+  "0.01": {
+   "joint": {
+    "accepted": 1977,
+    "violations": 0,
+    "rate_mean": 6.931,
+    "rejection_rate": 0.011499999999999955
+   },
+   "own_restricted": {
+    "accepted": 1975,
+    "violations": 0,
+    "rate_mean": 6.925,
+    "rejection_rate": 0.012499999999999956
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.994,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 1864,
+    "violations": 0,
+    "rate_mean": 6.592,
+    "rejection_rate": 0.06799999999999995
+   },
+   "own_restricted": {
+    "accepted": 1839,
+    "violations": 0,
+    "rate_mean": 6.517,
+    "rejection_rate": 0.08050000000000002
+   },
+   "ours": {
+    "accepted": 1998,
+    "violations": 0,
+    "rate_mean": 6.919,
+    "rejection_rate": 0.0010000000000000009
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "gg_tc2.5": {
+  "0.01": {
+   "joint": {
+    "accepted": 1838,
+    "violations": 0,
+    "rate_mean": 6.514,
+    "rejection_rate": 0.08099999999999996
+   },
+   "own_restricted": {
+    "accepted": 1836,
+    "violations": 0,
+    "rate_mean": 6.508,
+    "rejection_rate": 0.08199999999999996
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.905,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 695,
+    "violations": 0,
+    "rate_mean": 3.085,
+    "rejection_rate": 0.6525000000000001
+   },
+   "own_restricted": {
+    "accepted": 478,
+    "violations": 0,
+    "rate_mean": 2.434,
+    "rejection_rate": 0.761
+   },
+   "ours": {
+    "accepted": 1945,
+    "violations": 0,
+    "rate_mean": 5.429,
+    "rejection_rate": 0.02749999999999997
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "m5_gg_tc10": {
+  "0.01": {
+   "joint": {
+    "accepted": 1900,
+    "violations": 0,
+    "rate_mean": 6.7,
+    "rejection_rate": 0.050000000000000044
+   },
+   "own_restricted": {
+    "accepted": 1897,
+    "violations": 0,
+    "rate_mean": 6.691,
+    "rejection_rate": 0.05149999999999999
+   },
+   "ours": {
+    "accepted": 1999,
+    "violations": 0,
+    "rate_mean": 6.953,
+    "rejection_rate": 0.0004999999999999449
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 1597,
+    "violations": 0,
+    "rate_mean": 5.791,
+    "rejection_rate": 0.2015
+   },
+   "own_restricted": {
+    "accepted": 1562,
+    "violations": 0,
+    "rate_mean": 5.686,
+    "rejection_rate": 0.21899999999999997
+   },
+   "ours": {
+    "accepted": 1998,
+    "violations": 0,
+    "rate_mean": 6.66,
+    "rejection_rate": 0.0010000000000000009
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "m5_gg_tc2.5": {
+  "0.01": {
+   "joint": {
+    "accepted": 1745,
+    "violations": 0,
+    "rate_mean": 6.235,
+    "rejection_rate": 0.12749999999999995
+   },
+   "own_restricted": {
+    "accepted": 1725,
+    "violations": 0,
+    "rate_mean": 6.175,
+    "rejection_rate": 0.13749999999999996
+   },
+   "ours": {
+    "accepted": 1999,
+    "violations": 0,
+    "rate_mean": 6.816,
+    "rejection_rate": 0.0004999999999999449
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 244,
+    "violations": 0,
+    "rate_mean": 1.732,
+    "rejection_rate": 0.878
+   },
+   "own_restricted": {
+    "accepted": 119,
+    "violations": 0,
+    "rate_mean": 1.357,
+    "rejection_rate": 0.9405
+   },
+   "ours": {
+    "accepted": 1923,
+    "violations": 0,
+    "rate_mean": 4.671,
+    "rejection_rate": 0.03849999999999998
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "m5_wo_tc10": {
+  "0.01": {
+   "joint": {
+    "accepted": 1935,
+    "violations": 0,
+    "rate_mean": 6.805,
+    "rejection_rate": 0.03249999999999997
+   },
+   "own_restricted": {
+    "accepted": 1924,
+    "violations": 0,
+    "rate_mean": 6.772,
+    "rejection_rate": 0.038000000000000034
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.98,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 1640,
+    "violations": 0,
+    "rate_mean": 5.92,
+    "rejection_rate": 0.18000000000000005
+   },
+   "own_restricted": {
+    "accepted": 1632,
+    "violations": 0,
+    "rate_mean": 5.896,
+    "rejection_rate": 0.18400000000000005
+   },
+   "ours": {
+    "accepted": 1998,
+    "violations": 0,
+    "rate_mean": 6.736,
+    "rejection_rate": 0.0010000000000000009
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "m5_wo_tc2.5": {
+  "0.01": {
+   "joint": {
+    "accepted": 1840,
+    "violations": 0,
+    "rate_mean": 6.52,
+    "rejection_rate": 0.07999999999999996
+   },
+   "own_restricted": {
+    "accepted": 1763,
+    "violations": 0,
+    "rate_mean": 6.289,
+    "rejection_rate": 0.11850000000000005
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.886,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 272,
+    "violations": 0,
+    "rate_mean": 1.816,
+    "rejection_rate": 0.864
+   },
+   "own_restricted": {
+    "accepted": 66,
+    "violations": 0,
+    "rate_mean": 1.198,
+    "rejection_rate": 0.967
+   },
+   "ours": {
+    "accepted": 1940,
+    "violations": 0,
+    "rate_mean": 4.689,
+    "rejection_rate": 0.030000000000000027
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "wo_tc10": {
+  "0.01": {
+   "joint": {
+    "accepted": 1992,
+    "violations": 0,
+    "rate_mean": 6.976,
+    "rejection_rate": 0.0040000000000000036
+   },
+   "own_restricted": {
+    "accepted": 1992,
+    "violations": 0,
+    "rate_mean": 6.976,
+    "rejection_rate": 0.0040000000000000036
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.997,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 1889,
+    "violations": 0,
+    "rate_mean": 6.667,
+    "rejection_rate": 0.055499999999999994
+   },
+   "own_restricted": {
+    "accepted": 1880,
+    "violations": 0,
+    "rate_mean": 6.64,
+    "rejection_rate": 0.06000000000000005
+   },
+   "ours": {
+    "accepted": 1998,
+    "violations": 0,
+    "rate_mean": 6.95,
+    "rejection_rate": 0.0010000000000000009
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "wo_tc2.5": {
+  "0.01": {
+   "joint": {
+    "accepted": 1865,
+    "violations": 0,
+    "rate_mean": 6.595,
+    "rejection_rate": 0.0675
+   },
+   "own_restricted": {
+    "accepted": 1801,
+    "violations": 0,
+    "rate_mean": 6.403,
+    "rejection_rate": 0.09950000000000003
+   },
+   "ours": {
+    "accepted": 2000,
+    "violations": 0,
+    "rate_mean": 6.898,
+    "rejection_rate": 0.0
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  },
+  "0.001": {
+   "joint": {
+    "accepted": 813,
+    "violations": 0,
+    "rate_mean": 3.439,
+    "rejection_rate": 0.5935
+   },
+   "own_restricted": {
+    "accepted": 615,
+    "violations": 0,
+    "rate_mean": 2.845,
+    "rejection_rate": 0.6925
+   },
+   "ours": {
+    "accepted": 1941,
+    "violations": 0,
+    "rate_mean": 5.614,
+    "rejection_rate": 0.02949999999999997
+   },
+   "joint_cp95": 0.0014967448951882837,
+   "joint_significant_pairs": 0
+  }
+ },
+ "C6": {
+  "fresh_wo_tc10": true,
+  "fresh_wo_tc2.5": true
+ }
+}
